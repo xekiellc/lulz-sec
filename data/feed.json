@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-16T14:16:45.532Z",
+  "last_updated": "2026-11-17T01:16:04.521Z",
   "articles": [
     {
       "title": "Who Runs the Ransomware Group Qilin?",
@@ -42,6 +42,30 @@
       "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaw"
     },
     {
+      "title": "EFF’s AI Cybersecurity Policy Framework",
+      "url": "https://www.eff.org/deeplinks/2026/11/effs-ai-cybersecurity-policy-framework",
+      "source": "EFF",
+      "publishedAt": "Mon, 16 Nov 2026 22:50:00 +0000",
+      "category": "NEWS",
+      "summary": "The news has been filled with stories recently of AI breaching the security of websites. And while it may feel like a new problem because of AI’s involvement, it turns out that there are longstanding existing cybersecurity safety best practices that these companies—some of the largest tech companies"
+    },
+    {
+      "title": "Donate Equity to Support Digital Rights: Stocks, DAFs, and Giving",
+      "url": "https://www.eff.org/deeplinks/2026/11/how-donate-equity-support-digital-rights-stocks-dafs-and-charity",
+      "source": "EFF",
+      "publishedAt": "Mon, 16 Nov 2026 20:23:12 +0000",
+      "category": "NEWS",
+      "summary": "Do the holidays have you thinking about how you can support your favorite nonprofit?  \nFor 35 years, the Electronic Frontier Foundation has been advancing our digital rights, including defending security researchers, encrypting the web, and fighting illegal surveillance. Donating equity to EFF can h"
+    },
+    {
+      "title": "Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy",
+      "url": "https://www.eff.org/deeplinks/2026/11/amazon-rings-new-indoor-surveillance-drone-not-compatible-privacy",
+      "source": "EFF",
+      "publishedAt": "Mon, 16 Nov 2026 17:58:26 +0000",
+      "category": "NEWS",
+      "summary": "Amazon Ring has finally announced their long-dreaded indoor drone, a small flying surveillance device connected to their security suite of products that can fly around your house filming and recording things. The device is supposedly designed to fly preset paths across your home and will also activa"
+    },
+    {
       "title": "Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)",
       "url": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
       "source": "EFF",
@@ -56,30 +80,6 @@
       "publishedAt": "Wed, 11 Nov 2026 18:32:37 +0000",
       "category": "NEWS",
       "summary": "When we need medical care, we expect decisions about our treatment to be made by our doctors, not a tech company's algorithm. But in January, the federal government launched a program that uses AI to evaluate Medicare beneficiaries' requests for certain procedures.\nEFF sued for records on WISeR, see"
-    },
-    {
-      "title": "We’re Asking an Appeals Court to Require a Warrant for ALPR Searches",
-      "url": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches",
-      "source": "EFF",
-      "publishedAt": "Mon, 09 Nov 2026 22:09:24 +0000",
-      "category": "NEWS",
-      "summary": "Today, along with the ACLU, EFF filed an amicus brief in the Sixth Circuit court of appeals in United States v. Sturdivant, a case where police warrantlessly tracked a suspect’s movements using Automated License Plate Reader (ALPR) data. Our brief details the vast, interconnected network of ALPRs th"
-    },
-    {
-      "title": "Why Fewer People Are Challenging Bad Patents",
-      "url": "https://www.eff.org/deeplinks/2026/11/why-fewer-people-are-challenging-bad-patents",
-      "source": "EFF",
-      "publishedAt": "Mon, 09 Nov 2026 21:40:14 +0000",
-      "category": "NEWS",
-      "summary": "The number of petitions being filed at the Patent Trial and Appeal Board (PTAB) has collapsed. That’s not reason for celebration. The PTAB is an important line of defense against low-quality software patents being used in lawsuits against people and companies.\nThe drop didn’t happen because suddenly"
-    },
-    {
-      "title": "U.S. Supreme Court Deals Final Blow to Corporate Human Rights Accountability",
-      "url": "https://www.eff.org/deeplinks/2026/11/us-supreme-court-deals-final-blow-corporate-human-rights-accountability",
-      "source": "EFF",
-      "publishedAt": "Mon, 09 Nov 2026 19:29:03 +0000",
-      "category": "NEWS",
-      "summary": "For the past two decades, the U.S. Supreme Court has been slowly weakening the Alien Tort Statute (ATS), a key human rights law that allows foreign nationals to sue persons or entities in civil court for harms resulting from violations of international law. The court’s recent ruling in Cisco Systems"
     }
   ]
 }
