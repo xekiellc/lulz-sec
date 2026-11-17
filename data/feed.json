@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-17T01:16:04.521Z",
+  "last_updated": "2026-11-17T15:08:27.221Z",
   "articles": [
     {
       "title": "Who Runs the Ransomware Group Qilin?",
@@ -42,6 +42,14 @@
       "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaw"
     },
     {
+      "title": "European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech",
+      "url": "https://www.eff.org/deeplinks/2026/11/european-commission-plan-give-frontex-trusted-flagger-status-threat-free-speech",
+      "source": "EFF",
+      "publishedAt": "Tue, 17 Nov 2026 11:33:26 +0000",
+      "category": "NEWS",
+      "summary": "EFF and 27 other human rights organizations called on the European Commission today to retract a dangerous proposal granting its border agency Frontex to request that national authorities issue takedown orders for social media content and giving it “trusted flagger” status under the Digital Services"
+    },
+    {
       "title": "EFF’s AI Cybersecurity Policy Framework",
       "url": "https://www.eff.org/deeplinks/2026/11/effs-ai-cybersecurity-policy-framework",
       "source": "EFF",
@@ -72,14 +80,6 @@
       "publishedAt": "Fri, 13 Nov 2026 21:29:31 +0000",
       "category": "NEWS",
       "summary": "Privacy, which companies were once happy to claim was all about personal choice, is now primed to affect everyone around you even more than it already did.\nMeta and Google’s smart glasses can record anything the owner is looking at or use artificial intelligence to describe it. Apple’s* Audio Intell"
-    },
-    {
-      "title": "🤕 Medicare's AI Experiment | EFFector 38.20",
-      "url": "https://www.eff.org/deeplinks/2026/11/medicares-ai-experiment-effector-3820",
-      "source": "EFF",
-      "publishedAt": "Wed, 11 Nov 2026 18:32:37 +0000",
-      "category": "NEWS",
-      "summary": "When we need medical care, we expect decisions about our treatment to be made by our doctors, not a tech company's algorithm. But in January, the federal government launched a program that uses AI to evaluate Medicare beneficiaries' requests for certain procedures.\nEFF sued for records on WISeR, see"
     }
   ]
 }
