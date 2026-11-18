@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-11-18T00:11:31.523Z",
+  "last_updated": "2026-11-18T14:46:51.832Z",
   "articles": [
+    {
+      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 18 Nov 2026 02:52:04 +0000",
+      "category": "NEWS",
+      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw "
+    },
     {
       "title": "Who Runs the Ransomware Group Qilin?",
       "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
@@ -34,12 +42,12 @@
       "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown s"
     },
     {
-      "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-      "url": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 21 Oct 2026 15:26:07 +0000",
+      "title": "Voters Reject ALPRs and Surveillance Tech at the Ballot Box",
+      "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
+      "source": "EFF",
+      "publishedAt": "Wed, 18 Nov 2026 15:00:00 +0000",
       "category": "NEWS",
-      "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaw"
+      "summary": "Do automated license plate readers (ALPRs) have any place in our communities? That question has been a hot topic in city council meetings, community conversations, and news coverage around the country for months. This past election day, a couple of U.S communities took it further: to the ballot. \nAn"
     },
     {
       "title": "The Justice Department Wants To Give Patent Trolls More Power",
@@ -72,14 +80,6 @@
       "publishedAt": "Tue, 17 Nov 2026 11:33:26 +0000",
       "category": "NEWS",
       "summary": "EFF and 27 other human rights organizations called on the European Commission today to retract a dangerous proposal granting its border agency Frontex power to request that national authorities issue takedown orders for social media content and giving Frontext “trusted flagger” status under the Digi"
-    },
-    {
-      "title": "EFF’s AI Cybersecurity Policy Framework",
-      "url": "https://www.eff.org/deeplinks/2026/11/effs-ai-cybersecurity-policy-framework",
-      "source": "EFF",
-      "publishedAt": "Mon, 16 Nov 2026 22:50:00 +0000",
-      "category": "NEWS",
-      "summary": "The news has been filled with stories recently of AI breaching the security of websites. And while it may feel like a new problem because of AI’s involvement, it turns out that there are longstanding existing cybersecurity safety best practices that these companies—some of the largest tech companies"
     }
   ]
 }
