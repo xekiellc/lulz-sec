@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-17T15:08:27.221Z",
+  "last_updated": "2026-11-18T00:11:31.523Z",
   "articles": [
     {
       "title": "Who Runs the Ransomware Group Qilin?",
@@ -42,12 +42,36 @@
       "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaw"
     },
     {
+      "title": "The Justice Department Wants To Give Patent Trolls More Power",
+      "url": "https://www.eff.org/deeplinks/2026/11/justice-department-wants-give-patent-trolls-more-power",
+      "source": "EFF",
+      "publishedAt": "Tue, 17 Nov 2026 21:08:00 +0000",
+      "category": "NEWS",
+      "summary": "Software patents are mostly vague, hard to define, and widely abused. Most tech patent lawsuits aren’t filed by companies that make real products. They’re filed by patent trolls, companies that acquire patents to extract payments through litigation and legal threats. \nA patent on one feature of a sm"
+    },
+    {
+      "title": "The Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media",
+      "url": "https://www.eff.org/deeplinks/2026/11/paramount-warner-brothers-deal-could-usher-another-age-lost-media",
+      "source": "EFF",
+      "publishedAt": "Tue, 17 Nov 2026 20:56:59 +0000",
+      "category": "NEWS",
+      "summary": "There are all sorts of reasons to be against the merger of Paramount and Warner Brothers-Discovery. There's the obvious problem of increasing concentration in the already pretty-concentrated film and TV industry. People have problems with Paramount's owner Skydance interfering  with its news coverag"
+    },
+    {
+      "title": "Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies",
+      "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-snowden-exposes-nsas-lies",
+      "source": "EFF",
+      "publishedAt": "Tue, 17 Nov 2026 16:00:25 +0000",
+      "category": "NEWS",
+      "summary": "By 2013, EFF had spent seven years arguing in court that the National Security Agency was sweeping up ordinary Americans’ communications, including through the secret room that whistleblower Mark Klein had exposed. The government would neither confirm nor deny it, and outside the courtroom the publi"
+    },
+    {
       "title": "European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech",
       "url": "https://www.eff.org/deeplinks/2026/11/european-commission-plan-give-frontex-trusted-flagger-status-threat-free-speech",
       "source": "EFF",
       "publishedAt": "Tue, 17 Nov 2026 11:33:26 +0000",
       "category": "NEWS",
-      "summary": "EFF and 27 other human rights organizations called on the European Commission today to retract a dangerous proposal granting its border agency Frontex to request that national authorities issue takedown orders for social media content and giving it “trusted flagger” status under the Digital Services"
+      "summary": "EFF and 27 other human rights organizations called on the European Commission today to retract a dangerous proposal granting its border agency Frontex power to request that national authorities issue takedown orders for social media content and giving Frontext “trusted flagger” status under the Digi"
     },
     {
       "title": "EFF’s AI Cybersecurity Policy Framework",
@@ -56,30 +80,6 @@
       "publishedAt": "Mon, 16 Nov 2026 22:50:00 +0000",
       "category": "NEWS",
       "summary": "The news has been filled with stories recently of AI breaching the security of websites. And while it may feel like a new problem because of AI’s involvement, it turns out that there are longstanding existing cybersecurity safety best practices that these companies—some of the largest tech companies"
-    },
-    {
-      "title": "Donate Equity to Support Digital Rights: Stocks, DAFs, and Giving",
-      "url": "https://www.eff.org/deeplinks/2026/11/how-donate-equity-support-digital-rights-stocks-dafs-and-charity",
-      "source": "EFF",
-      "publishedAt": "Mon, 16 Nov 2026 20:23:12 +0000",
-      "category": "NEWS",
-      "summary": "Do the holidays have you thinking about how you can support your favorite nonprofit?  \nFor 35 years, the Electronic Frontier Foundation has been advancing our digital rights, including defending security researchers, encrypting the web, and fighting illegal surveillance. Donating equity to EFF can h"
-    },
-    {
-      "title": "Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy",
-      "url": "https://www.eff.org/deeplinks/2026/11/amazon-rings-new-indoor-surveillance-drone-not-compatible-privacy",
-      "source": "EFF",
-      "publishedAt": "Mon, 16 Nov 2026 17:58:26 +0000",
-      "category": "NEWS",
-      "summary": "Amazon Ring has finally announced their long-dreaded indoor drone, a small flying surveillance device connected to their security suite of products that can fly around your house filming and recording things. The device is supposedly designed to fly preset paths across your home and will also activa"
-    },
-    {
-      "title": "Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)",
-      "url": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
-      "source": "EFF",
-      "publishedAt": "Fri, 13 Nov 2026 21:29:31 +0000",
-      "category": "NEWS",
-      "summary": "Privacy, which companies were once happy to claim was all about personal choice, is now primed to affect everyone around you even more than it already did.\nMeta and Google’s smart glasses can record anything the owner is looking at or use artificial intelligence to describe it. Apple’s* Audio Intell"
     }
   ]
 }
