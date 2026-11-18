@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-18T14:46:51.832Z",
+  "last_updated": "2026-11-18T23:41:36.759Z",
   "articles": [
     {
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
@@ -42,6 +42,22 @@
       "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown s"
     },
     {
+      "title": "Outage Chaos: When Tech is too Big to Fail",
+      "url": "https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail",
+      "source": "EFF",
+      "publishedAt": "Wed, 18 Nov 2026 19:52:17 +0000",
+      "category": "NEWS",
+      "summary": "Outages happen, but we deserve a resilient internet where no one outage at one company can put people at risk and disrupt the global economy. We can only get there by addressing an over-reliance on a few cloud monopolists through effective antitrust laws and interoperability requirements.\nService ou"
+    },
+    {
+      "title": "Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes",
+      "url": "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance",
+      "source": "EFF",
+      "publishedAt": "Wed, 18 Nov 2026 15:10:53 +0000",
+      "category": "NEWS",
+      "summary": "In the new comic \"Surveillance Isn't Safety\"—available for free today— cartoonist Bryn Adams explores the growing movement against mass surveillance through their involvement in the community fight against Flock Safety in Cleveland, Ohio. It's a personal journey that will resonate widely with reside"
+    },
+    {
       "title": "Voters Reject ALPRs and Surveillance Tech at the Ballot Box",
       "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
       "source": "EFF",
@@ -64,22 +80,6 @@
       "publishedAt": "Tue, 17 Nov 2026 20:56:59 +0000",
       "category": "NEWS",
       "summary": "There are all sorts of reasons to be against the merger of Paramount and Warner Brothers-Discovery. There's the obvious problem of increasing concentration in the already pretty-concentrated film and TV industry. People have problems with Paramount's owner Skydance interfering  with its news coverag"
-    },
-    {
-      "title": "Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies",
-      "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-snowden-exposes-nsas-lies",
-      "source": "EFF",
-      "publishedAt": "Tue, 17 Nov 2026 16:00:25 +0000",
-      "category": "NEWS",
-      "summary": "By 2013, EFF had spent seven years arguing in court that the National Security Agency was sweeping up ordinary Americans’ communications, including through the secret room that whistleblower Mark Klein had exposed. The government would neither confirm nor deny it, and outside the courtroom the publi"
-    },
-    {
-      "title": "European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech",
-      "url": "https://www.eff.org/deeplinks/2026/11/european-commission-plan-give-frontex-trusted-flagger-status-threat-free-speech",
-      "source": "EFF",
-      "publishedAt": "Tue, 17 Nov 2026 11:33:26 +0000",
-      "category": "NEWS",
-      "summary": "EFF and 27 other human rights organizations called on the European Commission today to retract a dangerous proposal granting its border agency Frontex power to request that national authorities issue takedown orders for social media content and giving Frontext “trusted flagger” status under the Digi"
     }
   ]
 }
