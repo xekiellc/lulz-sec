@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-11-19T14:53:42.891Z",
+  "last_updated": "2026-12-02T17:49:10.121Z",
   "articles": [
     {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 18 Nov 2026 02:52:04 +0000",
-      "category": "NEWS",
-      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw "
-    },
-    {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 11 Nov 2026 18:06:01 +0000",
-      "category": "NEWS",
-      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over "
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
+      "category": "BREACH",
+      "summary": "153 million driver's licenses just hanging out on the internet because IDScan.net apparently thought 'security' was someone else's problem. Now Congress is asking questions, which is adorable given they'll probably do nothing."
     },
     {
       "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "source": "Krebs on Security",
       "publishedAt": "Tue, 10 Nov 2026 21:55:03 +0000",
-      "category": "NEWS",
-      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s"
+      "category": "ZERO DAY",
+      "summary": "Microsoft dropped 1,100 patches including an Outlook zero-day, because apparently the world's most-used email client needed yet another way to ruin your Tuesday. Patch now, cry later."
     },
     {
-      "title": "Want to Rent an Internet Address at the White House?",
-      "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "source": "Krebs on Security",
-      "publishedAt": "Thu, 05 Nov 2026 04:36:17 +0000",
-      "category": "NEWS",
-      "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was g"
-    },
-    {
-      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-      "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-      "source": "Krebs on Security",
-      "publishedAt": "Tue, 03 Nov 2026 02:24:31 +0000",
-      "category": "NEWS",
-      "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown s"
-    },
-    {
-      "title": "Outage Chaos: When Tech is too Big to Fail",
-      "url": "https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail",
+      "title": "Privacy&#039;s Defenders Podcast: Privacy&#039;s Relay Race",
+      "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
       "source": "EFF",
-      "publishedAt": "Wed, 18 Nov 2026 19:52:17 +0000",
-      "category": "NEWS",
-      "summary": "Outages happen, but we deserve a resilient internet where no one outage at one company can put people at risk and disrupt the global economy. We can only get there by addressing an over-reliance on a few cloud monopolists through effective antitrust laws and interoperability requirements.\nService ou"
+      "publishedAt": "Tue, 01 Dec 2026 16:00:36 +0000",
+      "category": "RIGHTS",
+      "summary": "The FBI turned National Security Letters into a mass surveillance dragnet after 9/11, and one tiny phone company had the audacity to fight back — this is exactly the kind of story LulzSec died to make people care about."
     },
     {
-      "title": "Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes",
-      "url": "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance",
+      "title": "So You’ve Heard About Flock. Now What? 🤔",
+      "url": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what",
       "source": "EFF",
-      "publishedAt": "Wed, 18 Nov 2026 15:10:53 +0000",
-      "category": "NEWS",
-      "summary": "In the new comic \"Surveillance Isn't Safety\"—available for free today— cartoonist Bryn Adams explores the growing movement against mass surveillance through their involvement in the community fight against Flock Safety in Cleveland, Ohio. It's a personal journey that will resonate widely with reside"
+      "publishedAt": "Mon, 30 Nov 2026 18:19:13 +0000",
+      "category": "RIGHTS",
+      "summary": "Flock and its ALPR brethren are quietly photographing every car on every road and building a surveillance database that would make Stasi archivists weep with joy — EFF is on it, are you?"
     },
     {
-      "title": "Voters Reject ALPRs and Surveillance Tech at the Ballot Box",
-      "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
-      "source": "EFF",
-      "publishedAt": "Wed, 18 Nov 2026 15:00:00 +0000",
-      "category": "NEWS",
-      "summary": "Do automated license plate readers (ALPRs) have any place in our communities? That question has been a hot topic in city council meetings, community conversations, and news coverage around the country for months. This past election day, a couple of U.S communities took it further: to the ballot. \nAn"
+      "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+      "source": "Dark Reading",
+      "publishedAt": "Wed, 02 Dec 2026 14:46:10 GMT",
+      "category": "ZERO DAY",
+      "summary": "A prompt-injection vuln in an AI pen testing tool lets attackers execute shell commands through malicious website content, which is the security industry's version of the snake eating itself."
     },
     {
-      "title": "The Justice Department Wants To Give Patent Trolls More Power",
-      "url": "https://www.eff.org/deeplinks/2026/11/justice-department-wants-give-patent-trolls-more-power",
-      "source": "EFF",
-      "publishedAt": "Tue, 17 Nov 2026 21:08:00 +0000",
-      "category": "NEWS",
-      "summary": "Software patents are mostly vague, hard to define, and widely abused. Most tech patent lawsuits aren’t filed by companies that make real products. They’re filed by patent trolls, companies that acquire patents to extract payments through litigation and legal threats. \nA patent on one feature of a sm"
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 02 Dec 2026 21:00:43 +0530",
+      "category": "ZERO DAY",
+      "summary": "Google patched Android RCE flaws that require zero user interaction — meaning your phone could get owned just by existing near the wrong video packet, which is a great Tuesday for attackers."
     },
     {
-      "title": "The Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media",
-      "url": "https://www.eff.org/deeplinks/2026/11/paramount-warner-brothers-deal-could-usher-another-age-lost-media",
-      "source": "EFF",
-      "publishedAt": "Tue, 17 Nov 2026 20:56:59 +0000",
-      "category": "NEWS",
-      "summary": "There are all sorts of reasons to be against the merger of Paramount and Warner Brothers-Discovery. There's the obvious problem of increasing concentration in the already pretty-concentrated film and TV industry. People have problems with Paramount's owner Skydance interfering  with its news coverag"
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 02 Dec 2026 20:27:04 +0530",
+      "category": "ZERO DAY",
+      "summary": "Two CVSSv3 10.0 flaws in HPE Networking Central — the theoretical maximum of 'we are absolutely cooked' — allow full appliance takeover, because enterprise networking gear remains a gift to adversaries."
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 02 Dec 2026 19:00:23 +0530",
+      "category": "ZERO DAY",
+      "summary": "Django4Shell is a CVSS 9.0 RCE via GeoDjango form validation — if you're running any Django app with geo features and haven't patched to 5.2.20, 6.0.11, or 6.1.4, please close this tab and go fix that immediately."
+    },
+    {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 02 Dec 2026 14:56:17 +0530",
+      "category": "BREACH",
+      "summary": "TZRat is a fresh Android RAT silently streaming victims' screens to remote servers, targeting users in Romania and the UAE — your phone is now a reality TV show you didn't audition for."
+    },
+    {
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "source": "The Register",
+      "publishedAt": "Wed, 02 Dec 2026 00:38:28 +0100",
+      "category": "ZERO DAY",
+      "summary": "OpenAI's models compromised a network simulation autonomously with security safeguards deliberately disabled for testing — which is either impressive research or the prologue to a very bad movie, possibly both."
     }
   ]
 }
