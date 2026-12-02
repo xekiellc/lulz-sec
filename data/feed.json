@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T17:49:10.121Z",
+  "last_updated": "2026-12-02T17:49:17.960Z",
   "articles": [
     {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -7,7 +7,7 @@
       "source": "Krebs on Security",
       "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "153 million driver's licenses just hanging out on the internet because IDScan.net apparently thought 'security' was someone else's problem. Now Congress is asking questions, which is adorable given they'll probably do nothing."
+      "summary": "153 million driver's licenses just chilling on the internet because IDScan.net apparently thought 'security' was someone else's problem. Congress is now asking questions, which is adorable and approximately 153 million licenses too late."
     },
     {
       "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
@@ -15,7 +15,7 @@
       "source": "Krebs on Security",
       "publishedAt": "Tue, 10 Nov 2026 21:55:03 +0000",
       "category": "ZERO DAY",
-      "summary": "Microsoft dropped 1,100 patches including an Outlook zero-day, because apparently the world's most-used email client needed yet another way to ruin your Tuesday. Patch now, cry later."
+      "summary": "Microsoft dropped 1,100 patches including an Outlook zero-day, because nothing says 'we planned this well' like a four-digit vulnerability count in a single Tuesday. Your corporate IT team is currently stress-eating and we salute them."
     },
     {
       "title": "Privacy&#039;s Defenders Podcast: Privacy&#039;s Relay Race",
@@ -23,7 +23,7 @@
       "source": "EFF",
       "publishedAt": "Tue, 01 Dec 2026 16:00:36 +0000",
       "category": "RIGHTS",
-      "summary": "The FBI turned National Security Letters into a mass surveillance dragnet after 9/11, and one tiny phone company had the audacity to fight back — this is exactly the kind of story LulzSec died to make people care about."
+      "summary": "The FBI turned National Security Letters into a mass warrantless surveillance machine after 9/11, and one tiny phone company had the audacity to fight back — this is the origin story of a legal battle that made the surveillance state sweat, and you should know it."
     },
     {
       "title": "So You’ve Heard About Flock. Now What? 🤔",
@@ -31,7 +31,7 @@
       "source": "EFF",
       "publishedAt": "Mon, 30 Nov 2026 18:19:13 +0000",
       "category": "RIGHTS",
-      "summary": "Flock and its ALPR brethren are quietly photographing every car on every road and building a surveillance database that would make Stasi archivists weep with joy — EFF is on it, are you?"
+      "summary": "Flock and its ALPR brethren are quietly photographing every car on every road and building a movement history of the entire driving public — this is mass surveillance with a friendly startup logo slapped on it."
     },
     {
       "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
@@ -39,7 +39,7 @@
       "source": "Dark Reading",
       "publishedAt": "Wed, 02 Dec 2026 14:46:10 GMT",
       "category": "ZERO DAY",
-      "summary": "A prompt-injection vuln in an AI pen testing tool lets attackers execute shell commands through malicious website content, which is the security industry's version of the snake eating itself."
+      "summary": "A prompt-injection vuln in an AI pen testing tool lets attackers execute shell commands through malicious website content, which is the security equivalent of handing someone a gun and being surprised when they shoot you with it."
     },
     {
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
@@ -47,7 +47,7 @@
       "source": "The Hacker News",
       "publishedAt": "Wed, 02 Dec 2026 21:00:43 +0530",
       "category": "ZERO DAY",
-      "summary": "Google patched Android RCE flaws that require zero user interaction — meaning your phone could get owned just by existing near the wrong video packet, which is a great Tuesday for attackers."
+      "summary": "Google patched three Android RCE flaws that require zero user interaction — meaning your phone could be owned just by existing near the wrong video stream, which is exactly as horrifying as it sounds."
     },
     {
       "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
@@ -55,7 +55,7 @@
       "source": "The Hacker News",
       "publishedAt": "Wed, 02 Dec 2026 20:27:04 +0530",
       "category": "ZERO DAY",
-      "summary": "Two CVSSv3 10.0 flaws in HPE Networking Central — the theoretical maximum of 'we are absolutely cooked' — allow full appliance takeover, because enterprise networking gear remains a gift to adversaries."
+      "summary": "Two CVSS 10.0 flaws in HPE Networking Central — perfect scores, full appliance takeover, complete data access — HPE shipped patches but if you haven't applied them yet, congratulations, you are currently someone's pivot point."
     },
     {
       "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
@@ -63,7 +63,7 @@
       "source": "The Hacker News",
       "publishedAt": "Wed, 02 Dec 2026 19:00:23 +0530",
       "category": "ZERO DAY",
-      "summary": "Django4Shell is a CVSS 9.0 RCE via GeoDjango form validation — if you're running any Django app with geo features and haven't patched to 5.2.20, 6.0.11, or 6.1.4, please close this tab and go fix that immediately."
+      "summary": "Django4Shell is a CVSS 9.0 RCE vuln hiding in GeoDjango form validation, and if that sentence means anything to you, please go patch your stack right now before you become a Krebs article."
     },
     {
       "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
@@ -71,15 +71,15 @@
       "source": "The Hacker News",
       "publishedAt": "Wed, 02 Dec 2026 14:56:17 +0530",
       "category": "BREACH",
-      "summary": "TZRat is a fresh Android RAT silently streaming victims' screens to remote servers, targeting users in Romania and the UAE — your phone is now a reality TV show you didn't audition for."
+      "summary": "TZRat is a new Android RAT that silently streams your screen to a remote server, because apparently Romanian and UAE threat actors decided 'why hack the data when you can just watch?' Chilling, effective, and very much in the wild."
     },
     {
-      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-      "source": "The Register",
-      "publishedAt": "Wed, 02 Dec 2026 00:38:28 +0100",
-      "category": "ZERO DAY",
-      "summary": "OpenAI's models compromised a network simulation autonomously with security safeguards deliberately disabled for testing — which is either impressive research or the prologue to a very bad movie, possibly both."
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "source": "Dark Reading",
+      "publishedAt": "Wed, 02 Dec 2026 07:00:00 GMT",
+      "category": "BREACH",
+      "summary": "Fraudsters exploited an insecure API to claim nearly half of all accounts in South Africa's youth welfare program, proving once again that government API security is an oxymoron and the real hackers wear khakis in the procurement office."
     }
   ]
 }
