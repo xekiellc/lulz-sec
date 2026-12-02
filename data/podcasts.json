@@ -1,6 +1,39 @@
 {
-  "last_updated": "2026-11-17T17:23:41.282Z",
+  "last_updated": "2026-12-02T17:50:08.841Z",
   "episodes": [
+    {
+      "type": "podcast",
+      "title": "Weev, Part 1",
+      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/7d9d5336-9826-4318-98b8-d621263fbe7b",
+      "source": "Malicious Life",
+      "host": "Ran Levi",
+      "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
+      "duration": "",
+      "category": "LEGENDS",
+      "editorial_note": "Weev walked so Aaron Swartz could run — the CFAA chewed them both up and spit them out, but the fight lives on."
+    },
+    {
+      "type": "podcast",
+      "title": "Weev, Part 2",
+      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/30142034-0c23-433e-85e6-e476fa7cc1e9",
+      "source": "Malicious Life",
+      "host": "Ran Levi",
+      "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
+      "duration": "",
+      "category": "RIGHTS",
+      "editorial_note": "The EFF finally showed up to the CFAA fight — better late than never when the law itself is the exploit."
+    },
+    {
+      "type": "podcast",
+      "title": "Cuckoo Spear [B-Side]",
+      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/2dfca5a6-8223-4550-b326-083e52edc2c3",
+      "source": "Malicious Life",
+      "host": "Ran Levi",
+      "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
+      "duration": "",
+      "category": "ZERO DAY",
+      "editorial_note": "APT-10 dropping LODEINFO on Japanese infrastructure is nation-state hacking at its most brazen — take notes and patch faster."
+    },
     {
       "type": "youtube",
       "category": "LULZSEC",
