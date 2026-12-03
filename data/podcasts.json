@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T17:50:08.841Z",
+  "last_updated": "2026-12-03T08:47:25.017Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev walked so Aaron Swartz could run — the CFAA chewed them both up and spit them out, but the fight lives on."
+      "editorial_note": "Weev vs the CFAA — because sometimes the most dangerous exploit is a law written by people who've never touched a keyboard."
     },
     {
       "type": "podcast",
@@ -21,7 +21,7 @@
       "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
       "duration": "",
       "category": "RIGHTS",
-      "editorial_note": "The EFF finally showed up to the CFAA fight — better late than never when the law itself is the exploit."
+      "editorial_note": "The EFF finally shows up to the fight — better late than never when the whole internet is on trial."
     },
     {
       "type": "podcast",
@@ -32,7 +32,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "ZERO DAY",
-      "editorial_note": "APT-10 dropping LODEINFO on Japanese infrastructure is nation-state hacking at its most brazen — take notes and patch faster."
+      "editorial_note": "APT-10 dropping LODEINFO backdoors on Japanese infrastructure — nation-state hacking is just state-sponsored LulzSec with a bigger budget and no sense of humor."
     },
     {
       "type": "youtube",
