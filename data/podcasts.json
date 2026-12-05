@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T08:47:30.899Z",
+  "last_updated": "2026-12-05T08:47:06.702Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev walked so Aaron Swartz could remind us the CFAA is a weapon, not a law — Part 2 of the EFF stepping up when it mattered most."
+      "editorial_note": "Weev vs the CFAA — because the law that killed Aaron Swartz is still out here ruining lives and someone has to keep score."
     },
     {
       "type": "podcast",
@@ -20,8 +20,8 @@
       "host": "Ran Levi",
       "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
       "duration": "",
-      "category": "LEGENDS",
-      "editorial_note": "Before Weev became complicated, he was a thorn in the side of a broken legal system — start here and decide for yourself what a digital outlaw looks like."
+      "category": "RIGHTS",
+      "editorial_note": "EFF finally showed up to the Weev appeal and proved that even the good guys need a nudge before they fight the surveillance state's favorite blunt instrument."
     },
     {
       "type": "podcast",
@@ -32,7 +32,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "ZERO DAY",
-      "editorial_note": "APT-10 ghost-walking through Japanese infrastructure with LODEINFO is exactly the nation-state backdoor tradecraft your threat model needs to understand."
+      "editorial_note": "APT-10 is out here dropping LODEINFO on Japanese infrastructure like it's a Tuesday — nation-state hacking as a spectator sport, and you've got the best seats."
     },
     {
       "type": "youtube",
