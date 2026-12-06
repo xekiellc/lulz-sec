@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T08:47:06.702Z",
+  "last_updated": "2026-12-06T08:47:37.795Z",
   "episodes": [
     {
       "type": "podcast",
@@ -9,8 +9,8 @@
       "host": "Ran Levi",
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
-      "category": "LEGENDS",
-      "editorial_note": "Weev vs the CFAA — because the law that killed Aaron Swartz is still out here ruining lives and someone has to keep score."
+      "category": "RIGHTS",
+      "editorial_note": "Weev vs the CFAA — because criminalizing curiosity is how empires fall, and the EFF finally showed up to the fight."
     },
     {
       "type": "podcast",
@@ -21,7 +21,7 @@
       "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
       "duration": "",
       "category": "RIGHTS",
-      "editorial_note": "EFF finally showed up to the Weev appeal and proved that even the good guys need a nudge before they fight the surveillance state's favorite blunt instrument."
+      "editorial_note": "The appeal that reminded everyone the CFAA is a weapon against hackers, not a shield for the people — Weev's war continues."
     },
     {
       "type": "podcast",
@@ -32,7 +32,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "ZERO DAY",
-      "editorial_note": "APT-10 is out here dropping LODEINFO on Japanese infrastructure like it's a Tuesday — nation-state hacking as a spectator sport, and you've got the best seats."
+      "editorial_note": "APT-10 dropping LODEINFO backdoors on Japanese infrastructure — nation-state hacking is just state-sponsored LulzSec with worse fashion."
     },
     {
       "type": "youtube",
