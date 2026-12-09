@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T08:48:10.547Z",
+  "last_updated": "2026-12-09T08:47:17.013Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "RIGHTS",
-      "editorial_note": "Weev vs the CFAA — because criminalizing curiosity is the oldest trick in the government's playbook."
+      "editorial_note": "Weev vs the CFAA: when a troll becomes a test case for the most broken law in tech history."
     },
     {
       "type": "podcast",
@@ -21,7 +21,7 @@
       "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
       "duration": "",
       "category": "RIGHTS",
-      "editorial_note": "EFF finally showed up to the fight — better late than never when the CFAA is eating people alive."
+      "editorial_note": "EFF finally shows up to the party — better late than never when the whole internet's freedom is on the line."
     },
     {
       "type": "podcast",
@@ -32,7 +32,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "ZERO DAY",
-      "editorial_note": "APT-10 dropping LODEINFO on Japanese infrastructure — nation-state hacking is just cyberwar with a diplomatic smile."
+      "editorial_note": "APT-10 dropping LODEINFO like it's gift wrap — nation-state backdoors don't get more textbook than this."
     },
     {
       "type": "youtube",
