@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T08:47:17.013Z",
+  "last_updated": "2026-12-10T08:47:28.006Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "RIGHTS",
-      "editorial_note": "Weev vs the CFAA: when a troll becomes a test case for the most broken law in tech history."
+      "editorial_note": "Weev vs the CFAA — because criminalizing curiosity is how empires die from the inside."
     },
     {
       "type": "podcast",
@@ -20,8 +20,8 @@
       "host": "Ran Levi",
       "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
       "duration": "",
-      "category": "RIGHTS",
-      "editorial_note": "EFF finally shows up to the party — better late than never when the whole internet's freedom is on the line."
+      "category": "LEGENDS",
+      "editorial_note": "The EFF finally showed up to fight the law that's been used to bury every digital rebel since forever."
     },
     {
       "type": "podcast",
@@ -32,7 +32,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "ZERO DAY",
-      "editorial_note": "APT-10 dropping LODEINFO like it's gift wrap — nation-state backdoors don't get more textbook than this."
+      "editorial_note": "APT-10 dropping LODEINFO backdoors on Japanese infrastructure — nation-state hacking is just state-sponsored LulzSec with a bigger budget."
     },
     {
       "type": "youtube",
