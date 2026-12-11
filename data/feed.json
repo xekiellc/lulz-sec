@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-02T17:49:17.960Z",
+  "last_updated": "2026-12-11T06:16:22.610Z",
   "articles": [
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "153 million driver's licenses just chilling on the internet because IDScan.net apparently thought 'security' was someone else's problem. Congress is now asking questions, which is adorable and approximately 153 million licenses too late."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft playing whack-a-mole with 1,300+ vulns while Outlook Web Access burns unpatched—the exchange rate on security theater just hit an all-time high."
     },
     {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica",
+      "publishedAt": "Thu, 10 Dec 2026 21:02:53 +0000",
+      "category": "ZERO DAY",
+      "summary": "NemesIIS is turning thousands of Windows boxes into free-for-all piñatas and nobody's even noticed yet—mass exploitation in stealth mode is the new black."
+    },
+    {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 11 Dec 2026 00:14:25 +0530",
+      "category": "ZERO DAY",
+      "summary": "Fortinet's crown jewels (FortiManager/FortiAnalyzer) getting zero-clicked into oblivion with a 9.6 CVSS auth bypass—the irony of infrastructure defenders becoming the defended against is *chef's kiss*."
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 10 Dec 2026 23:48:28 +0530",
+      "category": "ZERO DAY",
+      "summary": "Palo Alto Networks' PAN-OS SAML validation is so broken it's being actively exploited to detonate firewalls—signature validation failure means your perimeter just became a suggestion."
+    },
+    {
+      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+      "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+      "source": "The Register",
+      "publishedAt": "Thu, 10 Dec 2026 18:10:00 +0100",
+      "category": "ZERO DAY",
+      "summary": "Cisco Secure Email Gateway has an RCE with no workaround, only prayers and patches—the irony of secure email becoming insecure email is not lost on us."
+    },
+    {
+      "title": "CTO of &#8216;RansomwareHelp&#8217; Indicted for Wire Fraud",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
       "source": "Krebs on Security",
-      "publishedAt": "Tue, 10 Nov 2026 21:55:03 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft dropped 1,100 patches including an Outlook zero-day, because nothing says 'we planned this well' like a four-digit vulnerability count in a single Tuesday. Your corporate IT team is currently stress-eating and we salute them."
-    },
-    {
-      "title": "Privacy&#039;s Defenders Podcast: Privacy&#039;s Relay Race",
-      "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
-      "source": "EFF",
-      "publishedAt": "Tue, 01 Dec 2026 16:00:36 +0000",
-      "category": "RIGHTS",
-      "summary": "The FBI turned National Security Letters into a mass warrantless surveillance machine after 9/11, and one tiny phone company had the audacity to fight back — this is the origin story of a legal battle that made the surveillance state sweat, and you should know it."
-    },
-    {
-      "title": "So You’ve Heard About Flock. Now What? 🤔",
-      "url": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what",
-      "source": "EFF",
-      "publishedAt": "Mon, 30 Nov 2026 18:19:13 +0000",
-      "category": "RIGHTS",
-      "summary": "Flock and its ALPR brethren are quietly photographing every car on every road and building a movement history of the entire driving public — this is mass surveillance with a friendly startup logo slapped on it."
-    },
-    {
-      "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-      "source": "Dark Reading",
-      "publishedAt": "Wed, 02 Dec 2026 14:46:10 GMT",
-      "category": "ZERO DAY",
-      "summary": "A prompt-injection vuln in an AI pen testing tool lets attackers execute shell commands through malicious website content, which is the security equivalent of handing someone a gun and being surprised when they shoot you with it."
-    },
-    {
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 02 Dec 2026 21:00:43 +0530",
-      "category": "ZERO DAY",
-      "summary": "Google patched three Android RCE flaws that require zero user interaction — meaning your phone could be owned just by existing near the wrong video stream, which is exactly as horrifying as it sounds."
-    },
-    {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 02 Dec 2026 20:27:04 +0530",
-      "category": "ZERO DAY",
-      "summary": "Two CVSS 10.0 flaws in HPE Networking Central — perfect scores, full appliance takeover, complete data access — HPE shipped patches but if you haven't applied them yet, congratulations, you are currently someone's pivot point."
-    },
-    {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 02 Dec 2026 19:00:23 +0530",
-      "category": "ZERO DAY",
-      "summary": "Django4Shell is a CVSS 9.0 RCE vuln hiding in GeoDjango form validation, and if that sentence means anything to you, please go patch your stack right now before you become a Krebs article."
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 02 Dec 2026 14:56:17 +0530",
+      "publishedAt": "Sat, 21 Nov 2026 00:36:39 +0000",
       "category": "BREACH",
-      "summary": "TZRat is a new Android RAT that silently streams your screen to a remote server, because apparently Romanian and UAE threat actors decided 'why hack the data when you can just watch?' Chilling, effective, and very much in the wild."
+      "summary": "RansomwareHelp's CTO got busted for literally just... paying the bad guys and calling it recovery—a six-year wire fraud scam proving that some businesses ARE the ransomware."
     },
     {
-      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-      "source": "Dark Reading",
-      "publishedAt": "Wed, 02 Dec 2026 07:00:00 GMT",
-      "category": "BREACH",
-      "summary": "Fraudsters exploited an insecure API to claim nearly half of all accounts in South Africa's youth welfare program, proving once again that government API security is an oxymoron and the real hackers wear khakis in the procurement office."
+      "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
+      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
+      "source": "The Intercept",
+      "publishedAt": "Wed, 09 Dec 2026 22:51:18 +0000",
+      "category": "RIGHTS",
+      "summary": "Dems and Republicans tag-teaming to sneak a three-year FISA 702 extension into must-pass bills—domestic mass surveillance got a stealth patch from both sides of the aisle."
+    },
+    {
+      "title": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
+      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "category": "RIGHTS",
+      "summary": "CBP ordered to build an app to hunt down US citizens with warrants—border patrol just became internal surveillance with a smartphone, because why build one surveillance state when you can build two?"
+    },
+    {
+      "title": "EFF Fights for the Right to Post Repair Guides Online",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+      "source": "EFF",
+      "publishedAt": "Thu, 10 Dec 2026 21:48:27 +0000",
+      "category": "WHITE HAT",
+      "summary": "EFF fighting to keep repair guides online while manufacturers weaponize copyright—iFixit's battle for right-to-repair is the whitest hat move in a world of DMCA thuggery."
+    },
+    {
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 10 Dec 2026 23:13:18 +0530",
+      "category": "ZERO DAY",
+      "summary": "orjson hits 238M monthly downloads with unpatched code execution flaws—a JSON library becoming a supply chain grenade, courtesy of Trail of Bits and OpenAI's inconvenient truth."
     }
   ]
 }
