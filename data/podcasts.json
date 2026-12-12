@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T08:45:24.684Z",
+  "last_updated": "2026-12-12T08:45:24.699Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev's appeal victory shows the EFF finally stepping up against the CFAA—digital freedom isn't free."
+      "editorial_note": "Weev's appeal and EFF's crucial intervention against the CFAA tyranny—the fight continues."
     },
     {
       "type": "podcast",
@@ -21,18 +21,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev vs. the CFAA: when hackers become martyrs fighting unjust laws, legends are born."
-    },
-    {
-      "type": "podcast",
-      "title": "Weev, Part 2",
-      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/30142034-0c23-433e-85e6-e476fa7cc1e9",
-      "source": "Malicious Life",
-      "host": "Ran Levi",
-      "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
-      "duration": "",
-      "category": "ZERO DAY",
-      "editorial_note": "Nation-state malware and sophisticated backdoors: when the real threats wear uniforms."
+      "editorial_note": "Weev vs. the CFAA: when hackers become martyrs fighting unjust laws like Swartz before him."
     },
     {
       "type": "youtube",
