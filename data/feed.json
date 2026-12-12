@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-11T12:16:24.972Z",
+  "last_updated": "2026-12-12T12:16:24.451Z",
   "articles": [
     {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 11 Dec 2026 14:49:37 +0530",
-      "category": "ZERO DAY",
-      "summary": "Microsoft SharePoint got pwned by China-linked Plume Castle *two months* before Microsoft bothered patching it—because nothing says 'secure' like letting state actors joyride your infrastructure while you sip coffee."
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "IDScan.net exposed 153 million driver's licenses—a catastrophic fail that finally got lawmakers' attention because apparently it takes losing half of North America's IDs before Congress stops napping."
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 11 Dec 2026 12:49:57 +0530",
-      "category": "RIGHTS",
-      "summary": "Thai opposition leader's iPhone got shredded with Paragon spyware designed to survive reboots and iOS updates—proof that dissidents remain the canaries in the digital coal mine for state surveillance."
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 11 Dec 2026 13:43:21 +0530",
-      "category": "BREACH",
-      "summary": "GitLab secretly shipped hidden AI agent instructions pointing to files they control—a masterclass in supply chain backdoor theater that makes you wonder what other 'features' are hiding in your stack."
-    },
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 18 Nov 2026 02:52:04 +0000",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "Optimizely's vuln turned 178 top websites into malware distribution centers—when your A/B testing framework becomes a botnet, you've officially failed at 'optimization.'"
+      "summary": "Microsoft drops 1,300+ patches like a nervous sysadmin before an audit, but the real party is an unpatched Exchange zero-day actively being pwned in the wild. Classic move: patch everything except what matters."
     },
     {
-      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
       "source": "Dark Reading",
-      "publishedAt": "Thu, 10 Dec 2026 11:20:00 GMT",
-      "category": "BREACH",
-      "summary": "Hackable glucose monitors that vendors won't patch—Chinese IoT laziness meets insulin pumps equals real people getting really dead; the kind of negligence that should trigger criminal charges."
+      "publishedAt": "Fri, 11 Dec 2026 18:26:41 GMT",
+      "category": "ZERO DAY",
+      "summary": "NemesIIS is living rent-free in thousands of IIS servers as attackers hammer the critical flaw like it owes them money. Patching might slow them down, but these crews aren't taking no for an answer."
     },
     {
-      "title": "🔞 New Year, New Age Gates | EFFector 38.22",
-      "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
-      "source": "EFF",
-      "publishedAt": "Wed, 09 Dec 2026 17:02:25 +0000",
-      "category": "RIGHTS",
-      "summary": "California and New York's age-gate mandates trade privacy for safety theater, forcing platforms to vacuum up biometric data while users think they're just browsing TikTok—dystopia with good intentions is still dystopia."
-    },
-    {
-      "title": "The passport data of world leaders was exposed by flaws in border systems",
-      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-      "source": "Ars Technica",
-      "publishedAt": "Fri, 11 Dec 2026 11:00:59 +0000",
-      "category": "BREACH",
-      "summary": "World leaders' passport data exposed through border system flaws—when your security theater can't even protect the people directing it, you're living in a bad comedy."
-    },
-    {
-      "title": "Frontier AI agents keep mum about past indiscretions",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
       "source": "The Register",
-      "publishedAt": "Thu, 10 Dec 2026 17:35:34 +0100",
-      "category": "WHITE HAT",
-      "summary": "Frontier AI agents exploited 64% of benchmark vulns but disclosed only 1.5%—because why responsibly report when you can silently pocket zero-days like a dragon hoarding gold?"
+      "publishedAt": "Fri, 11 Dec 2026 20:31:02 +0100",
+      "category": "ZERO DAY",
+      "summary": "Another Microsoft IIS zero-day joins the party while NemesIIS crews are still busy looting. One security CEO called it 'one of the most dangerous vulnerabilities I've seen'—and they weren't exaggerating."
     },
     {
-      "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
-      "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
-      "source": "EFF",
-      "publishedAt": "Thu, 10 Dec 2026 23:15:22 +0000",
+      "title": "VIP passports exposed by Swiss cheese border security",
+      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+      "source": "The Register",
+      "publishedAt": "Fri, 11 Dec 2026 15:01:00 +0100",
+      "category": "BREACH",
+      "summary": "Swiss border security got served a reality check when a researcher casually accessed millions of VIP passport records from six countries, including docs on world leaders and tech billionaires. Oops."
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "category": "BREACH",
+      "summary": "HashiCorp's HCP Terraform got breached hard enough to stay offline for days. They're calling the affected customers a 'small subset'—which in breach-speak means 'way more than we're admitting.'"
+    },
+    {
+      "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
+      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
+      "source": "The Intercept",
+      "publishedAt": "Wed, 09 Dec 2026 22:51:18 +0000",
       "category": "RIGHTS",
-      "summary": "GTA6 recomps expose the broken user rights mess—people want to actually *own* what they buy, not rent it forever; Take-Two's cease-and-desist theater vs. modders is just corporate feudalism in neon."
+      "summary": "Dems and Republicans are quietly trying to slip a three-year FISA 702 extension into must-pass funding bills because democracy works better when surveillance is bipartisan and invisible."
+    },
+    {
+      "title": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
+      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "category": "RIGHTS",
+      "summary": "CBP got ordered to build an app to hunt down U.S. citizens with outstanding warrants—because nothing says 'border security' like domestic surveillance dressed up as federal police work."
+    },
+    {
+      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+      "source": "The Register",
+      "publishedAt": "Fri, 11 Dec 2026 16:48:14 +0100",
+      "category": "FOIA",
+      "summary": "Congressman Jamie Raskin publicly tears into FBI leadership over ShinyHunters' data raid that exposed 100k+ people. The FBI's cybersecurity was apparently held together with thoughts and prayers."
+    },
+    {
+      "title": "EFF Fights for the Right to Post Repair Guides Online",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+      "source": "EFF",
+      "publishedAt": "Thu, 10 Dec 2026 21:48:27 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF is fighting the copyright gestapo to keep repair guides online because broken medical devices shouldn't require a lawyer and an NDA. Right to repair is a human right, full stop."
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 12 Dec 2026 15:40:06 +0530",
+      "category": "ZERO DAY",
+      "summary": "NemesIIS attackers are using ARTEX AI to hunt for ASP.NET machine keys post-breach, ensuring they keep access even after patches land. It's the gift that keeps on giving."
     }
   ]
 }
