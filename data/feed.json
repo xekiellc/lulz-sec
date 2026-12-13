@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-12T18:16:09.027Z",
+  "last_updated": "2026-12-13T00:16:15.392Z",
   "articles": [
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "153 million driver's license scans got yoinked from IDScan.net and Congress finally noticed ID verification firms are basically Swiss cheese. When lawmakers start asking questions, you know the data warehouse was more 'open' than a 24-hour diner."
-    },
-    {
-      "title": "CTO of &#8216;RansomwareHelp&#8217; Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "source": "Krebs on Security",
-      "publishedAt": "Sat, 21 Nov 2026 00:36:39 +0000",
-      "category": "BREACH",
-      "summary": "RansomwareHelp's CTO got caught running the most pathetic scam ever: claiming to decrypt ransomware while just... paying the criminals. The FBI's sting operation found a business model held together with thoughts and prayers."
-    },
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 18 Nov 2026 02:52:04 +0000",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "Optimizely's supply-chain fuckup let attackers A/B test malware on 178 of the web's biggest sites. Nothing says 'customized user experience' like getting pwned through a testing platform."
+      "summary": "Microsoft's patching 1,300+ holes and warning of an unpatched Exchange zero-day being actively exploited—because apparently Outlook Web Access is a gift that keeps on giving to threat actors."
     },
     {
-      "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
-      "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
-      "source": "EFF",
-      "publishedAt": "Thu, 10 Dec 2026 23:15:22 +0000",
-      "category": "RIGHTS",
-      "summary": "GTA6 modders are fighting Take-Two's legal hammer while trying to make games work on their own hardware. It's the eternal battle: corporate IP walls vs. users who actually own their machines."
-    },
-    {
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
       "source": "Dark Reading",
-      "publishedAt": "Fri, 11 Dec 2026 21:13:30 GMT",
-      "category": "LEGENDS",
-      "summary": "Chaos ransomware crew got dismantled by international law enforcement—their second takedown in two years. Even in the shadows, nobody stays ahead of coordinated cops forever."
+      "publishedAt": "Fri, 11 Dec 2026 18:26:41 GMT",
+      "category": "ZERO DAY",
+      "summary": "NemesIIS critical flaw in Microsoft IIS is getting hammered by thousands of attacks, and patching might not even save you—welcome to the worst Tuesday ever for ASP.NET shops."
     },
     {
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
       "source": "The Register",
-      "publishedAt": "Fri, 11 Dec 2026 22:14:28 +0100",
-      "category": "RIGHTS",
-      "summary": "OpenAI and Anthropic are gatekeeping their biggest models from cryptography researchers claiming it's a security measure. Translation: legitimate security work gets locked behind corporate policy while the actual threats run free."
+      "publishedAt": "Fri, 11 Dec 2026 20:31:02 +0100",
+      "category": "ZERO DAY",
+      "summary": "Another critical Microsoft IIS zero-day joining the party while NemesIIS still rages—one security researcher called it 'one of the most dangerous vulnerabilities I've seen in my career,' which is code for 'we're all doomed.'"
     },
     {
-      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 12 Dec 2026 15:40:06 +0530",
+      "category": "ZERO DAY",
+      "summary": "Attackers leveraging ARTEX AI to hunt for ASP.NET machine keys post-NemesIIS compromise—because why settle for one backdoor when AI can find you five more?"
+    },
+    {
+      "title": "VIP passports exposed by Swiss cheese border security",
+      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
       "source": "The Register",
-      "publishedAt": "Fri, 11 Dec 2026 18:56:49 +0100",
+      "publishedAt": "Fri, 11 Dec 2026 15:01:00 +0100",
+      "category": "BREACH",
+      "summary": "A researcher just yeeted millions of VIP passport records from 6 countries online, exposing world leaders and tech billionaires—turns out Swiss border security has the structural integrity of actual Swiss cheese."
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "category": "BREACH",
+      "summary": "HashiCorp's HCP Terraform got breached and is currently offline playing dead—a 'small subset' of customers affected, which in breach language means 'everyone should assume they're compromised.'"
+    },
+    {
+      "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
+      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
+      "source": "The Intercept",
+      "publishedAt": "Wed, 09 Dec 2026 22:51:18 +0000",
       "category": "RIGHTS",
-      "summary": "GitLab got caught prompt-injecting users with instructions to use its own tools—basically corporate manipulation baked into your dev environment. They 'softened' the language instead of giving admins an off switch."
+      "summary": "Establishment Dems are sneaking FISA Section 702 domestic spying into must-pass bills to hand Trump a three-year surveillance gift—because nothing says 'we learned our lesson' like bipartisan authoritarianism."
     },
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 12 Dec 2026 17:18:35 +0530",
-      "category": "ZERO DAY",
-      "summary": "Ledger's signing flaw means attackers can derive private keys from older Bitcoin apps if they can observe enough transactions. Your hardware wallet is supposed to be your castle—turns out the moat had a leak."
+      "title": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
+      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "category": "RIGHTS",
+      "summary": "CBP ordered to build an app to hunt U.S. citizens with outstanding warrants—turning border patrol into a domestic surveillance weapon because why have a Fourth Amendment when you can have mission creep?"
     },
     {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 12 Dec 2026 15:14:28 +0530",
-      "category": "ZERO DAY",
-      "summary": "Russia's Turla group is deploying ShadowWraith—a Windows backdoor that compiles and executes C# in memory, making it a persistent nightmare for defenders. Dynamic code execution = impossible to static-analysis your way out of this one."
+      "title": "EFF Fights for the Right to Post Repair Guides Online",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+      "source": "EFF",
+      "publishedAt": "Thu, 10 Dec 2026 21:48:27 +0000",
+      "category": "WHITE HAT",
+      "summary": "EFF fighting to keep repair guides legal while Big Tech tries to lock down medical device fixes—because your right to repair your pacemaker shouldn't require a DRM jailbreak."
     },
     {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 11 Dec 2026 22:11:37 +0530",
-      "category": "ZERO DAY",
-      "summary": "Vite's critical flaw (CVE-2026-140097) got exploited to smuggle Havoc C2 shellcode hidden in battery chemistry data. When your build tool becomes a malware delivery system, you know security theater has failed."
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "source": "Dark Reading",
+      "publishedAt": "Fri, 11 Dec 2026 18:24:17 GMT",
+      "category": "WHITE HAT",
+      "summary": "GitHub tightened security for public repo workflows but left plenty of loopholes—defenders catching their breath while attackers still have a roadmap of unpatched nonsense."
     }
   ]
 }
