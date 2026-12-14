@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-14T00:16:24.097Z",
+  "last_updated": "2026-12-14T18:16:23.991Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+      "source": "The Register",
+      "publishedAt": "Mon, 14 Dec 2026 15:31:00 +0100",
+      "category": "ZERO DAY",
+      "summary": "Microsoft's NemesIIS nightmare just got worse—a critical .NET flaw is getting absolutely hammered by ransomware crews, and evidence suggests US government systems are already on the menu. This is what happens when you patch slowly and patch badly."
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "publishedAt": "Mon, 14 Dec 2026 18:46:33 +0530",
+      "category": "LEGENDS",
+      "summary": "Kryptos Logic, a US security firm, was literally selling zero-days to Predator spyware operators for years—turning surveillance weapons against journalists and activists worldwide. Nothing says 'American values' like funding the tools of oppression."
+    },
+    {
+      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+      "source": "The Register",
+      "publishedAt": "Mon, 14 Dec 2026 17:34:00 +0100",
+      "category": "LEGENDS",
+      "summary": "Predator spyware was a useless brick until a US vendor handed it the keys—Amnesty and Lighthouse Reports caught the receipts showing how American tech enabled mass digital surveillance across the globe. The hypocrisy is *chef's kiss*."
+    },
+    {
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "source": "The Hacker News",
+      "publishedAt": "Mon, 14 Dec 2026 22:31:55 +0530",
+      "category": "BREACH",
+      "summary": "Attackers spoofed over 100 brands (GitHub, Cisco, UBS—the whole gang) using a Microsoft 365 flaw to bypass email auth and land straight in inboxes. If you thought enterprise security was a joke, Microsoft just delivered the punchline."
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft's patching 1,300+ holes like a digital whack-a-mole, but the Exchange zero-day in Outlook Web Access is already being weaponized—because coordinated disclosure is apparently a suggestion, not a law."
-    },
-    {
-      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-      "source": "Dark Reading",
-      "publishedAt": "Fri, 11 Dec 2026 18:26:41 GMT",
-      "category": "ZERO DAY",
-      "summary": "NemesIIS is turning into the gift that keeps on giving—thousands of active exploitations against IIS, and patching won't save you if attackers already own your keys."
-    },
-    {
-      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-      "source": "The Register",
-      "publishedAt": "Fri, 11 Dec 2026 20:31:02 +0100",
-      "category": "ZERO DAY",
-      "summary": "Another critical IIS zero-day dropping while NemesIIS is still warm—this is what happens when you build infrastructure on 20-year-old foundations and hope nobody notices."
-    },
-    {
-      "title": "VIP passports exposed by Swiss cheese border security",
-      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-      "source": "The Register",
-      "publishedAt": "Fri, 11 Dec 2026 15:01:00 +0100",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "Swiss border security proved to be actual Swiss cheese: a researcher walked out with millions of VIP passport records from six countries, including world leaders and billionaires—operational security theater at its finest."
+      "summary": "IDScan.net leaked 153 million driver's licenses—a catastrophic fail in ID verification that lawmakers are now circling like sharks. When companies ignore disclosure timelines, Congress eventually shows up with subpoenas."
     },
     {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+      "source": "The Register",
+      "publishedAt": "Mon, 14 Dec 2026 18:10:38 +0100",
       "category": "BREACH",
-      "summary": "HashiCorp's HCP Terraform got breached hard enough to take the entire service offline; calling it a 'small subset' of customers affected is corporate damage control at peak comedy."
+      "summary": "Operation Dystopia took down Akira ransomware: 300+ servers seized, €3M in extorted funds recovered, multiple arrests across the globe. This is what international law enforcement looks like when it actually *works*—and Russia conveniently stayed home."
     },
     {
-      "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
-      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
-      "source": "The Intercept",
-      "publishedAt": "Wed, 09 Dec 2026 22:51:18 +0000",
-      "category": "RIGHTS",
-      "summary": "Dems and Republicans tag-teaming to slip FISA 702 extension into must-pass bills—because why let Congress actually debate surveillance when you can just... sneak it through?"
-    },
-    {
-      "title": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
-      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
-      "category": "RIGHTS",
-      "summary": "CBP ordered to build an app for hunting U.S. citizens with outstanding warrants—mission creep so obvious it's wearing a neon sign, and nobody's stopping it."
-    },
-    {
-      "title": "EFF Fights for the Right to Post Repair Guides Online",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+      "title": "EFF Launches Tool to Help People Take Control of AI",
+      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
       "source": "EFF",
-      "publishedAt": "Thu, 10 Dec 2026 21:48:27 +0000",
+      "publishedAt": "Mon, 14 Dec 2026 17:00:31 +0000",
       "category": "RIGHTS",
-      "summary": "EFF fighting to keep repair guides legal while corporations desperately want to own the right to fix your own broken medical devices—because controlling your stuff is definitely more important than saving lives."
+      "summary": "EFF just launched 'Just the Links'—a browser extension that lets you block AI overviews and take back your search results. Because your data shouldn't be a training dataset for Silicon Valley's next vapid chatbot."
     },
     {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 12 Dec 2026 15:40:06 +0530",
-      "category": "ZERO DAY",
-      "summary": "ARTEX AI helping NemesIIS attackers hunt ASP.NET machine keys for persistent access—it's like giving hackers a robot detective specifically designed to find backdoors you thought you patched."
+      "title": "Who&#039;s Watching AI? We Are. Tell Your AI: We Say Hi.",
+      "url": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
+      "source": "EFF",
+      "publishedAt": "Fri, 11 Dec 2026 20:27:49 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF's 'Who's Watching AI?' campaign goes straight for the jugular: AI is creeping into your life without permission, making decisions about you that you never agreed to. Time to get angry and organize."
     },
     {
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
       "source": "Dark Reading",
-      "publishedAt": "Fri, 11 Dec 2026 18:24:17 GMT",
-      "category": "WHITE HAT",
-      "summary": "GitHub patches one exploited workflow loophole, but security researchers confirm dozens remain—whack-a-mole continues at development's most critical chokepoint."
+      "publishedAt": "Mon, 14 Dec 2026 15:33:19 GMT",
+      "category": "ZERO DAY",
+      "summary": "Shai-Hulud supply chain worm returns, now targeting AI coding agents with 400+ compromised repos across 50 GitHub accounts. The malware arms race just entered the LLM era, and defenders are scrambling."
+    },
+    {
+      "title": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
+      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/",
+      "source": "The Intercept",
+      "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "category": "FOIA",
+      "summary": "DHS Chief Markwayne Mullin got caught red-handed lying under oath about ICE training—ICE officials blew the whistle, and now his testimony is officially bullshit. This is what accountability looks like when the receipts exist."
     }
   ]
 }
