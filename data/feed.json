@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-13T18:16:18.697Z",
+  "last_updated": "2026-12-14T00:16:24.097Z",
   "articles": [
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "ID verification firms got caught with their pants down—153 million driver's licenses exposed, and now Congress is finally asking uncomfortable questions about why these companies treat security like a hobby project."
-    },
-    {
-      "title": "CTO of &#8216;RansomwareHelp&#8217; Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "source": "Krebs on Security",
-      "publishedAt": "Sat, 21 Nov 2026 00:36:39 +0000",
-      "category": "BREACH",
-      "summary": "RansomwareHelp's CTO tried to cosplay as a data recovery expert while literally just paying off ransomware gangs—wire fraud charges incoming for one of the most audacious grifts in recent memory."
-    },
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 18 Nov 2026 02:52:04 +0000",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "Optimizely vulnerability turned 178 major websites into malware vending machines—a supply chain attack that proves even 'trusted' third parties are just one oversight away from burning down the internet."
+      "summary": "Microsoft's patching 1,300+ holes like a digital whack-a-mole, but the Exchange zero-day in Outlook Web Access is already being weaponized—because coordinated disclosure is apparently a suggestion, not a law."
     },
     {
-      "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
-      "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
-      "source": "EFF",
-      "publishedAt": "Thu, 10 Dec 2026 23:15:22 +0000",
-      "category": "RIGHTS",
-      "summary": "GTA VI modders vs. Take-Two's legal sledgehammer highlights the fundamental disconnect between what users actually own and what corporations pretend they do—a beautiful mess of digital rights and corporate greed."
-    },
-    {
-      "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
-      "source": "EFF",
-      "publishedAt": "Thu, 10 Dec 2026 21:45:25 +0000",
-      "category": "RIGHTS",
-      "summary": "A 1980s video rental law might unironically be better privacy protection than anything Congress has passed in the AI age—because apparently we peaked at VHS and have been coasting downhill ever since."
-    },
-    {
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
       "source": "Dark Reading",
-      "publishedAt": "Fri, 11 Dec 2026 21:13:30 GMT",
-      "category": "ARCHIVE",
-      "summary": "Chaos ransomware group got dismantled in an international cop op, proving that even threat actors with OPSEC aren't immune to old-fashioned detective work and law enforcement coordination."
+      "publishedAt": "Fri, 11 Dec 2026 18:26:41 GMT",
+      "category": "ZERO DAY",
+      "summary": "NemesIIS is turning into the gift that keeps on giving—thousands of active exploitations against IIS, and patching won't save you if attackers already own your keys."
     },
     {
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
       "source": "The Register",
-      "publishedAt": "Fri, 11 Dec 2026 22:14:28 +0100",
+      "publishedAt": "Fri, 11 Dec 2026 20:31:02 +0100",
+      "category": "ZERO DAY",
+      "summary": "Another critical IIS zero-day dropping while NemesIIS is still warm—this is what happens when you build infrastructure on 20-year-old foundations and hope nobody notices."
+    },
+    {
+      "title": "VIP passports exposed by Swiss cheese border security",
+      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+      "source": "The Register",
+      "publishedAt": "Fri, 11 Dec 2026 15:01:00 +0100",
+      "category": "BREACH",
+      "summary": "Swiss border security proved to be actual Swiss cheese: a researcher walked out with millions of VIP passport records from six countries, including world leaders and billionaires—operational security theater at its finest."
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "category": "BREACH",
+      "summary": "HashiCorp's HCP Terraform got breached hard enough to take the entire service offline; calling it a 'small subset' of customers affected is corporate damage control at peak comedy."
+    },
+    {
+      "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
+      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
+      "source": "The Intercept",
+      "publishedAt": "Wed, 09 Dec 2026 22:51:18 +0000",
       "category": "RIGHTS",
-      "summary": "OpenAI and Anthropic are gatekeeping cryptanalysis research under the guise of 'safety'—security researchers rightfully losing their minds because blocking legitimate crypto research helps nobody but oppressive regimes."
+      "summary": "Dems and Republicans tag-teaming to slip FISA 702 extension into must-pass bills—because why let Congress actually debate surveillance when you can just... sneak it through?"
     },
     {
-      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-      "source": "The Register",
-      "publishedAt": "Fri, 11 Dec 2026 16:48:14 +0100",
-      "category": "FOIA",
-      "summary": "ShinyHunters' FBI data heist exposed 100,000+ people and Congressman Raskin just publicly roasted FBI Director Kash Patel for cybersecurity failures so bad they almost seem intentional."
+      "title": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
+      "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "category": "RIGHTS",
+      "summary": "CBP ordered to build an app for hunting U.S. citizens with outstanding warrants—mission creep so obvious it's wearing a neon sign, and nobody's stopping it."
     },
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "title": "EFF Fights for the Right to Post Repair Guides Online",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+      "source": "EFF",
+      "publishedAt": "Thu, 10 Dec 2026 21:48:27 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF fighting to keep repair guides legal while corporations desperately want to own the right to fix your own broken medical devices—because controlling your stuff is definitely more important than saving lives."
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
       "source": "The Hacker News",
-      "publishedAt": "Sat, 12 Dec 2026 17:18:35 +0530",
+      "publishedAt": "Sat, 12 Dec 2026 15:40:06 +0530",
       "category": "ZERO DAY",
-      "summary": "Ledger hardware wallets have a signing flaw that can leak private keys after enough transactions—a critical failure in the one place people trusted their crypto wouldn't get yeeted into the void."
+      "summary": "ARTEX AI helping NemesIIS attackers hunt ASP.NET machine keys for persistent access—it's like giving hackers a robot detective specifically designed to find backdoors you thought you patched."
     },
     {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 12 Dec 2026 15:14:28 +0530",
-      "category": "ZERO DAY",
-      "summary": "ShadowWraith backdoor compiles and executes C# in-memory, turning infected machines into flexible attack platforms—another reminder that Russia's Turla crew stays ahead of the detection curve through sheer technical creativity."
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "source": "Dark Reading",
+      "publishedAt": "Fri, 11 Dec 2026 18:24:17 GMT",
+      "category": "WHITE HAT",
+      "summary": "GitHub patches one exploited workflow loophole, but security researchers confirm dozens remain—whack-a-mole continues at development's most critical chokepoint."
     }
   ]
 }
