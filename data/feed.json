@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-15T00:16:27.059Z",
+  "last_updated": "2026-12-15T06:16:22.968Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "publishedAt": "Mon, 14 Dec 2026 18:46:33 +0530",
       "category": "ZERO DAY",
-      "summary": "Microsoft just dropped 1,300+ patches like it's going out of style, but surprise—there's still an unpatched Exchange zero-day in the wild actively being exploited. Classic move: patch everything except the thing people are actually getting pwned by."
+      "summary": "US vendor Kryptos Logic got caught red-handed selling zero-days to Intellexa's Predator spyware—because nothing says \"security company\" like arming the digital oppression machine. Amnesty and Lighthouse Reports just nuked their credibility from orbit."
     },
     {
-      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-      "source": "Dark Reading",
-      "publishedAt": "Fri, 11 Dec 2026 18:26:41 GMT",
-      "category": "ZERO DAY",
-      "summary": "NemesIIS critical flaw in Microsoft IIS is getting hammered harder than a piñata at a hacker convention, with thousands of attacks hunting for ASP.NET keys. Patching? Lol, it's not even close to enough mitigation."
-    },
-    {
-      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
       "source": "The Register",
-      "publishedAt": "Mon, 14 Dec 2026 22:15:00 +0100",
+      "publishedAt": "Mon, 14 Dec 2026 17:34:00 +0100",
       "category": "ZERO DAY",
-      "summary": "Chinese-speaking APT actors weaponized ARTEX and NemesIIS to pwn NASA, DOE, and other agencies—full SYSTEM compromise in under 13 hours. This is what happens when critical infrastructure meets zero-days and nobody's home."
+      "summary": "Predator spyware's 0-day source exposed: a US vendor happily selling exploits that enabled mass surveillance. The irony of an American security firm weaponizing vulnerabilities against activists is *chef's kiss* levels of dystopian."
     },
     {
-      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
-      "source": "EFF",
-      "publishedAt": "Mon, 14 Dec 2026 22:01:02 +0000",
-      "category": "RIGHTS",
-      "summary": "A cop cited 'BECAUSE' as justification for 28 warrantless ALPR database searches via Flock. Democracy dies in darkness, but apparently it also dies when cops can't even spell their own excuses for surveillance abuse."
-    },
-    {
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "source": "The Hacker News",
-      "publishedAt": "Mon, 14 Dec 2026 22:22:05 +0530",
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+      "source": "The Register",
+      "publishedAt": "Mon, 14 Dec 2026 15:31:00 +0100",
       "category": "BREACH",
-      "summary": "International law enforcement just took down Akira ransomware infrastructure in Operation Dystopia, seizing 300+ servers, domains, and €3 million. Hundreds of victims finally got their moment, though that ransom money's definitely not going back."
+      "summary": "Microsoft's NemesIIS .NET dumpster fire just got worse—US government systems pwned and ransomware gangs are having a field day. This critical flaw is turning into the security equivalent of leaving your front door unlocked during a burglary convention."
     },
     {
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-      "source": "Dark Reading",
-      "publishedAt": "Fri, 11 Dec 2026 21:13:30 GMT",
-      "category": "BREACH",
-      "summary": "Chaos ransomware crew got taken down again (second time in two years), with four arrests and seized infrastructure. The persistence is admirable; the results? Less so."
-    },
-    {
-      "title": "CTO of &#8216;RansomwareHelp&#8217; Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
-      "publishedAt": "Sat, 21 Nov 2026 00:36:39 +0000",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "RansomwareHelp's CTO got indicted for wire fraud after the FBI caught them literally just paying off ransomware attackers instead of actually decrypting anything. Weaponized stupidity meets federal prosecution."
+      "summary": "IDScan.net leaked 153 million driver's license scans from the US and Canada, and Congress finally noticed ID verification firms are running their security like it's 1995. Time for some painful accountability theatre."
     },
     {
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 18 Nov 2026 02:52:04 +0000",
+      "category": "BREACH",
+      "summary": "Optimizely's A/B testing framework turned into an A/B malware distribution network—178 major websites got pwned unknowingly. Supply chain attacks with extra steps and zero accountability."
+    },
+    {
+      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+      "source": "The Register",
+      "publishedAt": "Mon, 14 Dec 2026 18:10:38 +0100",
+      "category": "BREACH",
+      "summary": "Operation Dystopia took down Akira ransomware's infrastructure with $3M in seized ransom payments and 300+ seized servers. Law enforcement finally got one right—pity Russia sat this one out."
+    },
+    {
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
       "source": "The Hacker News",
-      "publishedAt": "Mon, 14 Dec 2026 18:46:08 +0530",
+      "publishedAt": "Mon, 14 Dec 2026 22:31:55 +0530",
       "category": "BREACH",
-      "summary": "Threat actors hijacked the official Zotero MCP server release to deliver Windows/macOS malware via supply chain poison. When even your open-source tools can't be trusted, we're all basically running on faith and prayers."
+      "summary": "Microsoft 365 let attackers spoof over 100 brands and bypass email auth—GitHub, Cisco, airlines all impersonated. Email remains security theater, and we're all just watching the show."
     },
     {
-      "title": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
-      "url": "https://theintercept.com/2026/12/14/pentagon-oversight-trillion-budget/",
-      "source": "The Intercept",
-      "publishedAt": "Mon, 14 Dec 2026 11:00:00 +0000",
+      "title": "EFF Launches Tool to Help People Take Control of AI",
+      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+      "source": "EFF",
+      "publishedAt": "Mon, 14 Dec 2026 17:00:31 +0000",
       "category": "RIGHTS",
-      "summary": "Pentagon is pushing to dodge congressional oversight on $1.5T in weapons spending—they want more power to shuffle money between programs without anyone asking questions. Transparency? Never heard of her."
+      "summary": "EFF launched 'Just the Links' to let users block AI search summaries. It's not revolution, but it's beautiful resistance—your browser, your choice, AI can pound sand."
     },
     {
-      "title": "Owner of Car at the Scene of Deadly San Francisco CBP Shooting Identified",
-      "url": "https://theintercept.com/2026/12/14/san-francisco-cbp-shooting-road-rage/",
+      "title": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
+      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/",
       "source": "The Intercept",
-      "publishedAt": "Mon, 14 Dec 2026 22:43:11 +0000",
-      "category": "RIGHTS",
-      "summary": "Leaked DHS employee database just identified the car owner at a deadly CBP shooting in San Francisco. When law enforcement's own data breaches circle back to expose their operations, the irony is *chef's kiss*."
+      "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "category": "FOIA",
+      "summary": "DHS Chief Markwayne Mullin got caught lying under oath about ICE training, and The Intercept has the receipts. When government officials perjure themselves, transparency becomes a weapon."
+    },
+    {
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "source": "Dark Reading",
+      "publishedAt": "Mon, 14 Dec 2026 22:32:08 GMT",
+      "category": "ZERO DAY",
+      "summary": "NemesIIS attacks powered by Artex pen-testing framework are systematically hammering US government agencies. The critical Microsoft vulnerability keeps working because patch management is apparently aspirational."
     }
   ]
 }
