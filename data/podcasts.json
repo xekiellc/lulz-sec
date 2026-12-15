@@ -1,17 +1,6 @@
 {
-  "last_updated": "2026-12-14T08:45:25.659Z",
+  "last_updated": "2026-12-15T08:45:29.237Z",
   "episodes": [
-    {
-      "type": "podcast",
-      "title": "Weev, Part 2",
-      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/30142034-0c23-433e-85e6-e476fa7cc1e9",
-      "source": "Malicious Life",
-      "host": "Ran Levi",
-      "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
-      "duration": "",
-      "category": "LEGENDS",
-      "editorial_note": "Weev's fight against the CFAA mirrors Swartz's—watch how EFF finally backed a digital freedom hero when it mattered most."
-    },
     {
       "type": "podcast",
       "title": "Weev, Part 1",
@@ -21,7 +10,18 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "The internet's own weev took on an unjust law and lived to tell it—a modern legend who refused to go quietly like the system demanded."
+      "editorial_note": "Weev's appeal fight against the CFAA shows how hacktivists force the system to defend its own tyranny."
+    },
+    {
+      "type": "podcast",
+      "title": "Cuckoo Spear [B-Side]",
+      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/2dfca5a6-8223-4550-b326-083e52edc2c3",
+      "source": "Malicious Life",
+      "host": "Ran Levi",
+      "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
+      "duration": "",
+      "category": "LEGENDS",
+      "editorial_note": "Weev and Swartz both refused to bow to prosecutorial overreach—one survived to tell it, one didn't."
     },
     {
       "type": "youtube",
