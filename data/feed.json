@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-16T06:16:32.208Z",
+  "last_updated": "2026-12-16T12:16:16.994Z",
   "articles": [
     {
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "source": "The Register",
-      "publishedAt": "Tue, 15 Dec 2026 23:21:04 +0100",
-      "category": "ZERO DAY",
-      "summary": "VMware vCenter got pwned with a critical auth-bypass that's already in the wild—CISA didn't even wait for patches before adding it to their exploitation hall of fame."
-    },
-    {
-      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-      "source": "The Register",
-      "publishedAt": "Tue, 15 Dec 2026 22:58:23 +0100",
-      "category": "ZERO DAY",
-      "summary": "iOS sandbox escape dropped publicly after Apple ghosted a researcher for months—sometimes responsible disclosure means knowing when Apple stopped listening."
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 15 Dec 2026 18:05:00 +0530",
-      "category": "ZERO DAY",
-      "summary": "An AI agent just speed-ran a critical Citrix NetScaler exploit in six hours flat, proving that autonomous attackers are the dystopia we deserve."
-    },
-    {
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "source": "Dark Reading",
-      "publishedAt": "Tue, 15 Dec 2026 21:06:58 GMT",
-      "category": "BREACH",
-      "summary": "Microsoft 365 got weaponized to impersonate 100+ brands via 'SoftSeal'—proof that even the most basic features become attack surface when stacked by people who actually understand them."
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "ID verification firms got caught with 153 million driver's license scans spilled—lawmakers are finally mad about the data brokers nobody asked for."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft dropped 1,300+ patches like it's going out of style, but whoops—there's still an unpatched Exchange zero-day actively being exploited. Because apparently patching everything except the thing attackers are actively weaponizing is *peak* strategy."
     },
     {
-      "title": "Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote",
-      "url": "https://theintercept.com/2026/12/15/fisa-domestic-spying-freedom-caucus/",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 16 Dec 2026 16:54:34 +0530",
+      "category": "ZERO DAY",
+      "summary": "CVE-2026-151084: GitLab's ExifTool library lets attackers execute arbitrary Perl code via crafted images. Metadata never looked so dangerous."
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 16 Dec 2026 15:54:02 +0530",
+      "category": "ZERO DAY",
+      "summary": "SAP NetWeaver just got a CVSS 10.0 spanking (CVE-2026-120017) for missing authentication—a perfect 10, and not in a good way. Threat actors are already partying in privileged accounts."
+    },
+    {
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 16 Dec 2026 11:56:32 +0530",
+      "category": "ZERO DAY",
+      "summary": "Oracle24Shell: A 24-year-old Oracle Database flaw lets you run OS commands without even logging in. Responsible disclosure? Oracle patched it yesterday. Yesterday might be too late."
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 16 Dec 2026 11:16:48 +0530",
+      "category": "ZERO DAY",
+      "summary": "CISA added VMware vCenter and ONLYOFFICE flaws to the actively-exploited KEV catalog. These aren't theoretical anymore—they're in the wild, in your infrastructure, right now."
+    },
+    {
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+      "source": "The Register",
+      "publishedAt": "Wed, 16 Dec 2026 12:45:00 +0100",
+      "category": "BREACH",
+      "summary": "The Range, Homebase, and Wilko got pwned. Customer data, order history, card details—cybercrooks are window shopping and they found the goods."
+    },
+    {
+      "title": "Reporting the Truth Is Getting More Dangerous",
+      "url": "https://theintercept.com/2026/12/16/journalists-reporters-jailed-arrested/",
       "source": "The Intercept",
-      "publishedAt": "Tue, 15 Dec 2026 22:15:22 +0000",
-      "category": "FOIA",
-      "summary": "FISA warrantless spying renewal almost slipped through until the Freedom Caucus accidentally saved privacy rights; even a broken clock is right twice a day."
-    },
-    {
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "source": "Dark Reading",
-      "publishedAt": "Tue, 15 Dec 2026 22:27:20 GMT",
+      "publishedAt": "Wed, 16 Dec 2026 09:00:00 +0000",
       "category": "RIGHTS",
-      "summary": "Kryptos Logic, the firm that helped kill WannaCry, was actually building spyware ecosystems like DarkSword—the good guys weren't, and that's the most LulzSec thing ever."
+      "summary": "Journalists are getting jailed while Trump demonizes the press as 'enemies of the state.' Reporting truth just became a high-risk sport, and the scoreboard's looking dark."
     },
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI attack tools turned tech debt into margin calls across the government and corporate America—turns out you can't patch 20 years of negligence with a stern talking-to."
-    },
-    {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 15 Dec 2026 21:40:25 +0530",
-      "category": "ZERO DAY",
-      "summary": "Bitcoin Taproot private keys got reverse-engineered from flawed signatures—researchers recovered 678 keys worth 103 BTC because someone's signing software had a tell."
-    },
-    {
-      "title": "EFF Launches Tool to Help People Take Control of AI",
-      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
       "source": "EFF",
-      "publishedAt": "Mon, 14 Dec 2026 17:00:31 +0000",
-      "category": "WHITE HAT",
-      "summary": "EFF dropped 'Just the Links' to let people kill AI overviews—a beautiful middle finger to algorithmic summaries that nobody asked for."
+      "publishedAt": "Mon, 14 Dec 2026 22:01:02 +0000",
+      "category": "FOIA",
+      "summary": "A cop searched Flock ALPR data 28 times, citing 'BECAUSE' as justification (with a typo variant for good measure). Mass surveillance with zero accountability and even less grammar."
+    },
+    {
+      "title": "Security through obscurity is over: All software must now be open source",
+      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "source": "The Register",
+      "publishedAt": "Wed, 16 Dec 2026 09:32:00 +0100",
+      "category": "RIGHTS",
+      "summary": "Security through obscurity is dead—all software must go open source or the beatings continue. Radical transparency isn't just idealism; it's the only defense against the next zero-day."
+    },
+    {
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "source": "Dark Reading",
+      "publishedAt": "Tue, 15 Dec 2026 22:06:45 GMT",
+      "category": "BREACH",
+      "summary": "An Artex-like attack framework revised and redistributed credential-stealing malware *seven times* in under two hours, infecting hundreds of organizations across supply chains. This isn't a breach—it's an agentic nightmare."
     }
   ]
 }
