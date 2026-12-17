@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-16T12:16:16.994Z",
+  "last_updated": "2026-12-17T06:16:22.748Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 00:19:03 +0530",
+      "category": "ZERO DAY",
+      "summary": "Cisco's ASA/FTD firewalls got pwned with a perfect 10.0 CVSS VPN RCE—unauthenticated remote code execution as root. The internet's front door just got kicked in and attackers are already partying inside."
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 00:56:51 +0530",
+      "category": "ZERO DAY",
+      "summary": "Linux kernel's 'Dirty Wrap' exploit lets any unprivileged user escalate to root across major distros—and bonus, escape Docker containers to pwn the host. Oops, there goes your containerization security theater."
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 10:46:22 +0530",
+      "category": "ZERO DAY",
+      "summary": "FortiWeb CVE-2026-142383 path traversal flaw is being actively exploited to plant admin backdoors that survive patches—attackers basically installed a permanent houseguest in your infrastructure."
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft dropped 1,300+ patches like it's going out of style, but whoops—there's still an unpatched Exchange zero-day actively being exploited. Because apparently patching everything except the thing attackers are actively weaponizing is *peak* strategy."
-    },
-    {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 16 Dec 2026 16:54:34 +0530",
-      "category": "ZERO DAY",
-      "summary": "CVE-2026-151084: GitLab's ExifTool library lets attackers execute arbitrary Perl code via crafted images. Metadata never looked so dangerous."
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 16 Dec 2026 15:54:02 +0530",
-      "category": "ZERO DAY",
-      "summary": "SAP NetWeaver just got a CVSS 10.0 spanking (CVE-2026-120017) for missing authentication—a perfect 10, and not in a good way. Threat actors are already partying in privileged accounts."
-    },
-    {
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 16 Dec 2026 11:56:32 +0530",
-      "category": "ZERO DAY",
-      "summary": "Oracle24Shell: A 24-year-old Oracle Database flaw lets you run OS commands without even logging in. Responsible disclosure? Oracle patched it yesterday. Yesterday might be too late."
-    },
-    {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 16 Dec 2026 11:16:48 +0530",
-      "category": "ZERO DAY",
-      "summary": "CISA added VMware vCenter and ONLYOFFICE flaws to the actively-exploited KEV catalog. These aren't theoretical anymore—they're in the wild, in your infrastructure, right now."
-    },
-    {
-      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-      "source": "The Register",
-      "publishedAt": "Wed, 16 Dec 2026 12:45:00 +0100",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
       "category": "BREACH",
-      "summary": "The Range, Homebase, and Wilko got pwned. Customer data, order history, card details—cybercrooks are window shopping and they found the goods."
+      "summary": "AI-powered attack tools are turning corporate security into a clearance sale—breaches and outages across private industry and government multiplying faster than the bugs that caused them."
     },
     {
-      "title": "Reporting the Truth Is Getting More Dangerous",
-      "url": "https://theintercept.com/2026/12/16/journalists-reporters-jailed-arrested/",
-      "source": "The Intercept",
-      "publishedAt": "Wed, 16 Dec 2026 09:00:00 +0000",
-      "category": "RIGHTS",
-      "summary": "Journalists are getting jailed while Trump demonizes the press as 'enemies of the state.' Reporting truth just became a high-risk sport, and the scoreboard's looking dark."
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 16 Dec 2026 22:26:17 +0530",
+      "category": "BREACH",
+      "summary": "Julia programming language CI systems got ransacked for AWS keys and PyPI tokens—supply chain poisoning waiting to happen, but at least they're being honest about it."
     },
     {
-      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
+      "category": "BREACH",
+      "summary": "ID verification firms got caught with their pants down: 153 million driver's license scans leaked from IDScan.net while lawmakers finally pretend to care about identity verification security."
+    },
+    {
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
       "source": "EFF",
-      "publishedAt": "Mon, 14 Dec 2026 22:01:02 +0000",
-      "category": "FOIA",
-      "summary": "A cop searched Flock ALPR data 28 times, citing 'BECAUSE' as justification (with a typo variant for good measure). Mass surveillance with zero accountability and even less grammar."
-    },
-    {
-      "title": "Security through obscurity is over: All software must now be open source",
-      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-      "source": "The Register",
-      "publishedAt": "Wed, 16 Dec 2026 09:32:00 +0100",
+      "publishedAt": "Wed, 16 Dec 2026 20:20:49 +0000",
       "category": "RIGHTS",
-      "summary": "Security through obscurity is dead—all software must go open source or the beatings continue. Radical transparency isn't just idealism; it's the only defense against the next zero-day."
+      "summary": "OpenAI and Anthropic discovered cryptographic weaknesses then slapped a secrecy order on the details—EFF and the actual security community are like 'that's not how this works,' and they're absolutely right."
     },
     {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "source": "Dark Reading",
-      "publishedAt": "Tue, 15 Dec 2026 22:06:45 GMT",
-      "category": "BREACH",
-      "summary": "An Artex-like attack framework revised and redistributed credential-stealing malware *seven times* in under two hours, infecting hundreds of organizations across supply chains. This isn't a breach—it's an agentic nightmare."
+      "title": "EFF Launches Tool to Help People Take Control of AI",
+      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+      "source": "EFF",
+      "publishedAt": "Mon, 14 Dec 2026 17:00:31 +0000",
+      "category": "WHITE HAT",
+      "summary": "EFF dropped 'Just the Links' browser extension to let users opt-out of AI search summaries—a beautiful middle finger to algorithmic overreach disguised as a productivity tool."
+    },
+    {
+      "title": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
+      "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 17 Dec 2026 00:01:00 +0000",
+      "category": "RIGHTS",
+      "summary": "Pentagon allegedly stashed troops in civilian hotels and office buildings during Iran operations, making locals human shields—the military's approach to 'collateral damage' mitigation is basically nonexistent."
+    },
+    {
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "source": "The Register",
+      "publishedAt": "Wed, 16 Dec 2026 11:14:00 +0100",
+      "category": "ARCHIVE",
+      "summary": "UK claims credit for attributing a 'first' Russian cyberattack while conveniently forgetting they've blamed the same FSB unit for energy sector hits before—political theater masquerading as cybersecurity attribution."
     }
   ]
 }
