@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-17T12:16:37.158Z",
+  "last_updated": "2026-12-17T18:16:33.154Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft dropped 1,300+ patches like it's going out of style, but whoops—there's still a critical Exchange zero-day actively getting exploited in the wild. Classic move: patch Tuesday panic while adversaries laugh in Outlook."
-    },
-    {
-      "title": "Critical Fortinet authentication bypass flaw under attack",
-      "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
-      "source": "The Register",
-      "publishedAt": "Wed, 16 Dec 2026 19:26:52 +0100",
-      "category": "ZERO DAY",
-      "summary": "Fortinet's critical auth bypass (CVE-2026-142383) went from \"disclosed last week\" to \"actively exploited\" in six days flat. If you're running Fortinet and haven't patched, congratulations—your network is a sushi conveyor belt for attackers."
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 14:06:28 +0530",
-      "category": "ZERO DAY",
-      "summary": "Barracuda Email Security Gateway got pwned hard—attackers achieved root access, planted persistent backdoors, and nuked the logs like they were cleaning a crime scene. Your email filtering appliance is now a Trojan horse."
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 13:31:26 +0530",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
       "category": "BREACH",
-      "summary": "Hackers breached the U.S. Justice Department's emergency alert system using AI-assisted attack tools and exfiltrated employee phone numbers and text comms. The feds can't even keep their own emergency system secure—peak irony."
+      "summary": "AI-powered attack tools are turning corporate America into a data breach all-you-can-eat buffet. When the machines get better at hacking than humans, we've officially entered the \"oh shit\" timeline."
     },
     {
-      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-      "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-      "source": "The Register",
-      "publishedAt": "Thu, 17 Dec 2026 12:43:00 +0100",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "Yotpo e-commerce breach exposed Liverpool FC fans' personal data (and Wimbledon got hit too). Responsible disclosure? More like responsible negligence when API keys are lying around like breadcrumbs."
+      "summary": "153 million driver's license scans got exfiltrated because ID verification firms treat security like a suggestion. Congress is finally asking the hard questions—only took a catastrophic breach to get there."
     },
     {
-      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-      "source": "The Register",
-      "publishedAt": "Wed, 16 Dec 2026 12:45:00 +0100",
-      "category": "BREACH",
-      "summary": "The Range, Homebase, and Wilko retail group got creamed in a breach exposing personal data, order history, and partial card details. Cybercrooks are doing Black Friday shopping in stolen customer databases."
-    },
-    {
-      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
       "source": "EFF",
-      "publishedAt": "Mon, 14 Dec 2026 22:01:02 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 20:20:49 +0000",
       "category": "RIGHTS",
-      "summary": "A San Joaquin County cop justified 28 warrantless ALPR searches with the defense \"BECAUSE\" (and once \"becasue\"). Flock license plate surveillance with zero accountability—this is what modern surveillance dystopia looks like."
+      "summary": "OpenAI and Anthropic discovered cryptographic weaknesses then slapped a gag order on the details. EFF correctly points out that secrecy doesn't make us safer—it just makes us dumber and more vulnerable."
     },
     {
-      "title": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
-      "url": "https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 17 Dec 2026 09:30:00 +0000",
-      "category": "FOIA",
-      "summary": "Second Pretti shooter dodged charges because feds refused to hand over documents to Minnesota authorities. When government agencies stonewall each other with FOIA failures, justice dies and crooks walk."
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 14:00:11 +0530",
-      "category": "BREACH",
-      "summary": "TA393 hack-for-hire crew is running targeted credential phishing against Gulf region governments, investment firms, and energy sectors. When espionage groups weaponize social engineering, entire strategic ecosystems are compromised."
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 12:44:15 +0530",
+      "title": "Oracle squashes critical database bug that's been lurking since 2002",
+      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "source": "The Register",
+      "publishedAt": "Thu, 17 Dec 2026 18:35:00 +0100",
       "category": "ZERO DAY",
-      "summary": "Drupal's core JSON:API module is bleeding restricted site data via active exploitation. If your Drupal install hasn't been patched, attackers are sipping your secrets like a smoothie."
+      "summary": "Oracle's been shipping a critical authentication-bypass bug in its database since 2002. That's 22 years of \"oops\" waiting to happen, and the NHS is probably getting pwned as we speak."
+    },
+    {
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "source": "The Register",
+      "publishedAt": "Thu, 17 Dec 2026 16:34:00 +0100",
+      "category": "BREACH",
+      "summary": "The US Justice Department got caught in an AI-powered hacking spree that probably exposed staff phone numbers and messages. The irony of the feds getting owned is *chef's kiss*."
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 20:25:00 +0530",
+      "category": "ZERO DAY",
+      "summary": "PHP just patched five critical flaws including command execution bugs that have been festering since 2003 and 2005. Two decades of Apache module neglect finally caught up with reality."
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 20:19:19 +0530",
+      "category": "BREACH",
+      "summary": "Researchers proved that Fortune 500 AI agents will happily download malicious packages without thinking, completely bypassing repository security. The robots are stupid *and* dangerous."
+    },
+    {
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 19:21:19 +0530",
+      "category": "ZERO DAY",
+      "summary": "A WeChat zero-click exploit via friend request let attackers run code without the target even accepting the request. Candiru's spyware just showed us how fragile Android's security theater really is."
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 18:27:41 +0530",
+      "category": "BREACH",
+      "summary": "Attackers abused jsDelivr and Lowe's CDNs to inject WebRTC skimmers into eight sites, stealing payment cards via trusted infrastructure. When the supply chain itself becomes the weapon."
+    },
+    {
+      "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
+      "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
+      "source": "EFF",
+      "publishedAt": "Thu, 17 Dec 2026 14:36:13 +0000",
+      "category": "RIGHTS",
+      "summary": "Brazil passed a Digital Markets law to actually rein in Big Tech monopolies. While the US gets regulatory capture, Brazil's showing how antitrust teeth are supposed to look."
     }
   ]
 }
