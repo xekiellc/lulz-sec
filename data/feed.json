@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-17T06:16:22.748Z",
+  "last_updated": "2026-12-17T12:16:37.158Z",
   "articles": [
     {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 00:19:03 +0530",
-      "category": "ZERO DAY",
-      "summary": "Cisco's ASA/FTD firewalls got pwned with a perfect 10.0 CVSS VPN RCE—unauthenticated remote code execution as root. The internet's front door just got kicked in and attackers are already partying inside."
-    },
-    {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 00:56:51 +0530",
-      "category": "ZERO DAY",
-      "summary": "Linux kernel's 'Dirty Wrap' exploit lets any unprivileged user escalate to root across major distros—and bonus, escape Docker containers to pwn the host. Oops, there goes your containerization security theater."
-    },
-    {
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 10:46:22 +0530",
-      "category": "ZERO DAY",
-      "summary": "FortiWeb CVE-2026-142383 path traversal flaw is being actively exploited to plant admin backdoors that survive patches—attackers basically installed a permanent houseguest in your infrastructure."
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI-powered attack tools are turning corporate security into a clearance sale—breaches and outages across private industry and government multiplying faster than the bugs that caused them."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft dropped 1,300+ patches like it's going out of style, but whoops—there's still a critical Exchange zero-day actively getting exploited in the wild. Classic move: patch Tuesday panic while adversaries laugh in Outlook."
     },
     {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 16 Dec 2026 22:26:17 +0530",
-      "category": "BREACH",
-      "summary": "Julia programming language CI systems got ransacked for AWS keys and PyPI tokens—supply chain poisoning waiting to happen, but at least they're being honest about it."
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "ID verification firms got caught with their pants down: 153 million driver's license scans leaked from IDScan.net while lawmakers finally pretend to care about identity verification security."
-    },
-    {
-      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-      "source": "EFF",
-      "publishedAt": "Wed, 16 Dec 2026 20:20:49 +0000",
-      "category": "RIGHTS",
-      "summary": "OpenAI and Anthropic discovered cryptographic weaknesses then slapped a secrecy order on the details—EFF and the actual security community are like 'that's not how this works,' and they're absolutely right."
-    },
-    {
-      "title": "EFF Launches Tool to Help People Take Control of AI",
-      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
-      "source": "EFF",
-      "publishedAt": "Mon, 14 Dec 2026 17:00:31 +0000",
-      "category": "WHITE HAT",
-      "summary": "EFF dropped 'Just the Links' browser extension to let users opt-out of AI search summaries—a beautiful middle finger to algorithmic overreach disguised as a productivity tool."
-    },
-    {
-      "title": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
-      "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 17 Dec 2026 00:01:00 +0000",
-      "category": "RIGHTS",
-      "summary": "Pentagon allegedly stashed troops in civilian hotels and office buildings during Iran operations, making locals human shields—the military's approach to 'collateral damage' mitigation is basically nonexistent."
-    },
-    {
-      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "title": "Critical Fortinet authentication bypass flaw under attack",
+      "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
       "source": "The Register",
-      "publishedAt": "Wed, 16 Dec 2026 11:14:00 +0100",
-      "category": "ARCHIVE",
-      "summary": "UK claims credit for attributing a 'first' Russian cyberattack while conveniently forgetting they've blamed the same FSB unit for energy sector hits before—political theater masquerading as cybersecurity attribution."
+      "publishedAt": "Wed, 16 Dec 2026 19:26:52 +0100",
+      "category": "ZERO DAY",
+      "summary": "Fortinet's critical auth bypass (CVE-2026-142383) went from \"disclosed last week\" to \"actively exploited\" in six days flat. If you're running Fortinet and haven't patched, congratulations—your network is a sushi conveyor belt for attackers."
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 14:06:28 +0530",
+      "category": "ZERO DAY",
+      "summary": "Barracuda Email Security Gateway got pwned hard—attackers achieved root access, planted persistent backdoors, and nuked the logs like they were cleaning a crime scene. Your email filtering appliance is now a Trojan horse."
+    },
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 13:31:26 +0530",
+      "category": "BREACH",
+      "summary": "Hackers breached the U.S. Justice Department's emergency alert system using AI-assisted attack tools and exfiltrated employee phone numbers and text comms. The feds can't even keep their own emergency system secure—peak irony."
+    },
+    {
+      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+      "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+      "source": "The Register",
+      "publishedAt": "Thu, 17 Dec 2026 12:43:00 +0100",
+      "category": "BREACH",
+      "summary": "Yotpo e-commerce breach exposed Liverpool FC fans' personal data (and Wimbledon got hit too). Responsible disclosure? More like responsible negligence when API keys are lying around like breadcrumbs."
+    },
+    {
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+      "source": "The Register",
+      "publishedAt": "Wed, 16 Dec 2026 12:45:00 +0100",
+      "category": "BREACH",
+      "summary": "The Range, Homebase, and Wilko retail group got creamed in a breach exposing personal data, order history, and partial card details. Cybercrooks are doing Black Friday shopping in stolen customer databases."
+    },
+    {
+      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "source": "EFF",
+      "publishedAt": "Mon, 14 Dec 2026 22:01:02 +0000",
+      "category": "RIGHTS",
+      "summary": "A San Joaquin County cop justified 28 warrantless ALPR searches with the defense \"BECAUSE\" (and once \"becasue\"). Flock license plate surveillance with zero accountability—this is what modern surveillance dystopia looks like."
+    },
+    {
+      "title": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
+      "url": "https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 17 Dec 2026 09:30:00 +0000",
+      "category": "FOIA",
+      "summary": "Second Pretti shooter dodged charges because feds refused to hand over documents to Minnesota authorities. When government agencies stonewall each other with FOIA failures, justice dies and crooks walk."
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 14:00:11 +0530",
+      "category": "BREACH",
+      "summary": "TA393 hack-for-hire crew is running targeted credential phishing against Gulf region governments, investment firms, and energy sectors. When espionage groups weaponize social engineering, entire strategic ecosystems are compromised."
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 17 Dec 2026 12:44:15 +0530",
+      "category": "ZERO DAY",
+      "summary": "Drupal's core JSON:API module is bleeding restricted site data via active exploitation. If your Drupal install hasn't been patched, attackers are sipping your secrets like a smoothie."
     }
   ]
 }
