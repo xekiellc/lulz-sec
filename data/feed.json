@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-17T18:16:33.154Z",
+  "last_updated": "2026-12-18T18:16:23.912Z",
   "articles": [
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI-powered attack tools are turning corporate America into a data breach all-you-can-eat buffet. When the machines get better at hacking than humans, we've officially entered the \"oh shit\" timeline."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft drops 1,300+ patches like it's going out of style, but the real tea is the unpatched Exchange zero-day actively being exploited to read your emails. Classic Microsoft: patch everything except the thing actively getting pwned."
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "153 million driver's license scans got exfiltrated because ID verification firms treat security like a suggestion. Congress is finally asking the hard questions—only took a catastrophic breach to get there."
-    },
-    {
-      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-      "source": "EFF",
-      "publishedAt": "Wed, 16 Dec 2026 20:20:49 +0000",
-      "category": "RIGHTS",
-      "summary": "OpenAI and Anthropic discovered cryptographic weaknesses then slapped a gag order on the details. EFF correctly points out that secrecy doesn't make us safer—it just makes us dumber and more vulnerable."
-    },
-    {
-      "title": "Oracle squashes critical database bug that's been lurking since 2002",
-      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
       "source": "The Register",
-      "publishedAt": "Thu, 17 Dec 2026 18:35:00 +0100",
+      "publishedAt": "Fri, 18 Dec 2026 07:11:16 +0100",
       "category": "ZERO DAY",
-      "summary": "Oracle's been shipping a critical authentication-bypass bug in its database since 2002. That's 22 years of \"oops\" waiting to happen, and the NHS is probably getting pwned as we speak."
+      "summary": "Three critical VMware vulns including a VM escape via virtual SVGA device—attackers can jump from guest to host like it's a trampoline park. The kind of flaw that keeps security teams awake at 3 AM."
     },
     {
-      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-      "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 18 Dec 2026 17:32:23 +0530",
+      "category": "ZERO DAY",
+      "summary": "LiteLLM proxy gets absolutely wrecked with five advisories revealing admin takeover and AI provider API key theft. Someone's AI gateway just became a skeleton key to everything upstream."
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "category": "ZERO DAY",
+      "summary": "Eight Mitel VoIP vulns actively exploited, including critical RCE bugs. Your conference call infrastructure is basically a free shell for anyone paying attention."
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "publishedAt": "Thu, 17 Dec 2026 22:35:32 GMT",
+      "category": "BREACH",
+      "summary": "Abbott Healthcare hemorrhages 14M+ records AND triggers a Class 1 device recall—simultaneously proving that healthcare cybersecurity is an oxymoron and that one company can fumble multiple fires at once."
+    },
+    {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
       "source": "The Register",
-      "publishedAt": "Thu, 17 Dec 2026 16:34:00 +0100",
+      "publishedAt": "Fri, 18 Dec 2026 19:06:04 +0100",
       "category": "BREACH",
-      "summary": "The US Justice Department got caught in an AI-powered hacking spree that probably exposed staff phone numbers and messages. The irony of the feds getting owned is *chef's kiss*."
+      "summary": "Five indicted for selling US security clearances like hot dogs at a baseball game—240 jobseekers allegedly bought their way into government positions, 180 at the Pentagon. The national security apparatus has entered the chat."
     },
     {
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 20:25:00 +0530",
-      "category": "ZERO DAY",
-      "summary": "PHP just patched five critical flaws including command execution bugs that have been festering since 2003 and 2005. Two decades of Apache module neglect finally caught up with reality."
-    },
-    {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 20:19:19 +0530",
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "The Register",
+      "publishedAt": "Fri, 18 Dec 2026 15:27:00 +0100",
       "category": "BREACH",
-      "summary": "Researchers proved that Fortune 500 AI agents will happily download malicious packages without thinking, completely bypassing repository security. The robots are stupid *and* dangerous."
+      "summary": "1Password got breached through a fake job interview phishing attack, revealing pathetic endpoint security at a company whose entire job is protecting secrets. The irony is so thick you could mine it."
     },
     {
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 19:21:19 +0530",
-      "category": "ZERO DAY",
-      "summary": "A WeChat zero-click exploit via friend request let attackers run code without the target even accepting the request. Candiru's spyware just showed us how fragile Android's security theater really is."
-    },
-    {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 17 Dec 2026 18:27:41 +0530",
-      "category": "BREACH",
-      "summary": "Attackers abused jsDelivr and Lowe's CDNs to inject WebRTC skimmers into eight sites, stealing payment cards via trusted infrastructure. When the supply chain itself becomes the weapon."
-    },
-    {
-      "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
-      "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
+      "title": "Reclaiming Control: We’ve Launched a Zine!",
+      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
       "source": "EFF",
-      "publishedAt": "Thu, 17 Dec 2026 14:36:13 +0000",
+      "publishedAt": "Fri, 18 Dec 2026 16:46:21 +0000",
       "category": "RIGHTS",
-      "summary": "Brazil passed a Digital Markets law to actually rein in Big Tech monopolies. While the US gets regulatory capture, Brazil's showing how antitrust teeth are supposed to look."
+      "summary": "EFF launches a physical zine in an era of digital surveillance—analog resistance in the best way possible. Because sometimes you need to hold freedom in your hands to truly feel it."
+    },
+    {
+      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "source": "EFF",
+      "publishedAt": "Thu, 17 Dec 2026 21:52:28 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF scores a win forcing Google to let schools opt out of AI-infected search, but this is just the appetizer—a trillion-dollar surveillance monopoly needs way more than crumbs of control returned to users."
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 18 Dec 2026 17:07:38 +0530",
+      "category": "LEGENDS",
+      "summary": "Iranian state hackers weaponize fake Atlantic Council and CBS domains to target think-tank fellows and policy experts—a masterclass in social engineering that proves even elite institutions are sitting ducks for motivated APTs."
     }
   ]
 }
