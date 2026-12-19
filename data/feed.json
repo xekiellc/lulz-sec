@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-18T18:16:23.912Z",
+  "last_updated": "2026-12-19T00:16:16.050Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft drops 1,300+ patches like it's going out of style, but the real tea is the unpatched Exchange zero-day actively being exploited to read your emails. Classic Microsoft: patch everything except the thing actively getting pwned."
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "category": "BREACH",
+      "summary": "AI is basically democratizing the art of breaking into stuff, and corporate America's rotting tech debt is getting absolutely demolished. When script kiddies can point-and-click their way through your infrastructure, the gig is up."
     },
     {
-      "title": "Three critical VMware vulns allow attackers to execute code on the host",
-      "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-      "source": "The Register",
-      "publishedAt": "Fri, 18 Dec 2026 07:11:16 +0100",
-      "category": "ZERO DAY",
-      "summary": "Three critical VMware vulns including a VM escape via virtual SVGA device—attackers can jump from guest to host like it's a trampoline park. The kind of flaw that keeps security teams awake at 3 AM."
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
+      "category": "BREACH",
+      "summary": "153 million driver's licenses got yeeted into the wild via IDScan.net, and now Congress is finally asking questions about ID verification companies that apparently thought 'security' was a suggestion. Better late than never, I guess."
     },
     {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 18 Dec 2026 17:32:23 +0530",
-      "category": "ZERO DAY",
-      "summary": "LiteLLM proxy gets absolutely wrecked with five advisories revealing admin takeover and AI provider API key theft. Someone's AI gateway just became a skeleton key to everything upstream."
+      "title": "CTO of &#8216;RansomwareHelp&#8217; Indicted for Wire Fraud",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "source": "Krebs on Security",
+      "publishedAt": "Sat, 21 Nov 2026 00:36:39 +0000",
+      "category": "BREACH",
+      "summary": "A 'ransomware recovery' company got caught red-handed just paying off the attackers and lying about it—the most honest thing they accidentally did was expose how completely broken the ransomware ecosystem really is."
     },
     {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 18 Dec 2026 23:14:35 +0530",
-      "category": "ZERO DAY",
-      "summary": "Eight Mitel VoIP vulns actively exploited, including critical RCE bugs. Your conference call infrastructure is basically a free shell for anyone paying attention."
+      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+      "source": "EFF",
+      "publishedAt": "Fri, 18 Dec 2026 20:11:08 +0000",
+      "category": "RIGHTS",
+      "summary": "Congress just handed the Copyright Office to the President like it's a party favor, completely ignoring a decade of opposition from actual digital rights advocates. Democracy works great when you're not looking."
     },
     {
-      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
+      "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
+      "source": "EFF",
+      "publishedAt": "Thu, 17 Dec 2026 14:36:13 +0000",
+      "category": "RIGHTS",
+      "summary": "Brazil passed a Digital Markets law that actually bites back against Big Tech monopolies—a rare win for competition and innovation in a world where California can't even protect its own kids online."
+    },
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "Ars Technica",
+      "publishedAt": "Fri, 18 Dec 2026 20:48:59 +0000",
+      "category": "ZERO DAY",
+      "summary": "State Department went dark because someone decided to actively exploit a critical Windows vulnerability—nothing says 'we have cybersecurity under control' like taking the entire diplomatic corps offline."
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "source": "Dark Reading",
-      "publishedAt": "Thu, 17 Dec 2026 22:35:32 GMT",
-      "category": "BREACH",
-      "summary": "Abbott Healthcare hemorrhages 14M+ records AND triggers a Class 1 device recall—simultaneously proving that healthcare cybersecurity is an oxymoron and that one company can fumble multiple fires at once."
+      "publishedAt": "Fri, 18 Dec 2026 18:38:26 GMT",
+      "category": "ZERO DAY",
+      "summary": "Cisco and Barracuda edge devices are getting pwned in the wild with max-severity flaws already listed in CISA's Known Exploited Vulnerabilities catalog. If your edge device isn't patched by now, you're living on borrowed time."
     },
     {
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
       "source": "The Register",
-      "publishedAt": "Fri, 18 Dec 2026 19:06:04 +0100",
+      "publishedAt": "Fri, 18 Dec 2026 12:45:00 +0100",
       "category": "BREACH",
-      "summary": "Five indicted for selling US security clearances like hot dogs at a baseball game—240 jobseekers allegedly bought their way into government positions, 180 at the Pentagon. The national security apparatus has entered the chat."
+      "summary": "UK councils got absolutely wrecked by what looks like NemesIIS ransomware—the kind of infrastructure attack that reminds you how fragile public services really are when you're running on a shoestring budget."
     },
     {
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
       "source": "The Register",
-      "publishedAt": "Fri, 18 Dec 2026 15:27:00 +0100",
+      "publishedAt": "Fri, 18 Dec 2026 10:30:00 +0100",
       "category": "BREACH",
-      "summary": "1Password got breached through a fake job interview phishing attack, revealing pathetic endpoint security at a company whose entire job is protecting secrets. The irony is so thick you could mine it."
+      "summary": "APCOA exposed Blue Badge holders' addresses and vehicle registrations because apparently parking management companies think security is optional. Disabled folks' personal data is now a souvenir."
     },
     {
-      "title": "Reclaiming Control: We’ve Launched a Zine!",
-      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-      "source": "EFF",
-      "publishedAt": "Fri, 18 Dec 2026 16:46:21 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF launches a physical zine in an era of digital surveillance—analog resistance in the best way possible. Because sometimes you need to hold freedom in your hands to truly feel it."
-    },
-    {
-      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "source": "EFF",
-      "publishedAt": "Thu, 17 Dec 2026 21:52:28 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF scores a win forcing Google to let schools opt out of AI-infected search, but this is just the appetizer—a trillion-dollar surveillance monopoly needs way more than crumbs of control returned to users."
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "source": "The Hacker News",
-      "publishedAt": "Fri, 18 Dec 2026 17:07:38 +0530",
-      "category": "LEGENDS",
-      "summary": "Iranian state hackers weaponize fake Atlantic Council and CBS domains to target think-tank fellows and policy experts—a masterclass in social engineering that proves even elite institutions are sitting ducks for motivated APTs."
+      "publishedAt": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "category": "ZERO DAY",
+      "summary": "SUOMIRAT is a new Rust-based backdoor spreading via ClickFix social engineering on compromised WordPress sites—when malware starts using trendy programming languages, you know the game has evolved and defenders are still using wooden swords."
     }
   ]
 }
