@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-21T00:16:09.864Z",
+  "last_updated": "2026-12-21T06:16:18.570Z",
   "articles": [
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "AI-powered attack platforms are turning security debt into a blood sport—corporate America and Uncle Sam are getting absolutely wrecked because years of lazy patching finally met automation. The future is now, and it's messy."
+      "summary": "Microsoft gets absolutely demolished with 1,300+ patches while Outlook Web Access zero-day is actively getting pwned in the wild. The second-largest Patch Tuesday ever because apparently Windows security is a never-ending dumpster fire."
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "IDScan.net exposed 153 million driver's licenses and now Congress is finally asking the uncomfortable questions: who the hell is securing our identity verification infrastructure? Spoiler: nobody was."
-    },
-    {
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "source": "Dark Reading",
-      "publishedAt": "Fri, 18 Dec 2026 18:38:26 GMT",
-      "category": "ZERO DAY",
-      "summary": "Max-severity Cisco and Barracuda flaws are actively under attack and already in CISA's Known Exploited catalog—if your edge device hasn't been patched, congratulations, you're already pwned."
-    },
-    {
-      "title": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-      "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
-      "source": "The Intercept",
-      "publishedAt": "Sun, 20 Dec 2026 16:11:46 +0000",
-      "category": "FOIA",
-      "summary": "Congress finally dragged secret FISA court opinions into the sunlight, exposing domestic spying abuses the intelligence community wanted to keep buried forever. Democracy works when people fight for it."
-    },
-    {
-      "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
-      "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
-      "source": "EFF",
-      "publishedAt": "Thu, 17 Dec 2026 14:36:13 +0000",
-      "category": "RIGHTS",
-      "summary": "Brazil just passed a Digital Markets law that actually reins in Big Tech's anticompetitive nonsense—a rare victory for digital competition and consumer freedom in an age of monopoly creep."
-    },
-    {
-      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
-      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
-      "source": "EFF",
-      "publishedAt": "Fri, 18 Dec 2026 20:11:08 +0000",
-      "category": "RIGHTS",
-      "summary": "Congress handed copyright authority to the President, crushing a decade of EFF resistance and handing Big Entertainment the keys to the kingdom. Dark times for digital culture and remix freedom."
-    },
-    {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "source": "The Hacker News",
-      "publishedAt": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "publishedAt": "Sat, 19 Dec 2026 12:53:54 +0530",
       "category": "ZERO DAY",
-      "summary": "SUOMIRAT, a new Rust-based backdoor with worming capabilities, is spreading via ClickFix social engineering on compromised WordPress—yet another reminder that the supply chain is a battlefield."
+      "summary": "Google Project Zero just proved Linux kernel's TCP vulnerability can be triggered over a standard connection—no exotic Multipath TCP required. Your 'secure' server isn't safe just because you disabled experimental features, sorry."
     },
     {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "source": "Dark Reading",
-      "publishedAt": "Fri, 18 Dec 2026 21:36:22 GMT",
-      "category": "BREACH",
-      "summary": "Polish energy companies got hammered and governments are screaming that AI-powered critical infrastructure attacks are about to become business as usual. Welcome to the asymmetric warfare decade."
-    },
-    {
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "source": "The Hacker News",
-      "publishedAt": "Sat, 19 Dec 2026 12:27:04 +0530",
-      "category": "BREACH",
-      "summary": "Five fake Meta Muse apps on Apple's App Store were hijacking Facebook accounts even with 2FA enabled—reminder that the app store ecosystem is a Trojan horse for social engineering at scale."
+      "publishedAt": "Sat, 19 Dec 2026 12:19:06 +0530",
+      "category": "ZERO DAY",
+      "summary": "CISA added two Acronis Backup plugin flaws to the actively exploited list faster than you can say 'vulnerable Linux hosting.' Threat actors are already farming the low-hanging fruit on cPanel/WHM systems."
     },
     {
-      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
-      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "category": "ZERO DAY",
+      "summary": "Eight Mitel collaboration platform vulnerabilities—including critical RCE bugs—are getting actively exploited in the wild. Your corporate phone system is now a beachhead for attackers to own your entire network."
+    },
+    {
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
       "source": "The Register",
-      "publishedAt": "Fri, 18 Dec 2026 10:30:00 +0100",
+      "publishedAt": "Sat, 19 Dec 2026 11:39:00 +0100",
       "category": "BREACH",
-      "summary": "APCOA parking supplier got breached and exposed Blue Badge holders' addresses, vehicle registrations, and transaction histories—the unglamorous infrastructure that tracks you gets hacked just like everything else."
+      "summary": "Never-before-seen ICS malware called Turntag just appeared targeting US water systems—the tenth known strain because apparently infrastructure defenders are still living in 2010. This is what happens when SCADA networks meet nation-state sophistication."
+    },
+    {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "source": "The Register",
+      "publishedAt": "Fri, 18 Dec 2026 19:06:04 +0100",
+      "category": "BREACH",
+      "summary": "Five people got charged for selling US security clearances to job hunters at $3,500 a pop, with 240 fraudsters allegedly exploiting them. The Pentagon somehow hired 180 of these clearance-hawking grifters—peak government vetting theater."
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "publishedAt": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "category": "BREACH",
+      "summary": "Cryptomus—the crypto exchange that UK just sanctioned for processing billions in Russian sanctions evasion—is now rebranding for the fifth time like a cockroach that survived nuclear winter. Each rebrand is basically admitting 'yeah we knew exactly what we were doing.'"
+    },
+    {
+      "title": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
+      "url": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
+      "source": "The Intercept",
+      "publishedAt": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "category": "LEGENDS",
+      "summary": "Xinachtli, the 74-year-old jailhouse journalist who exposed rights violations five decades ago, is rotting in prison getting denied medical care. This is what happens when you expose the powerful—they make sure you never tell the story again."
+    },
+    {
+      "title": "Reclaiming Control: We’ve Launched a Zine!",
+      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
+      "source": "EFF",
+      "publishedAt": "Fri, 18 Dec 2026 16:46:21 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF just dropped a zine because the future of digital freedom needs dead-tree backup. Perfect timing when every online service is getting fed surveillance, AI creep, and corporate control—sometimes you need ink that can't be remotely deleted."
+    },
+    {
+      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "source": "EFF",
+      "publishedAt": "Thu, 17 Dec 2026 21:52:28 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF scored a win forcing Google to give schools opt-out from AI search, but a trillion-dollar monopolist shouldn't get to decide what everyone else gets. The real fight isn't negotiating scraps—it's breaking up tech hegemony entirely."
     }
   ]
 }
