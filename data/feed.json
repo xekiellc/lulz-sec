@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-22T12:16:16.020Z",
+  "last_updated": "2026-12-22T18:16:16.963Z",
   "articles": [
     {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 08:09:40 +0530",
-      "category": "ZERO DAY",
-      "summary": "Apple scrambles to patch CVE-2026-145459, a zero-day in MobileBackup that's already getting weaponized in the wild. Someone's been having fun with arbitrary code execution on iPhones—proof that even the walled garden has holes big enough to drive a truck through."
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 14:21:20 +0530",
-      "category": "ZERO DAY",
-      "summary": "OpenWrt patches a *13-year-old* router vulnerability that gives you root without breaking a sweat. How many DIY home networks have been silently pwned this whole time? The answer will haunt your nightmares."
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 13:03:08 +0530",
-      "category": "BREACH",
-      "summary": "ShinyHunters indicted: two French nationals caught red-handed after allegedly breaching 60+ companies and playing the extortion game like it's a sport. The feds are finally connecting dots on one of the year's most prolific hacking crews."
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 07:58:11 +0530",
-      "category": "BREACH",
-      "summary": "Ivanti's stolen credentials became a golden ticket for Storm-3429, an AI-assisted campaign that's been rifling through customer Microsoft environments since December. When your breach becomes an entire nation-state's APT toolkit, you've had a bad day."
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 07:56:28 +0530",
-      "category": "BREACH",
-      "summary": "ClickDimensions nukes its entire platform after hackers abuse app secrets across 18 customer tenants. The lesson: app secrets aren't actually secret, and marketing platforms apparently have the security posture of a wet paper bag."
-    },
-    {
-      "title": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-      "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
-      "source": "The Intercept",
-      "publishedAt": "Sun, 20 Dec 2026 16:11:46 +0000",
-      "category": "FOIA",
-      "summary": "Congress finally drags a secret FISA court opinion into daylight, exposing domestic spying abuses that the intelligence community would've buried forever. Democracy: 1, Surveillance State: 0 (this round)."
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "RIGHTS",
-      "summary": "IDScan.net exposed 153 million driver's license scans—and now Congress is pissed enough to investigate ID verification firms' entire security theater. When government gets embarrassed hard enough, it occasionally remembers to care about citizen data."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft just dropped a 1,300+ vulnerability patch bomb and warned that Outlook Web Access has a critical zero-day getting actively exploited in the wild—because apparently security theater is everyone's favorite genre."
     },
     {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "source": "Dark Reading",
-      "publishedAt": "Mon, 21 Dec 2026 21:48:37 GMT",
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "source": "The Register",
+      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
+      "category": "ZERO DAY",
+      "summary": "Apple patched yet another iPhone zero-day courtesy of OpenAI and Citizen Lab's detective work, but the sandbox escape stayed public because coordinated disclosure only works when everyone plays nice."
+    },
+    {
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "source": "The Register",
+      "publishedAt": "Tue, 22 Dec 2026 12:26:00 +0100",
       "category": "BREACH",
-      "summary": "1Password got social-engineered via a fake coding interview that was actually a trojan horse to the corporate network. The reminder that your most sophisticated attack vector is still just convincing someone to run malware."
+      "summary": "Ivanti got absolutely wrecked by an AI-powered attack using stolen credentials—their cloud service is now offline with no ETA, proving that 'enterprise-grade' and 'secure' remain mutually exclusive concepts."
     },
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "source": "The Register",
+      "publishedAt": "Sat, 19 Dec 2026 11:39:00 +0100",
+      "category": "BREACH",
+      "summary": "A never-before-seen cyberweapon called Turntag just hit US water systems, marking the tenth known ICS malware strain—because apparently critical infrastructure security was optional."
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 22 Dec 2026 20:23:38 +0530",
+      "category": "BREACH",
+      "summary": "Attackers compromised PyMilvus's release pipeline to harvest cloud and AI developer credentials en masse—supply chain attacks continue their reign as the gift that keeps on giving to threat actors."
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI-powered attack tools are turning every script kiddie into a threat actor, and corporate America is hemorrhaging data faster than it can patch. The future of cybersecurity is amateur hour with professional-grade weaponry."
+      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "category": "LEGENDS",
+      "summary": "ShinyHunters members got indicted for data theft and extortion, with one facing murder-for-hire charges—turns out hacking is fun until the DOJ shows up with handcuffs."
     },
     {
-      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
       "source": "EFF",
-      "publishedAt": "Mon, 21 Dec 2026 18:54:10 +0000",
+      "publishedAt": "Fri, 18 Dec 2026 20:11:08 +0000",
       "category": "RIGHTS",
-      "summary": "New York Governor vetoes the Stealth Crawler Protection Act—a rare win for the open web against corporate attempts to lock down automated access to public information. Privacy advocates 1, Tech monopolies 0."
+      "summary": "Congress quietly handed the president control of the Copyright Office via last-minute budget sorcery, handing big entertainment a decades-long victory lap while EFF watches from the sidelines."
+    },
+    {
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "source": "Ars Technica",
+      "publishedAt": "Tue, 22 Dec 2026 14:12:21 +0000",
+      "category": "RIGHTS",
+      "summary": "Smart glasses surveillance is just the appetizer in a full wearable dystopia buffet—companies are desperately trying to make constant recording seem less creepy instead of, you know, not doing it."
+    },
+    {
+      "title": "EFF&#039;s new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "publishedAt": "Mon, 21 Dec 2026 22:11:56 +0000",
+      "category": "WHITE HAT",
+      "summary": "EFF dropped a browser extension that strips AI garbage out of Google and Bing while keeping actual search utility—a beautiful middle finger to AI theater disguised as productivity."
+    },
+    {
+      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "source": "EFF",
+      "publishedAt": "Thu, 17 Dec 2026 21:52:28 +0000",
+      "category": "RIGHTS",
+      "summary": "Google agreed to let schools opt out of AI-infected search tools as part of an FTC settlement, proving that trillion-dollar monopolies can be shamed into basic human decency—but only for schools."
     }
   ]
 }
