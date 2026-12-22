@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-21T06:16:18.570Z",
+  "last_updated": "2026-12-22T12:16:16.020Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft gets absolutely demolished with 1,300+ patches while Outlook Web Access zero-day is actively getting pwned in the wild. The second-largest Patch Tuesday ever because apparently Windows security is a never-ending dumpster fire."
-    },
-    {
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
       "source": "The Hacker News",
-      "publishedAt": "Sat, 19 Dec 2026 12:53:54 +0530",
+      "publishedAt": "Tue, 22 Dec 2026 08:09:40 +0530",
       "category": "ZERO DAY",
-      "summary": "Google Project Zero just proved Linux kernel's TCP vulnerability can be triggered over a standard connection—no exotic Multipath TCP required. Your 'secure' server isn't safe just because you disabled experimental features, sorry."
+      "summary": "Apple scrambles to patch CVE-2026-145459, a zero-day in MobileBackup that's already getting weaponized in the wild. Someone's been having fun with arbitrary code execution on iPhones—proof that even the walled garden has holes big enough to drive a truck through."
     },
     {
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
       "source": "The Hacker News",
-      "publishedAt": "Sat, 19 Dec 2026 12:19:06 +0530",
+      "publishedAt": "Tue, 22 Dec 2026 14:21:20 +0530",
       "category": "ZERO DAY",
-      "summary": "CISA added two Acronis Backup plugin flaws to the actively exploited list faster than you can say 'vulnerable Linux hosting.' Threat actors are already farming the low-hanging fruit on cPanel/WHM systems."
+      "summary": "OpenWrt patches a *13-year-old* router vulnerability that gives you root without breaking a sweat. How many DIY home networks have been silently pwned this whole time? The answer will haunt your nightmares."
     },
     {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
       "source": "The Hacker News",
-      "publishedAt": "Fri, 18 Dec 2026 23:14:35 +0530",
-      "category": "ZERO DAY",
-      "summary": "Eight Mitel collaboration platform vulnerabilities—including critical RCE bugs—are getting actively exploited in the wild. Your corporate phone system is now a beachhead for attackers to own your entire network."
-    },
-    {
-      "title": "Never-before-seen cyberweapon used in US water system attacks",
-      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-      "source": "The Register",
-      "publishedAt": "Sat, 19 Dec 2026 11:39:00 +0100",
+      "publishedAt": "Tue, 22 Dec 2026 13:03:08 +0530",
       "category": "BREACH",
-      "summary": "Never-before-seen ICS malware called Turntag just appeared targeting US water systems—the tenth known strain because apparently infrastructure defenders are still living in 2010. This is what happens when SCADA networks meet nation-state sophistication."
+      "summary": "ShinyHunters indicted: two French nationals caught red-handed after allegedly breaching 60+ companies and playing the extortion game like it's a sport. The feds are finally connecting dots on one of the year's most prolific hacking crews."
     },
     {
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "source": "The Register",
-      "publishedAt": "Fri, 18 Dec 2026 19:06:04 +0100",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 22 Dec 2026 07:58:11 +0530",
       "category": "BREACH",
-      "summary": "Five people got charged for selling US security clearances to job hunters at $3,500 a pop, with 240 fraudsters allegedly exploiting them. The Pentagon somehow hired 180 of these clearance-hawking grifters—peak government vetting theater."
+      "summary": "Ivanti's stolen credentials became a golden ticket for Storm-3429, an AI-assisted campaign that's been rifling through customer Microsoft environments since December. When your breach becomes an entire nation-state's APT toolkit, you've had a bad day."
     },
     {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source": "Krebs on Security",
-      "publishedAt": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 22 Dec 2026 07:56:28 +0530",
       "category": "BREACH",
-      "summary": "Cryptomus—the crypto exchange that UK just sanctioned for processing billions in Russian sanctions evasion—is now rebranding for the fifth time like a cockroach that survived nuclear winter. Each rebrand is basically admitting 'yeah we knew exactly what we were doing.'"
+      "summary": "ClickDimensions nukes its entire platform after hackers abuse app secrets across 18 customer tenants. The lesson: app secrets aren't actually secret, and marketing platforms apparently have the security posture of a wet paper bag."
     },
     {
-      "title": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
-      "url": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
+      "title": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
+      "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
       "source": "The Intercept",
-      "publishedAt": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "category": "LEGENDS",
-      "summary": "Xinachtli, the 74-year-old jailhouse journalist who exposed rights violations five decades ago, is rotting in prison getting denied medical care. This is what happens when you expose the powerful—they make sure you never tell the story again."
+      "publishedAt": "Sun, 20 Dec 2026 16:11:46 +0000",
+      "category": "FOIA",
+      "summary": "Congress finally drags a secret FISA court opinion into daylight, exposing domestic spying abuses that the intelligence community would've buried forever. Democracy: 1, Surveillance State: 0 (this round)."
     },
     {
-      "title": "Reclaiming Control: We’ve Launched a Zine!",
-      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-      "source": "EFF",
-      "publishedAt": "Fri, 18 Dec 2026 16:46:21 +0000",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "RIGHTS",
-      "summary": "EFF just dropped a zine because the future of digital freedom needs dead-tree backup. Perfect timing when every online service is getting fed surveillance, AI creep, and corporate control—sometimes you need ink that can't be remotely deleted."
+      "summary": "IDScan.net exposed 153 million driver's license scans—and now Congress is pissed enough to investigate ID verification firms' entire security theater. When government gets embarrassed hard enough, it occasionally remembers to care about citizen data."
     },
     {
-      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "source": "Dark Reading",
+      "publishedAt": "Mon, 21 Dec 2026 21:48:37 GMT",
+      "category": "BREACH",
+      "summary": "1Password got social-engineered via a fake coding interview that was actually a trojan horse to the corporate network. The reminder that your most sophisticated attack vector is still just convincing someone to run malware."
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "category": "BREACH",
+      "summary": "AI-powered attack tools are turning every script kiddie into a threat actor, and corporate America is hemorrhaging data faster than it can patch. The future of cybersecurity is amateur hour with professional-grade weaponry."
+    },
+    {
+      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "source": "EFF",
-      "publishedAt": "Thu, 17 Dec 2026 21:52:28 +0000",
+      "publishedAt": "Mon, 21 Dec 2026 18:54:10 +0000",
       "category": "RIGHTS",
-      "summary": "EFF scored a win forcing Google to give schools opt-out from AI search, but a trillion-dollar monopolist shouldn't get to decide what everyone else gets. The real fight isn't negotiating scraps—it's breaking up tech hegemony entirely."
+      "summary": "New York Governor vetoes the Stealth Crawler Protection Act—a rare win for the open web against corporate attempts to lock down automated access to public information. Privacy advocates 1, Tech monopolies 0."
     }
   ]
 }
