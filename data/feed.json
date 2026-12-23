@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-23T06:16:37.330Z",
+  "last_updated": "2026-12-23T18:16:16.688Z",
   "articles": [
     {
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "source": "Ars Technica",
-      "publishedAt": "Tue, 22 Dec 2026 20:30:45 +0000",
-      "category": "ZERO DAY",
-      "summary": "An 8-year-old Linux kernel privilege escalation flaw just got public—turns out sleeping vulnerabilities aren't actually sleeping, they're just waiting for someone angry enough to wake them up."
-    },
-    {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "source": "Dark Reading",
-      "publishedAt": "Tue, 22 Dec 2026 19:22:06 GMT",
-      "category": "ZERO DAY",
-      "summary": "Researcher chained path traversal bugs in Google Messages into zero-click RCE—no user interaction needed, just your phone getting absolutely owned through a text app."
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "IDScan.net exposed 153+ million driver's license scans, and now lawmakers are finally asking the uncomfortable questions about why ID verification firms treat security like a tax write-off."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft just dropped 1,300+ patches like it's going out of style, but surprise—there's still an unpatched critical zero-day in Outlook Web Access that attackers are actively exploiting because apparently perfection is boring."
     },
     {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "source": "The Register",
+      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
+      "category": "ZERO DAY",
+      "summary": "Apple patched yet another iPhone zero-day just in time for the holidays, but the sandbox escape they publicly disclosed is still running wild with no fix in sight—security theater at its finest."
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
       "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 23:12:41 +0530",
-      "category": "BREACH",
-      "summary": "W3C got breached through its own HTML validator and had attackers nab password hashes—the irony of web standards organization getting pwned through web tech is *chef's kiss*."
+      "publishedAt": "Wed, 23 Dec 2026 21:39:00 +0530",
+      "category": "ZERO DAY",
+      "summary": "MongoDB Ops Manager is handing out Global Owner account credentials to literally anyone with a network connection thanks to CVE-2026-155101—unauthenticated password reset is the gift that keeps on giving."
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
       "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 23:01:20 +0530",
-      "category": "BREACH",
-      "summary": "Demon Cookies phishing kit bypasses Microsoft 365 MFA like it's decorative—AitM attacks proving that multi-factor authentication is security theater when attackers stand in the middle."
+      "publishedAt": "Wed, 23 Dec 2026 21:13:25 +0530",
+      "category": "ZERO DAY",
+      "summary": "Grafana's critical SQL injection in its expression evaluator lets any viewer execute arbitrary code as root—because why practice the principle of least privilege when chaos is so much more efficient?"
     },
     {
-      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-      "source": "EFF",
-      "publishedAt": "Tue, 22 Dec 2026 21:32:12 +0000",
-      "category": "RIGHTS",
-      "summary": "Congress quietly reauthorized Section 702 surveillance program for mass wiretapping Americans—because nothing says 'land of the free' like warrantless bulk collection of your digital life."
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 23 Dec 2026 18:26:04 +0530",
+      "category": "ZERO DAY",
+      "summary": "DNSSEC validation got absolutely dunked on; attackers can trick BIND, Knot Resolver, and PowerDNS into serving forged DNS answers that look authenticated—your infrastructure trusts the wrong things."
     },
     {
-      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
-      "source": "EFF",
-      "publishedAt": "Tue, 22 Dec 2026 22:04:26 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF fighting South Dakota's abortion speech criminalization law—the internet is becoming the last sanctuary for reproductive healthcare info, and authoritarian legislators hate that."
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "ARCHIVE",
-      "summary": "AI-powered attack tools are having a field day with decades of corporate tech debt—automation just made breaching lazy security postures faster than compliance can whisper 'incident response.'"
+      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "category": "BREACH",
+      "summary": "ShinyHunters got indicted and the alleged leader is facing murder-for-hire charges—turns out extorting people's data with threats of violence actually has legal consequences, who knew?"
     },
     {
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "source": "Ars Technica",
-      "publishedAt": "Tue, 22 Dec 2026 19:55:05 +0000",
-      "category": "LEGENDS",
-      "summary": "ShinyHunters members indicted after running extortion schemes and BreachForums marketplace—when the hunters become the hunted, federal prosecutors aren't known for their mercy."
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "source": "The Register",
+      "publishedAt": "Tue, 22 Dec 2026 12:26:00 +0100",
+      "category": "BREACH",
+      "summary": "Ivanti's IT management platform got pwned by attackers using stolen credentials to rifle through customers' entire Microsoft environments—the company yanked the service offline with zero timeline for resurrection."
     },
     {
-      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "source": "EFF",
-      "publishedAt": "Mon, 21 Dec 2026 18:54:10 +0000",
+      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "source": "The Intercept",
+      "publishedAt": "Wed, 23 Dec 2026 15:57:06 +0000",
       "category": "RIGHTS",
-      "summary": "New York Governor vetoed the Stealth Crawler Protection Act that would've neutered web scraping and automation—a rare victory for open internet principles over corporate gatekeeping paranoia."
+      "summary": "NYPD launched a terrorism investigation against someone carrying a protest banner—the same week their terrorism unit got disbanded, because apparently free speech is now classified as extremism."
+    },
+    {
+      "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+      "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+      "source": "EFF",
+      "publishedAt": "Wed, 23 Dec 2026 16:12:15 +0000",
+      "category": "RIGHTS",
+      "summary": "Google and Bing are force-feeding you AI summaries whether you want them or not, and there's no opt-out button—corporate control of information access masquerading as 'helpfulness.'"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 23 Dec 2026 20:59:06 +0530",
+      "category": "BREACH",
+      "summary": "A Russian operator used AI pentesting tools to compromise five gaming download sites and replace binaries with malware—automation is democratizing compromise, and that's deeply unsettling."
     }
   ]
 }
