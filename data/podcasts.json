@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T08:45:25.300Z",
+  "last_updated": "2026-12-23T08:45:25.748Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "EFF finally grew a spine defending Weev against the CFAA's digital tyranny."
+      "editorial_note": "Weev's appeal fight against the CFAA shows how hackers become martyrs when the law weaponizes itself against them."
     },
     {
       "type": "podcast",
@@ -21,7 +21,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev's fight against the CFAA echoes Swartz's battle against unjust prosecution."
+      "editorial_note": "Weev and Swartz both refused to bow to the CFAA—one survived to tell it, one didn't, but both changed the game."
     },
     {
       "type": "youtube",
