@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-22T18:16:16.963Z",
+  "last_updated": "2026-12-23T06:16:37.330Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "source": "Ars Technica",
+      "publishedAt": "Tue, 22 Dec 2026 20:30:45 +0000",
+      "category": "ZERO DAY",
+      "summary": "An 8-year-old Linux kernel privilege escalation flaw just got public—turns out sleeping vulnerabilities aren't actually sleeping, they're just waiting for someone angry enough to wake them up."
+    },
+    {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "source": "Dark Reading",
+      "publishedAt": "Tue, 22 Dec 2026 19:22:06 GMT",
+      "category": "ZERO DAY",
+      "summary": "Researcher chained path traversal bugs in Google Messages into zero-click RCE—no user interaction needed, just your phone getting absolutely owned through a text app."
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft just dropped a 1,300+ vulnerability patch bomb and warned that Outlook Web Access has a critical zero-day getting actively exploited in the wild—because apparently security theater is everyone's favorite genre."
-    },
-    {
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-      "source": "The Register",
-      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
-      "category": "ZERO DAY",
-      "summary": "Apple patched yet another iPhone zero-day courtesy of OpenAI and Citizen Lab's detective work, but the sandbox escape stayed public because coordinated disclosure only works when everyone plays nice."
-    },
-    {
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "source": "The Register",
-      "publishedAt": "Tue, 22 Dec 2026 12:26:00 +0100",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "Ivanti got absolutely wrecked by an AI-powered attack using stolen credentials—their cloud service is now offline with no ETA, proving that 'enterprise-grade' and 'secure' remain mutually exclusive concepts."
+      "summary": "IDScan.net exposed 153+ million driver's license scans, and now lawmakers are finally asking the uncomfortable questions about why ID verification firms treat security like a tax write-off."
     },
     {
-      "title": "Never-before-seen cyberweapon used in US water system attacks",
-      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-      "source": "The Register",
-      "publishedAt": "Sat, 19 Dec 2026 11:39:00 +0100",
-      "category": "BREACH",
-      "summary": "A never-before-seen cyberweapon called Turntag just hit US water systems, marking the tenth known ICS malware strain—because apparently critical infrastructure security was optional."
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "source": "The Hacker News",
-      "publishedAt": "Tue, 22 Dec 2026 20:23:38 +0530",
+      "publishedAt": "Tue, 22 Dec 2026 23:12:41 +0530",
       "category": "BREACH",
-      "summary": "Attackers compromised PyMilvus's release pipeline to harvest cloud and AI developer credentials en masse—supply chain attacks continue their reign as the gift that keeps on giving to threat actors."
+      "summary": "W3C got breached through its own HTML validator and had attackers nab password hashes—the irony of web standards organization getting pwned through web tech is *chef's kiss*."
     },
     {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 22 Dec 2026 23:01:20 +0530",
+      "category": "BREACH",
+      "summary": "Demon Cookies phishing kit bypasses Microsoft 365 MFA like it's decorative—AitM attacks proving that multi-factor authentication is security theater when attackers stand in the middle."
+    },
+    {
+      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+      "source": "EFF",
+      "publishedAt": "Tue, 22 Dec 2026 21:32:12 +0000",
+      "category": "RIGHTS",
+      "summary": "Congress quietly reauthorized Section 702 surveillance program for mass wiretapping Americans—because nothing says 'land of the free' like warrantless bulk collection of your digital life."
+    },
+    {
+      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+      "source": "EFF",
+      "publishedAt": "Tue, 22 Dec 2026 22:04:26 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF fighting South Dakota's abortion speech criminalization law—the internet is becoming the last sanctuary for reproductive healthcare info, and authoritarian legislators hate that."
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "category": "ARCHIVE",
+      "summary": "AI-powered attack tools are having a field day with decades of corporate tech debt—automation just made breaching lazy security postures faster than compliance can whisper 'incident response.'"
+    },
+    {
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "source": "Ars Technica",
+      "publishedAt": "Tue, 22 Dec 2026 19:55:05 +0000",
       "category": "LEGENDS",
-      "summary": "ShinyHunters members got indicted for data theft and extortion, with one facing murder-for-hire charges—turns out hacking is fun until the DOJ shows up with handcuffs."
+      "summary": "ShinyHunters members indicted after running extortion schemes and BreachForums marketplace—when the hunters become the hunted, federal prosecutors aren't known for their mercy."
     },
     {
-      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
-      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "source": "EFF",
-      "publishedAt": "Fri, 18 Dec 2026 20:11:08 +0000",
+      "publishedAt": "Mon, 21 Dec 2026 18:54:10 +0000",
       "category": "RIGHTS",
-      "summary": "Congress quietly handed the president control of the Copyright Office via last-minute budget sorcery, handing big entertainment a decades-long victory lap while EFF watches from the sidelines."
-    },
-    {
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "source": "Ars Technica",
-      "publishedAt": "Tue, 22 Dec 2026 14:12:21 +0000",
-      "category": "RIGHTS",
-      "summary": "Smart glasses surveillance is just the appetizer in a full wearable dystopia buffet—companies are desperately trying to make constant recording seem less creepy instead of, you know, not doing it."
-    },
-    {
-      "title": "EFF&#039;s new browser extension strips Google and Bing down to Just the Links",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "source": "Ars Technica",
-      "publishedAt": "Mon, 21 Dec 2026 22:11:56 +0000",
-      "category": "WHITE HAT",
-      "summary": "EFF dropped a browser extension that strips AI garbage out of Google and Bing while keeping actual search utility—a beautiful middle finger to AI theater disguised as productivity."
-    },
-    {
-      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "source": "EFF",
-      "publishedAt": "Thu, 17 Dec 2026 21:52:28 +0000",
-      "category": "RIGHTS",
-      "summary": "Google agreed to let schools opt out of AI-infected search tools as part of an FTC settlement, proving that trillion-dollar monopolies can be shamed into basic human decency—but only for schools."
+      "summary": "New York Governor vetoed the Stealth Crawler Protection Act that would've neutered web scraping and automation—a rare victory for open internet principles over corporate gatekeeping paranoia."
     }
   ]
 }
