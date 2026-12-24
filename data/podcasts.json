@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T08:45:25.748Z",
+  "last_updated": "2026-12-24T08:45:25.276Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev's appeal fight against the CFAA shows how hackers become martyrs when the law weaponizes itself against them."
+      "editorial_note": "Weev's appeal fight proves the CFAA is the real enemy, and EFF finally showed up when it mattered."
     },
     {
       "type": "podcast",
@@ -21,7 +21,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev and Swartz both refused to bow to the CFAA—one survived to tell it, one didn't, but both changed the game."
+      "editorial_note": "Aaron Swartz's spiritual successor took on the CFAA and lived to tell the tale—unlike Aaron."
     },
     {
       "type": "youtube",
