@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-24T12:16:13.018Z",
+  "last_updated": "2026-12-24T18:16:25.948Z",
   "articles": [
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI-powered attack tools are turning corporate America into a pinata, with breaches and outages multiplying faster than your security team can say 'we need better logging.' The democratization of cyberattacks is exactly the nightmare scenario we warned about."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft just dropped 1,300+ patches like they're going out of style, but plot twist: Outlook Web Access is still bleeding with an unpatched zero-day. Attackers are already reading your email. Merry Patch Tuesday."
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "153 million driver's license scans got yoinked from IDScan.net and now Congress is finally asking the right questions about ID verification firms treating security like a suggestion rather than a requirement."
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "source": "The Register",
+      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
+      "category": "ZERO DAY",
+      "summary": "Apple's iPhone sandbox just got sandbox-escaped by someone, and despite OpenAI and Citizen Lab waving their hands, there's still no fix. Hope you didn't update yet expecting safety."
     },
     {
-      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "category": "BREACH",
+      "summary": "Card-skimming loader deployed across 300+ payment pages in 8 countries, including U.S. tax and Social Security portals. Your financial data was harvesting season and nobody told you."
+    },
+    {
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "source": "The Register",
+      "publishedAt": "Tue, 22 Dec 2026 12:26:00 +0100",
+      "category": "BREACH",
+      "summary": "Ivanti got pwned via stolen credentials, attackers rifled through customers' Microsoft environments, and the cloud service is still offline with no ETA. Enterprise security theater at its finest."
+    },
+    {
+      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
       "source": "EFF",
-      "publishedAt": "Tue, 22 Dec 2026 21:32:12 +0000",
+      "publishedAt": "Tue, 22 Dec 2026 22:04:26 +0000",
       "category": "RIGHTS",
-      "summary": "Section 702 got rubber-stamped for another year while continuing to hoover up millions of Americans' communications without warrants—mass surveillance dressed up in a democracy costume and nobody's buying it."
+      "summary": "EFF fighting to protect reproductive healthcare information online against South Dakota's authoritarian speech-criminalization law. The internet's become the last refuge for real information."
     },
     {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "source": "Dark Reading",
-      "publishedAt": "Tue, 22 Dec 2026 22:27:55 GMT",
-      "category": "LEGENDS",
-      "summary": "ShinyHunters and BreachForums kingpins finally facing trial for their extortion empire—proof that even legendary data thieves eventually get a date with the feds, though the game ran longer than most expected."
-    },
-    {
-      "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
-      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
+      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
       "source": "The Intercept",
-      "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000",
-      "category": "FOIA",
-      "summary": "CIA's Mexican adventure is still classified and the agency fights tooth-and-nail to keep decades of meddling hidden—FOIA as bureaucratic theater where redactions outnumber actual disclosures."
+      "publishedAt": "Wed, 23 Dec 2026 15:57:06 +0000",
+      "category": "RIGHTS",
+      "summary": "NYPD launched a terrorism investigation on a dude with a protest banner. Because apparently free speech is now a counterterror matter. Kafka called, he wants his playbook back."
     },
     {
-      "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "category": "FOIA",
-      "summary": "Trump buried secret court opinions documenting FBI's mass surveillance violations while pushing to extend the very law enabling that abuse—the definition of 'nothing to see here' by people with everything to hide."
+      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+      "source": "EFF",
+      "publishedAt": "Wed, 23 Dec 2026 17:50:27 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF sounding the alarm that a secure internet is prerequisite for a free one. With critical bugs multiplying faster than we can patch them, digital freedom is bleeding out."
     },
     {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "source": "The Hacker News",
-      "publishedAt": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "publishedAt": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "category": "ARCHIVE",
+      "summary": "JFrog exposed 40+ Hugging Face repos systematically abusing AI infrastructure as testing grounds for attacks. The model repo became a botnet. How convenient."
+    },
+    {
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "source": "The Register",
+      "publishedAt": "Thu, 24 Dec 2026 14:30:00 +0100",
+      "category": "BREACH",
+      "summary": "Hacker couple socially engineered a carrier's CS agent to steal a CEO's phone number because nobody bothered asking for a PIN. Humans remain the weakest link in security."
+    },
+    {
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "source": "The Register",
+      "publishedAt": "Thu, 24 Dec 2026 17:48:25 +0100",
       "category": "ZERO DAY",
-      "summary": "Trellix HX appliances are bleeding through three critical flaws including a perfect 10.0 CVSS command execution bug that's already being actively exploited—the kind of unforced error that keeps security researchers employed."
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 24 Dec 2026 12:02:03 +0530",
-      "category": "ZERO DAY",
-      "summary": "Microsoft left an unpatched SMB signing vulnerability in Windows 11 and Server that defeats one of the few mitigations against in-transit tampering—a gift-wrapped zero-day for attackers with network access."
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 24 Dec 2026 11:18:28 +0530",
-      "category": "ZERO DAY",
-      "summary": "Quantum CatDV Server got pwned by two zero-days enabling full admin account creation and arbitrary file writes—CISA added it to the KEV catalog because active exploitation is already in the wild."
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 24 Dec 2026 01:06:16 +0530",
-      "category": "WHITE HAT",
-      "summary": "Anthropic's AI vulnerability scanner found and helped patch over 21,000 open-source flaws—proof that good faith disclosure and automated security tooling can actually make the internet marginally less broken."
+      "summary": "Windows SMB bug is publicly disclosed but not yet exploited in the wild. Race condition between disclosure and weaponization—apply mitigations NOW before someone gets creative."
     }
   ]
 }
