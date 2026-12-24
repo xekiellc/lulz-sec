@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-23T18:16:16.688Z",
+  "last_updated": "2026-12-24T12:16:13.018Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft just dropped 1,300+ patches like it's going out of style, but surprise—there's still an unpatched critical zero-day in Outlook Web Access that attackers are actively exploiting because apparently perfection is boring."
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "category": "BREACH",
+      "summary": "AI-powered attack tools are turning corporate America into a pinata, with breaches and outages multiplying faster than your security team can say 'we need better logging.' The democratization of cyberattacks is exactly the nightmare scenario we warned about."
     },
     {
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-      "source": "The Register",
-      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
-      "category": "ZERO DAY",
-      "summary": "Apple patched yet another iPhone zero-day just in time for the holidays, but the sandbox escape they publicly disclosed is still running wild with no fix in sight—security theater at its finest."
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 23 Dec 2026 21:39:00 +0530",
-      "category": "ZERO DAY",
-      "summary": "MongoDB Ops Manager is handing out Global Owner account credentials to literally anyone with a network connection thanks to CVE-2026-155101—unauthenticated password reset is the gift that keeps on giving."
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 23 Dec 2026 21:13:25 +0530",
-      "category": "ZERO DAY",
-      "summary": "Grafana's critical SQL injection in its expression evaluator lets any viewer execute arbitrary code as root—because why practice the principle of least privilege when chaos is so much more efficient?"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 23 Dec 2026 18:26:04 +0530",
-      "category": "ZERO DAY",
-      "summary": "DNSSEC validation got absolutely dunked on; attackers can trick BIND, Knot Resolver, and PowerDNS into serving forged DNS answers that look authenticated—your infrastructure trusts the wrong things."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "ShinyHunters got indicted and the alleged leader is facing murder-for-hire charges—turns out extorting people's data with threats of violence actually has legal consequences, who knew?"
+      "summary": "153 million driver's license scans got yoinked from IDScan.net and now Congress is finally asking the right questions about ID verification firms treating security like a suggestion rather than a requirement."
     },
     {
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "source": "The Register",
-      "publishedAt": "Tue, 22 Dec 2026 12:26:00 +0100",
-      "category": "BREACH",
-      "summary": "Ivanti's IT management platform got pwned by attackers using stolen credentials to rifle through customers' entire Microsoft environments—the company yanked the service offline with zero timeline for resurrection."
-    },
-    {
-      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
-      "source": "The Intercept",
-      "publishedAt": "Wed, 23 Dec 2026 15:57:06 +0000",
-      "category": "RIGHTS",
-      "summary": "NYPD launched a terrorism investigation against someone carrying a protest banner—the same week their terrorism unit got disbanded, because apparently free speech is now classified as extremism."
-    },
-    {
-      "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
-      "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
       "source": "EFF",
-      "publishedAt": "Wed, 23 Dec 2026 16:12:15 +0000",
+      "publishedAt": "Tue, 22 Dec 2026 21:32:12 +0000",
       "category": "RIGHTS",
-      "summary": "Google and Bing are force-feeding you AI summaries whether you want them or not, and there's no opt-out button—corporate control of information access masquerading as 'helpfulness.'"
+      "summary": "Section 702 got rubber-stamped for another year while continuing to hoover up millions of Americans' communications without warrants—mass surveillance dressed up in a democracy costume and nobody's buying it."
     },
     {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "source": "Dark Reading",
+      "publishedAt": "Tue, 22 Dec 2026 22:27:55 GMT",
+      "category": "LEGENDS",
+      "summary": "ShinyHunters and BreachForums kingpins finally facing trial for their extortion empire—proof that even legendary data thieves eventually get a date with the feds, though the game ran longer than most expected."
+    },
+    {
+      "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
+      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "category": "FOIA",
+      "summary": "CIA's Mexican adventure is still classified and the agency fights tooth-and-nail to keep decades of meddling hidden—FOIA as bureaucratic theater where redactions outnumber actual disclosures."
+    },
+    {
+      "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "category": "FOIA",
+      "summary": "Trump buried secret court opinions documenting FBI's mass surveillance violations while pushing to extend the very law enabling that abuse—the definition of 'nothing to see here' by people with everything to hide."
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
       "source": "The Hacker News",
-      "publishedAt": "Wed, 23 Dec 2026 20:59:06 +0530",
-      "category": "BREACH",
-      "summary": "A Russian operator used AI pentesting tools to compromise five gaming download sites and replace binaries with malware—automation is democratizing compromise, and that's deeply unsettling."
+      "publishedAt": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "category": "ZERO DAY",
+      "summary": "Trellix HX appliances are bleeding through three critical flaws including a perfect 10.0 CVSS command execution bug that's already being actively exploited—the kind of unforced error that keeps security researchers employed."
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 24 Dec 2026 12:02:03 +0530",
+      "category": "ZERO DAY",
+      "summary": "Microsoft left an unpatched SMB signing vulnerability in Windows 11 and Server that defeats one of the few mitigations against in-transit tampering—a gift-wrapped zero-day for attackers with network access."
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 24 Dec 2026 11:18:28 +0530",
+      "category": "ZERO DAY",
+      "summary": "Quantum CatDV Server got pwned by two zero-days enabling full admin account creation and arbitrary file writes—CISA added it to the KEV catalog because active exploitation is already in the wild."
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 24 Dec 2026 01:06:16 +0530",
+      "category": "WHITE HAT",
+      "summary": "Anthropic's AI vulnerability scanner found and helped patch over 21,000 open-source flaws—proof that good faith disclosure and automated security tooling can actually make the internet marginally less broken."
     }
   ]
 }
