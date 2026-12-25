@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T08:45:25.276Z",
+  "last_updated": "2026-12-25T08:45:25.345Z",
   "episodes": [
     {
       "type": "podcast",
@@ -10,7 +10,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev's appeal fight proves the CFAA is the real enemy, and EFF finally showed up when it mattered."
+      "editorial_note": "Weev's appellate fight against the CFAA shows how legal battles define digital resistance."
     },
     {
       "type": "podcast",
@@ -21,7 +21,7 @@
       "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Aaron Swartz's spiritual successor took on the CFAA and lived to tell the tale—unlike Aaron."
+      "editorial_note": "Weev and Swartz both took on the CFAA—one survived to fight another day, the other didn't."
     },
     {
       "type": "youtube",
