@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-25T08:45:25.345Z",
+  "last_updated": "2026-12-26T08:45:27.114Z",
   "episodes": [
+    {
+      "type": "podcast",
+      "title": "Weev, Part 2",
+      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/30142034-0c23-433e-85e6-e476fa7cc1e9",
+      "source": "Malicious Life",
+      "host": "Ran Levi",
+      "publishedAt": "Tue, 10 Dec 2024 11:03:00 &#43;0000",
+      "duration": "",
+      "category": "LEGENDS",
+      "editorial_note": "Weev's legal battle against the CFAA shows how the system prosecutes those who dare to expose its vulnerabilities."
+    },
     {
       "type": "podcast",
       "title": "Weev, Part 1",
@@ -10,18 +21,7 @@
       "publishedAt": "Wed, 27 Nov 2024 11:40:00 &#43;0000",
       "duration": "",
       "category": "LEGENDS",
-      "editorial_note": "Weev's appellate fight against the CFAA shows how legal battles define digital resistance."
-    },
-    {
-      "type": "podcast",
-      "title": "Cuckoo Spear [B-Side]",
-      "url": "https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/2dfca5a6-8223-4550-b326-083e52edc2c3",
-      "source": "Malicious Life",
-      "host": "Ran Levi",
-      "publishedAt": "Wed, 20 Nov 2024 06:30:00 &#43;0000",
-      "duration": "",
-      "category": "LEGENDS",
-      "editorial_note": "Weev and Swartz both took on the CFAA—one survived to fight another day, the other didn't."
+      "editorial_note": "Andrew Weev Auernheimer carried the torch that Aaron Swartz lit—fighting an unjust law with his entire life."
     },
     {
       "type": "youtube",
