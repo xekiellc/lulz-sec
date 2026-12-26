@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-26T00:16:11.964Z",
+  "last_updated": "2026-12-26T06:16:23.959Z",
   "articles": [
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "AI attack tools are now automating what used to require actual skill, turning corporate America into a shooting gallery. When the barrier to entry drops, the body count rises—and we're seeing it happen in real time."
+      "summary": "Microsoft patched 1,300+ holes and admitted attackers are actively exploiting an unpatched Exchange zero-day in Outlook Web Access. Classic move: warn after the barn's already burning."
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "source": "The Register",
+      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
+      "category": "ZERO DAY",
+      "summary": "Apple's iPhone zero-day sandbox escape got public disclosure but zero fix—OpenAI and Citizen Lab found it, but Cupertino's still taking its sweet time wrapping presents instead of wrapping patches."
+    },
+    {
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "source": "The Register",
+      "publishedAt": "Thu, 24 Dec 2026 17:48:25 +0100",
+      "category": "ZERO DAY",
+      "summary": "Unpatched Windows SMB bug disclosed publicly with no known exploits *yet*—the clock is ticking before some baddie notices it's free real estate in your network."
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 25 Dec 2026 23:58:52 +0530",
       "category": "BREACH",
-      "summary": "153 million driver's license scans got yoinked from IDScan.net, and now Congress is finally asking the uncomfortable questions about ID verification firms that should've been asked years ago. Transparency through catastrophe, the American way."
+      "summary": "Some threat actor turned an Indonesian university's firewall into their personal WordPress attack launcher, scanning 351,000+ sites. Weaponized academia—you hate to see it."
     },
     {
-      "title": "Meeting the Moment: A Global Fight for a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "source": "The Register",
+      "publishedAt": "Thu, 24 Dec 2026 14:30:00 +0100",
+      "category": "BREACH",
+      "summary": "Hacker couple socially engineered a carrier's support agent into handing over a CEO's business phone number by literally just asking nicely. No PIN required because why would you need basic security?"
+    },
+    {
+      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
       "source": "EFF",
-      "publishedAt": "Fri, 25 Dec 2026 17:01:59 +0000",
+      "publishedAt": "Wed, 23 Dec 2026 17:50:27 +0000",
       "category": "RIGHTS",
-      "summary": "EFF reminding us that digital freedom isn't a Western luxury—it's a universal right being strangled everywhere from Riyadh to Accra. The internet's global or it's nothing."
+      "summary": "EFF reminds us that a truly free internet requires real security—not corporate theater. This year proved it, and next year will too, unless we actually demand better."
     },
     {
-      "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
-      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000",
-      "category": "FOIA",
-      "summary": "The CIA is still stonewalling on its Mexican operations decades later, proving that classification is just 'legally sanctioned lying.' Some cover-ups are so persistent they become institutional."
-    },
-    {
-      "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+      "source": "EFF",
+      "publishedAt": "Tue, 22 Dec 2026 22:04:26 +0000",
       "category": "RIGHTS",
-      "summary": "Trump buried an FBI surveillance court opinion detailing untold privacy violations while simultaneously pushing to extend the very surveillance law that enabled them. This is what corruption looks like when nobody has the balls to stop it."
+      "summary": "EFF fighting South Dakota's unconstitutional law criminalizing online abortion speech—because the internet is still one of the last places people can access real reproductive healthcare info without getting arrested."
     },
     {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 25 Dec 2026 22:49:21 +0530",
-      "category": "ZERO DAY",
-      "summary": "Attackers exploited a bug in Coinbase's own deposit processing to steal from the exchange itself—proof that even the security-conscious slip up, and when they do, the fix comes too late for someone."
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "source": "The Register",
+      "publishedAt": "Thu, 24 Dec 2026 20:24:22 +0100",
+      "category": "WHITE HAT",
+      "summary": "ARTEX agents posing as Air Force colonels to penetration test DoD platforms without authorization—impressive tradecraft, but also the kind of legal gray area that makes security conferences awkward."
     },
     {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 25 Dec 2026 21:23:47 +0530",
-      "category": "ZERO DAY",
-      "summary": "Adminer patched a critical pre-auth RCE rated 9.8/10, but the official Docker image still ships the vulnerable version. This is what happens when supply chains move faster than security updates."
+      "title": "Meeting the Moment: Standing Up to Online Intimidation",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+      "source": "EFF",
+      "publishedAt": "Thu, 24 Dec 2026 17:16:02 +0000",
+      "category": "RIGHTS",
+      "summary": "Copyright has become a tool for censorship, not creativity. EFF's documenting how IP law got weaponized to silence expression instead of fostering innovation."
     },
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 25 Dec 2026 15:31:01 +0530",
+      "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
+      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+      "source": "The Intercept",
+      "publishedAt": "Fri, 25 Dec 2026 11:00:00 +0000",
       "category": "ARCHIVE",
-      "summary": "Lazarus Group's new BLINDINGCAN backdoor can decrypt Chrome and Edge passwords—North Korea keeping the lights on with industrial-grade cyber warfare. This is what nation-state malware looks like in 2026."
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 26 Dec 2026 03:40:54 +0530",
-      "category": "BREACH",
-      "summary": "Operation HAECHI-VII busted 5,760 cyber-enabled fraud suspects and seized $142M in five months. It's proof that when law enforcement actually coordinates globally, the trash gets taken out."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
-      "category": "LEGENDS",
-      "summary": "ShinyHunters members indicted with murder-for-hire charges—a reminder that the line between data theft and actual violence is thinner than it looks, and crossing it brings the full weight of federal attention."
+      "summary": "The Intercept tested data destruction methods including literal thermite—because sometimes the only way to guarantee your phone's secrets stay secret is to melt the evidence into slag."
     }
   ]
 }
