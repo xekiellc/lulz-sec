@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-24T18:16:25.948Z",
+  "last_updated": "2026-12-26T00:16:11.964Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
       "category": "ZERO DAY",
-      "summary": "Microsoft just dropped 1,300+ patches like they're going out of style, but plot twist: Outlook Web Access is still bleeding with an unpatched zero-day. Attackers are already reading your email. Merry Patch Tuesday."
+      "summary": "AI attack tools are now automating what used to require actual skill, turning corporate America into a shooting gallery. When the barrier to entry drops, the body count rises—and we're seeing it happen in real time."
     },
     {
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-      "source": "The Register",
-      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
-      "category": "ZERO DAY",
-      "summary": "Apple's iPhone sandbox just got sandbox-escaped by someone, and despite OpenAI and Citizen Lab waving their hands, there's still no fix. Hope you didn't update yet expecting safety."
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "Card-skimming loader deployed across 300+ payment pages in 8 countries, including U.S. tax and Social Security portals. Your financial data was harvesting season and nobody told you."
+      "summary": "153 million driver's license scans got yoinked from IDScan.net, and now Congress is finally asking the uncomfortable questions about ID verification firms that should've been asked years ago. Transparency through catastrophe, the American way."
     },
     {
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "source": "The Register",
-      "publishedAt": "Tue, 22 Dec 2026 12:26:00 +0100",
-      "category": "BREACH",
-      "summary": "Ivanti got pwned via stolen credentials, attackers rifled through customers' Microsoft environments, and the cloud service is still offline with no ETA. Enterprise security theater at its finest."
-    },
-    {
-      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+      "title": "Meeting the Moment: A Global Fight for a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
       "source": "EFF",
-      "publishedAt": "Tue, 22 Dec 2026 22:04:26 +0000",
+      "publishedAt": "Fri, 25 Dec 2026 17:01:59 +0000",
       "category": "RIGHTS",
-      "summary": "EFF fighting to protect reproductive healthcare information online against South Dakota's authoritarian speech-criminalization law. The internet's become the last refuge for real information."
+      "summary": "EFF reminding us that digital freedom isn't a Western luxury—it's a universal right being strangled everywhere from Riyadh to Accra. The internet's global or it's nothing."
     },
     {
-      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
+      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
       "source": "The Intercept",
-      "publishedAt": "Wed, 23 Dec 2026 15:57:06 +0000",
-      "category": "RIGHTS",
-      "summary": "NYPD launched a terrorism investigation on a dude with a protest banner. Because apparently free speech is now a counterterror matter. Kafka called, he wants his playbook back."
+      "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "category": "FOIA",
+      "summary": "The CIA is still stonewalling on its Mexican operations decades later, proving that classification is just 'legally sanctioned lying.' Some cover-ups are so persistent they become institutional."
     },
     {
-      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
-      "source": "EFF",
-      "publishedAt": "Wed, 23 Dec 2026 17:50:27 +0000",
+      "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
       "category": "RIGHTS",
-      "summary": "EFF sounding the alarm that a secure internet is prerequisite for a free one. With critical bugs multiplying faster than we can patch them, digital freedom is bleeding out."
+      "summary": "Trump buried an FBI surveillance court opinion detailing untold privacy violations while simultaneously pushing to extend the very surveillance law that enabled them. This is what corruption looks like when nobody has the balls to stop it."
     },
     {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "source": "The Hacker News",
-      "publishedAt": "Thu, 24 Dec 2026 14:54:19 +0530",
-      "category": "ARCHIVE",
-      "summary": "JFrog exposed 40+ Hugging Face repos systematically abusing AI infrastructure as testing grounds for attacks. The model repo became a botnet. How convenient."
-    },
-    {
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-      "source": "The Register",
-      "publishedAt": "Thu, 24 Dec 2026 14:30:00 +0100",
-      "category": "BREACH",
-      "summary": "Hacker couple socially engineered a carrier's CS agent to steal a CEO's phone number because nobody bothered asking for a PIN. Humans remain the weakest link in security."
-    },
-    {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "source": "The Register",
-      "publishedAt": "Thu, 24 Dec 2026 17:48:25 +0100",
+      "publishedAt": "Fri, 25 Dec 2026 22:49:21 +0530",
       "category": "ZERO DAY",
-      "summary": "Windows SMB bug is publicly disclosed but not yet exploited in the wild. Race condition between disclosure and weaponization—apply mitigations NOW before someone gets creative."
+      "summary": "Attackers exploited a bug in Coinbase's own deposit processing to steal from the exchange itself—proof that even the security-conscious slip up, and when they do, the fix comes too late for someone."
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "category": "ZERO DAY",
+      "summary": "Adminer patched a critical pre-auth RCE rated 9.8/10, but the official Docker image still ships the vulnerable version. This is what happens when supply chains move faster than security updates."
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 25 Dec 2026 15:31:01 +0530",
+      "category": "ARCHIVE",
+      "summary": "Lazarus Group's new BLINDINGCAN backdoor can decrypt Chrome and Edge passwords—North Korea keeping the lights on with industrial-grade cyber warfare. This is what nation-state malware looks like in 2026."
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 26 Dec 2026 03:40:54 +0530",
+      "category": "BREACH",
+      "summary": "Operation HAECHI-VII busted 5,760 cyber-enabled fraud suspects and seized $142M in five months. It's proof that when law enforcement actually coordinates globally, the trash gets taken out."
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "category": "LEGENDS",
+      "summary": "ShinyHunters members indicted with murder-for-hire charges—a reminder that the line between data theft and actual violence is thinner than it looks, and crossing it brings the full weight of federal attention."
     }
   ]
 }
