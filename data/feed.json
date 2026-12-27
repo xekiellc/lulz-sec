@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-27T06:16:20.491Z",
+  "last_updated": "2026-12-27T12:16:21.367Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
       "category": "ZERO DAY",
-      "summary": "Microsoft drops 1,300+ patches like it's going out of style, but admits Outlook Web Access zero-day is still open season for attackers. Classic move: patch everything except the thing that matters."
+      "summary": "AI attack tools are now doing the heavy lifting for script kiddies, turning tech debt into a nationwide bleeding wound. When exploitation becomes a point-and-click operation, the game changes—and not in our favor."
     },
     {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "source": "The Register",
-      "publishedAt": "Thu, 24 Dec 2026 17:48:25 +0100",
-      "category": "ZERO DAY",
-      "summary": "Windows SMB bug is out in the wild and unpatched—publicly disclosed but somehow still the security equivalent of a ticking time bomb nobody's defusing yet."
-    },
-    {
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-      "source": "The Register",
-      "publishedAt": "Tue, 22 Dec 2026 13:18:08 +0100",
-      "category": "ZERO DAY",
-      "summary": "Apple's iPhone sandbox escape zero-day gets credit to OpenAI and Citizen Lab for the find, but the fix? Still waiting. Merry Christmas, security researchers."
-    },
-    {
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-      "source": "The Register",
-      "publishedAt": "Thu, 24 Dec 2026 14:30:00 +0100",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
       "category": "BREACH",
-      "summary": "Hacker couple socially engineered a carrier's customer service into handing over a CEO's business number—no PIN required because apparently security theater is a career path."
+      "summary": "153 million driver's license scans got yoinked from IDScan.net, and now Congress is finally asking the uncomfortable questions about who's supposed to be guarding the guardians of identity verification."
     },
     {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 25 Dec 2026 23:58:52 +0530",
-      "category": "BREACH",
-      "summary": "Indonesian university's firewall got repurposed as an attack platform in a 351,000-site WordPress scanning campaign. Nothing says 'security posture' like being someone's unwitting botnet node."
+      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+      "source": "EFF",
+      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF dropping truth bombs about mass surveillance as corps and governments treat our data like an all-you-can-eat buffet. Time to reclaim what's ours."
     },
     {
-      "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-      "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
+      "title": "Meeting the Moment: A Global Fight for a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "source": "EFF",
+      "publishedAt": "Fri, 25 Dec 2026 17:01:59 +0000",
+      "category": "RIGHTS",
+      "summary": "Digital freedom doesn't stop at the border—it's a global fight, and EFF's on the frontlines making sure the internet stays free from Sydney to Riyadh to everywhere else they're trying to lock it down."
+    },
+    {
+      "title": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
+      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/",
       "source": "The Intercept",
-      "publishedAt": "Sat, 26 Dec 2026 11:00:00 +0000",
-      "category": "FOIA",
-      "summary": "Lame duck politicians rubber-stamped AI data center approvals right after getting voted out—because why let democratic accountability slow down server farm expansion?"
-    },
-    {
-      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
-      "source": "EFF",
-      "publishedAt": "Wed, 23 Dec 2026 17:50:27 +0000",
+      "publishedAt": "Sun, 27 Dec 2026 11:00:00 +0000",
       "category": "RIGHTS",
-      "summary": "EFF reminds us that a truly free internet requires unbreakable security—and that this year's parade of zero-days and mass outages proves we're living in a legitimately broken system."
+      "summary": "CBP and ICE are quietly using facial recognition on children via the Mobile Fortify app—because apparently nobody read the memo about constitutional restraint or basic human decency."
     },
     {
-      "title": "Meeting the Moment: Standing Up to Online Intimidation",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
-      "source": "EFF",
-      "publishedAt": "Thu, 24 Dec 2026 17:16:02 +0000",
-      "category": "RIGHTS",
-      "summary": "Copyright has become the DMCA's guardrail for censorship rather than a tool for creators—IP law weaponized against expression is exactly the dystopia we warned about."
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "category": "BREACH",
+      "summary": "Italian payments giant Nexi got breached, 42,000 transactions compromised including CVVs—a painful reminder that even payment processors are playing security theater."
     },
     {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "source": "The Register",
-      "publishedAt": "Thu, 24 Dec 2026 20:24:22 +0100",
-      "category": "WHITE HAT",
-      "summary": "ARTEX red teamers posed as Air Force colonels on a DoD platform while following safety protocols—a perfect storm of 'technically legal but absolutely should we be doing this.'"
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 26 Dec 2026 12:16:11 +0530",
+      "category": "BREACH",
+      "summary": "Supré's checkout page hosted a WebRTC skimmer that harvested 32,000+ credit cards. Modern retail security: install a shopping cart, hope attackers don't notice the gaping hole."
     },
     {
-      "title": "The best tech of 2026 wasn&#039;t the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "publishedAt": "Thu, 24 Dec 2026 13:00:41 +0000",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 26 Dec 2026 03:40:54 +0530",
       "category": "ARCHIVE",
-      "summary": "Ars Technica's best of 2026 wasn't corporate bloatware—it was cheap hardware, custom firmware, and the anarchist joy of building your own tools instead of buying them."
+      "summary": "INTERPOL's Operation HAECHI-VII busted 5,760 suspects and seized $142 million in a five-month cyber-fraud crackdown—proof that when law enforcement actually coordinates, bad actors feel the pain."
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "category": "ZERO DAY",
+      "summary": "Attackers exploited a bug in Coinbase's own deposit processing to steal corporate funds—the irony of a crypto exchange getting its lunch eaten by a logic flaw is *chef's kiss* delicious."
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "category": "ARCHIVE",
+      "summary": "ShinyHunters crew facing murder-for-hire charges alongside data theft indictments—when your cybercrime operation escalates to actual violence, you've crossed from hacker to common criminal real quick."
     }
   ]
 }
