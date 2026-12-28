@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-27T12:16:21.367Z",
+  "last_updated": "2026-12-28T06:16:22.429Z",
   "articles": [
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "AI attack tools are now doing the heavy lifting for script kiddies, turning tech debt into a nationwide bleeding wound. When exploitation becomes a point-and-click operation, the game changes—and not in our favor."
+      "summary": "Microsoft drops 1,300+ patches like a digital fire extinguisher while warning of an unpatched Exchange zero-day actively getting exploited. Because apparently Patch Tuesday is becoming a full-time job."
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "publishedAt": "Mon, 28 Dec 2026 11:16:55 +0530",
+      "category": "ZERO DAY",
+      "summary": "Critical Cacti RCE lets attackers ghost admin accounts into existence with zero authentication required—nginx + PHP-FPM misconfiguration turns monitoring tool into a backdoor vending machine."
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "publishedAt": "Mon, 28 Dec 2026 09:46:20 +0530",
+      "category": "ZERO DAY",
+      "summary": "Apache ActiveMQ gets absolutely owned by unauthenticated RCE when WebSockets are enabled. Patches dropped same day as disclosure because sometimes the security gods smile."
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "publishedAt": "Mon, 28 Dec 2026 10:04:56 +0530",
       "category": "BREACH",
-      "summary": "153 million driver's license scans got yoinked from IDScan.net, and now Congress is finally asking the uncomfortable questions about who's supposed to be guarding the guardians of identity verification."
+      "summary": "Mistral AI's Vibe sandboxes got breached in November and customer code/secrets are still hanging in the digital wind with zero accountability or timeline. Responsible disclosure? They haven't heard of her."
     },
     {
-      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-      "source": "EFF",
-      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF dropping truth bombs about mass surveillance as corps and governments treat our data like an all-you-can-eat buffet. Time to reclaim what's ours."
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "publishedAt": "Mon, 28 Dec 2026 09:19:24 +0530",
+      "category": "BREACH",
+      "summary": "HaloPSA's unauthenticated RCE exploit goes public with working PoC, company panics and nukes their entire platform offline. When responsible disclosure dies, so does your SaaS."
     },
     {
-      "title": "Meeting the Moment: A Global Fight for a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
-      "source": "EFF",
-      "publishedAt": "Fri, 25 Dec 2026 17:01:59 +0000",
-      "category": "RIGHTS",
-      "summary": "Digital freedom doesn't stop at the border—it's a global fight, and EFF's on the frontlines making sure the internet stays free from Sydney to Riyadh to everywhere else they're trying to lock it down."
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "source": "The Register",
+      "publishedAt": "Thu, 24 Dec 2026 14:30:00 +0100",
+      "category": "BREACH",
+      "summary": "Hacker couple socially engineered a carrier's customer service into handing over a CEO's phone number. No PIN required because security theater is apparently a valid business strategy."
     },
     {
-      "title": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/",
+      "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
+      "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
       "source": "The Intercept",
-      "publishedAt": "Sun, 27 Dec 2026 11:00:00 +0000",
+      "publishedAt": "Sat, 26 Dec 2026 11:00:00 +0000",
+      "category": "FOIA",
+      "summary": "Lame duck politicians ram through AI data center approvals after getting voted out, proving that institutional capture and regulatory capture are indistinguishable from each other."
+    },
+    {
+      "title": "Meeting the Moment: Reclaiming Control of Your Data",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+      "source": "EFF",
+      "publishedAt": "Sat, 26 Dec 2026 13:46:05 +0000",
       "category": "RIGHTS",
-      "summary": "CBP and ICE are quietly using facial recognition on children via the Mobile Fortify app—because apparently nobody read the memo about constitutional restraint or basic human decency."
+      "summary": "EFF reminds us that privacy shouldn't be a luxury sprint—you deserve tools and guidance to reclaim your data from the corporate dragnet. The fight for digital sovereignty never stops."
     },
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 26 Dec 2026 14:17:44 +0530",
-      "category": "BREACH",
-      "summary": "Italian payments giant Nexi got breached, 42,000 transactions compromised including CVVs—a painful reminder that even payment processors are playing security theater."
+      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+      "source": "EFF",
+      "publishedAt": "Wed, 23 Dec 2026 17:50:27 +0000",
+      "category": "RIGHTS",
+      "summary": "A landmark year in security chaos and critical bugs everywhere, proving that a secure internet is the only internet where freedom actually stands a chance. The dots are connecting."
     },
     {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 26 Dec 2026 12:16:11 +0530",
-      "category": "BREACH",
-      "summary": "Supré's checkout page hosted a WebRTC skimmer that harvested 32,000+ credit cards. Modern retail security: install a shopping cart, hope attackers don't notice the gaping hole."
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "publishedAt": "Sat, 26 Dec 2026 03:40:54 +0530",
+      "title": "The best tech of 2026 wasn&#039;t the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "source": "Ars Technica",
+      "publishedAt": "Thu, 24 Dec 2026 13:00:41 +0000",
       "category": "ARCHIVE",
-      "summary": "INTERPOL's Operation HAECHI-VII busted 5,760 suspects and seized $142 million in a five-month cyber-fraud crackdown—proof that when law enforcement actually coordinates, bad actors feel the pain."
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 25 Dec 2026 22:49:21 +0530",
-      "category": "ZERO DAY",
-      "summary": "Attackers exploited a bug in Coinbase's own deposit processing to steal corporate funds—the irony of a crypto exchange getting its lunch eaten by a logic flaw is *chef's kiss* delicious."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
-      "category": "ARCHIVE",
-      "summary": "ShinyHunters crew facing murder-for-hire charges alongside data theft indictments—when your cybercrime operation escalates to actual violence, you've crossed from hacker to common criminal real quick."
+      "summary": "The best tech of 2026 wasn't what corporations manufactured—it was cheap hardware, custom firmware, and the eternal hacker ethos of doing it yourself. That's the actual future."
     }
   ]
 }
