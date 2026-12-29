@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-28T12:16:29.208Z",
+  "last_updated": "2026-12-29T12:16:20.494Z",
   "articles": [
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI attack tools are now doing the heavy lifting for lazy threat actors, turning data breaches into a commodity product. Tech debt is officially calling in its markers, and corporate America is getting absolutely served."
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "category": "BREACH",
-      "summary": "153 million driver's license scans got absolutely yoinked from IDScan.net, and now Congress is finally asking ID verification firms why they're storing biometric data like it's a Pokemon collection."
-    },
-    {
-      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-      "source": "EFF",
-      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
-      "category": "RIGHTS",
-      "summary": "Mass surveillance isn't coming—it's already here, baked into every app and infrastructure layer. EFF's laying out why the future needs to be built differently, before 'private' becomes a historical concept."
-    },
-    {
-      "title": "Meeting the Moment: A Global Fight for a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
-      "source": "EFF",
-      "publishedAt": "Fri, 25 Dec 2026 17:01:59 +0000",
-      "category": "RIGHTS",
-      "summary": "Digital rights aren't geopolitical luxuries; they're fundamental. Whether you're tweeting from Sydney or blogging from Riyadh, someone's trying to control what you can see—and EFF's global fight proves it matters everywhere."
-    },
-    {
-      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-      "source": "Dark Reading",
-      "publishedAt": "Thu, 24 Dec 2026 14:00:33 GMT",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "AI is finding vulnerabilities faster than ever, flooding CVE databases like a firehose. The debate now: does more disclosure mean more breaches, or just more transparency about how broken everything actually is?"
+      "summary": "Microsoft dropped 1,300+ patches like it's going out of style, but surprise—there's still an unpatched Exchange zero-day actively getting exploited in the wild. Classic move: patch party while the real party crashers are already inside reading your emails."
     },
     {
-      "title": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/",
-      "source": "The Intercept",
-      "publishedAt": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "category": "RIGHTS",
-      "summary": "CBP and ICE can now facial-recognize kids with a mobile app. The regime is treating minors like terrorism suspects at the border, and 'talking points' documents are admitting it—because apparently oversight is a suggestion."
-    },
-    {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "source": "The Register",
-      "publishedAt": "Thu, 24 Dec 2026 17:48:25 +0100",
-      "category": "ZERO DAY",
-      "summary": "Windows SMB vulnerability is out in the wild with no patch and no known exploits—yet. Apply mitigations now before someone turns this into a worm the security community never forgets."
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "source": "The Hacker News",
-      "publishedAt": "Mon, 28 Dec 2026 08:34:29 +0530",
+      "publishedAt": "Tue, 29 Dec 2026 13:20:25 +0530",
       "category": "ZERO DAY",
-      "summary": "Vim's modeline feature is a supply-chain nightmare wrapped in a text editor—open the wrong file and your system executes arbitrary commands. Even strict security settings can't save you from elegantly simple exploits."
+      "summary": "ByteDance's UI-TARS AI agent just scored a perfect CVSS 10.0 for missing authentication—meaning attackers get to play god with critical functions across three npm packages while the code sits unpatched. Maximum severity, maximum incompetence."
     },
     {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
-      "category": "ARCHIVE",
-      "summary": "ShinyHunters members got indicted on data theft charges, and the alleged ringleader is facing murder-for-hire allegations. When hacktivism meets actual felonies, the feds show up with SWAT teams."
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 29 Dec 2026 09:48:04 +0530",
+      "category": "ZERO DAY",
+      "summary": "HaloPSA's zero-day exploit went from disclosure to active wild exploitation faster than you can say 'we should have patched this.' Self-hosted servers getting absolutely rekt because someone chose not to update."
     },
     {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 29 Dec 2026 09:06:54 +0530",
+      "category": "ZERO DAY",
+      "summary": "PaperCut discovered attackers chaining four separate flaws into a remote code execution on print management servers—the kind of print spool nightmare that gets you on the news and your CISO on the job market."
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 29 Dec 2026 09:18:40 +0530",
+      "category": "BREACH",
+      "summary": "Citrix Endpoint Management got breached and customer data stolen—now they're telling everyone to rotate every credential ever, which is corporate speak for 'we got completely pwned and you should panic quietly.'"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News",
+      "publishedAt": "Tue, 29 Dec 2026 09:37:44 +0530",
+      "category": "BREACH",
+      "summary": "Lantern VPN, the nonprofit fighting censorship, exposed its Android/Linux signing keys in a breach and then kept using the compromised key to sign APKs. Even the tools built to protect freedom need better operational security hygiene."
+    },
+    {
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
       "source": "The Register",
-      "publishedAt": "Thu, 24 Dec 2026 20:24:22 +0100",
+      "publishedAt": "Mon, 28 Dec 2026 21:40:38 +0100",
       "category": "WHITE HAT",
-      "summary": "ARTEX red teamers posed as an Air Force colonel to test DoD security, following all the protocols while targeting unprepared orgs. Authorized penetration testing hitting unauthorized targets is security theater at its finest."
+      "summary": "Researchers found an RCE in Starlink's Dishy terminal and Starlink actually patched it fast—proof that responsible disclosure works when companies aren't too busy being evil to care about their users' hardware getting remote-controlled."
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "publishedAt": "Mon, 28 Dec 2026 23:03:09 +0100",
+      "category": "RIGHTS",
+      "summary": "Anthropic caught hoovering up metadata on Claude users like it's the world's most sophisticated data vacuum. The irony of an AI company trained on 'safety' principles getting caught surveillance is *chef's kiss*."
+    },
+    {
+      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+      "source": "EFF",
+      "publishedAt": "Mon, 28 Dec 2026 17:31:10 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF dropping truth bombs about AI governance: the question isn't whether AI is good or bad, it's who gets to decide—and right now it's definitely not us. Time to reclaim the narrative before Silicon Valley decides it for everyone."
+    },
+    {
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "source": "Dark Reading",
+      "publishedAt": "Mon, 28 Dec 2026 14:30:00 GMT",
+      "category": "ARCHIVE",
+      "summary": "A serious breakdown of hacktivism in the US—what it is, what it isn't, and who should actually be worried. The kind of thoughtful threat landscape analysis that separates real digital freedom fighters from script kiddies."
     }
   ]
 }
