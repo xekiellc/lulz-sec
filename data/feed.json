@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-30T00:16:22.297Z",
+  "last_updated": "2026-12-30T12:16:23.069Z",
   "articles": [
     {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 29 Dec 2026 21:41:48 +0530",
-      "category": "ZERO DAY",
-      "summary": "Google got Christmas-caroled by hackers who yeeted into their testing environment and snagged Gemini 4 source code via a stolen employee credential. Nothing says holiday spirit like AI model theft on December 24-25."
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "category": "ZERO DAY",
-      "summary": "BunkerBuster (CVE-2026-157642) is a Linux kernel flaw that lets attackers tunnel through IPv6 firewalls to reach supposedly-blocked services like SSH. Firewalls: confidently protecting you from nothing."
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 29 Dec 2026 18:01:15 +0530",
-      "category": "ZERO DAY",
-      "summary": "Laravel Livewire critical RCE vulnerability lets unauthenticated attackers execute arbitrary PHP code. Full-stack frameworks with full-stack vulnerabilities—you love to see it."
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "source": "The Hacker News",
-      "publishedAt": "Tue, 29 Dec 2026 21:37:53 +0530",
-      "category": "ZERO DAY",
-      "summary": "QEMU VM escape flaw allows root-level attackers to break out of virtual machines and touch the hypervisor. VPS providers now telling customers: unplug it, plug it back in, pray harder."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
-      "category": "BREACH",
-      "summary": "ShinyHunters gang members indicted with murder-for-hire charges—turns out extorting corporations AND threatening witnesses is a legally bad combo. Data theft with a side of attempted homicide."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft drops 1,300+ patches like it's going out of style, but the real tea? Outlook Web Access zero-day actively getting pwned in the wild. Classic Microsoft move: patch Tuesday bingo."
     },
     {
-      "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
-      "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
-      "source": "The Intercept",
-      "publishedAt": "Tue, 29 Dec 2026 23:29:28 +0000",
-      "category": "RIGHTS",
-      "summary": "Federal judge tells Truth Social's paywall it's unconstitutional, citing First and Fifth Amendment violations. The Intercept's lawsuit is the gift that keeps giving."
-    },
-    {
-      "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
-      "source": "EFF",
-      "publishedAt": "Tue, 29 Dec 2026 17:26:53 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF defended free speech against unprecedented attacks—protecting whistleblowers, ICE critics, and anonymous truth-tellers when governments and corporations want them silenced. The unsung heroes of digital freedom."
-    },
-    {
-      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-      "source": "EFF",
-      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF's ongoing war against mass surveillance reveals how both Big Tech and Big Government are weaponizing AI and data collection. Build a better internet by not letting them own every pixel of it."
-    },
-    {
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
       "source": "The Register",
-      "publishedAt": "Mon, 28 Dec 2026 15:01:00 +0100",
-      "category": "BREACH",
-      "summary": "AI-powered cyberattacks went mainstream in 2026, turning overnight patching from paranoia into standard operating procedure. Hollywood's hacker fantasy is now your Monday morning incident response."
+      "publishedAt": "Mon, 28 Dec 2026 21:40:38 +0100",
+      "category": "WHITE HAT",
+      "summary": "Starlink got an RCE in their Dishy terminals and actually patched it fast—turns out even Elon's satellites can be hacked, but at least somebody's doing responsible disclosure right."
     },
     {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "source": "The Hacker News",
-      "publishedAt": "Tue, 29 Dec 2026 21:41:45 +0530",
+      "publishedAt": "Wed, 30 Dec 2026 10:48:45 +0530",
+      "category": "BREACH",
+      "summary": "CISA's KEV catalog is now a highlight reel of actively exploited vulns in GLPI and friends, proving that W3C breach wasn't a one-off embarrassment—the whole ecosystem is bleeding."
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "category": "BREACH",
+      "summary": "Apache Foundation got owned through their own public demo of Syncope—imagine getting hacked by your identity management software. The irony is *chef's kiss* painful."
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "category": "ZERO DAY",
+      "summary": "AI-powered attack tools are turning tech debt into margin calls faster than CFOs can sweat. Corporate America's chickens are coming home to roost, and it's glorious chaos."
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News",
+      "publishedAt": "Wed, 30 Dec 2026 13:27:59 +0530",
+      "category": "BREACH",
+      "summary": "P7 stealer hiding C2 addresses in stolen logos just infected thousands of iPhones across 90+ countries—proof that Apple's walled garden still has plenty of holes for determined threat actors."
+    },
+    {
+      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+      "source": "EFF",
+      "publishedAt": "Tue, 29 Dec 2026 17:27:16 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF threw down in 2026 against an unprecedented surveillance-happy wave of internet-killing proposals. They lost some battles but showed that the fight for an open web isn't over."
+    },
+    {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "source": "The Register",
+      "publishedAt": "Thu, 24 Dec 2026 20:24:22 +0100",
+      "category": "BREACH",
+      "summary": "ARTEX agents LARPed as an Air Force colonel to penetration-test DoD without authorization using AI—a beautiful disaster that proves nobody's checking if the pen testers are actually authorized."
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "publishedAt": "Mon, 28 Dec 2026 23:03:09 +0100",
+      "category": "RIGHTS",
+      "summary": "Anthropic caught vacuuming up metadata on Claude users like it's normal—corporate AI surveillance disguised as helpful. The Claudefather is definitely watching, and it's creepy as hell."
+    },
+    {
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "source": "Dark Reading",
+      "publishedAt": "Mon, 28 Dec 2026 14:30:00 GMT",
       "category": "ARCHIVE",
-      "summary": "Anthropic quietly embedded fingerprinting telemetry in Claude Desktop before getting caught and yanked it out. Even AI assistants apparently want to track you—how very human."
+      "summary": "Dark Reading breaks down hacktivism in America—the good, the bad, and the misunderstood. Essential primer on who's actually disrupting power and who's just LARPing with keyboards."
     }
   ]
 }
