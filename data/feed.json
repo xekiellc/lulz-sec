@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-31T00:16:24.384Z",
+  "last_updated": "2026-12-31T18:16:28.624Z",
   "articles": [
     {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 30 Dec 2026 20:48:58 +0530",
-      "category": "ZERO DAY",
-      "summary": "Citrix NetScaler got absolutely obliterated—94 unauthorized sessions pwned in 8 seconds flat. When your auth bypass is so critical that thousands of endpoints globally become speed-running targets, you've fundamentally failed at the job."
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "publishedAt": "Wed, 30 Dec 2026 20:37:26 +0530",
-      "category": "ZERO DAY",
-      "summary": "Ubiquiti's UniFi routers just got a reality check: CVSS 9.6 authentication bypass means your 'secure' network appliances were security theater all along. Ten vulns patched, countless deployments still bleeding."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
-      "category": "BREACH",
-      "summary": "ShinyHunters members got indicted while their alleged leader faces murder-for-hire charges—when your data theft operation escalates to ordering hits, you've officially crossed from cybercrime into the deep end of federal justice."
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "category": "ZERO DAY",
+      "summary": "Microsoft just dropped 1,300+ patches like it's going out of style, but oops—there's still an unpatched critical zero-day in Outlook Web Access letting attackers read your emails. Classic move."
     },
     {
-      "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
-      "source": "EFF",
-      "publishedAt": "Tue, 29 Dec 2026 17:26:53 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF fought back against unprecedented attacks on free speech, defending people's right to criticize government and document enforcement—because speaking truth to power shouldn't require a VPN and a burner phone."
-    },
-    {
-      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-      "source": "EFF",
-      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
-      "category": "RIGHTS",
-      "summary": "Mass surveillance is the default mode now, with corporations and governments tag-teaming to extract every byte of our existence. EFF's fighting back against the digital panopticon before it becomes completely inescapable."
-    },
-    {
-      "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
-      "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
-      "source": "The Intercept",
-      "publishedAt": "Tue, 29 Dec 2026 23:29:28 +0000",
-      "category": "RIGHTS",
-      "summary": "Truth Social's paywall got slapped down as unconstitutional by a federal judge—turns out selling access to a president's speech platform violates the First Amendment. Even billionaires can't buy their way past the Constitution."
-    },
-    {
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "source": "The Register",
-      "publishedAt": "Mon, 28 Dec 2026 15:01:00 +0100",
-      "category": "BREACH",
-      "summary": "AI-powered cyberattacks went from Hollywood fiction to daily reality in 2026—patching is now an overnight emergency and your security team needs to accept they're living in a threat landscape that weaponizes machine learning."
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "source": "The Hacker News",
-      "publishedAt": "Wed, 30 Dec 2026 17:12:48 +0530",
+      "publishedAt": "Thu, 31 Dec 2026 20:47:26 +0530",
       "category": "BREACH",
-      "summary": "RPG Stealer masquerades as a Chrome update and ransacks macOS users for passwords, crypto wallets, and browser sessions—when malware can impersonate your OS vendor's most trusted update mechanism, the trust model is fundamentally compromised."
+      "summary": "ZeroTier got absolutely pwned between Christmas and New Year's via a suspected zero-day, and they're telling everyone to burn their networks down and start over. Merry holidays."
     },
     {
-      "title": "Meeting the Moment and Building the Future in 2027",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "category": "ZERO DAY",
+      "summary": "GitHub's CI/CD workflows were one vulnerability away from getting compromised in a supply chain nightmare—they patched it faster than you can say 'dependency hell,' but the damage could've been biblical."
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 31 Dec 2026 14:18:35 +0530",
+      "category": "BREACH",
+      "summary": "CISA just added eight actively exploited vulnerabilities to their KEV catalog, hitting Trellix, VMware, and PaperCut—meaning your enterprise security stack is currently on fire in the wild."
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "category": "BREACH",
+      "summary": "AI-powered attack tools are now so braindead-easy to use that corporate America and Uncle Sam's digital infrastructure are getting absolutely shredded; the margin call on accumulated tech debt just came due."
+    },
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "source": "The Register",
+      "publishedAt": "Thu, 31 Dec 2026 18:17:01 +0100",
+      "category": "ZERO DAY",
+      "summary": "NSA just named the cryptographic algorithms that AI has already weakened into oblivion—hope you weren't relying on those for your secrets, because that party's over."
+    },
+    {
+      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
       "source": "EFF",
-      "publishedAt": "Wed, 30 Dec 2026 16:52:49 +0000",
+      "publishedAt": "Tue, 29 Dec 2026 17:27:16 +0000",
       "category": "RIGHTS",
-      "summary": "EFF's new leadership is treating 2027 as go-time for ensuring AI and technology actually serve rights and democracy instead of just concentrating power in the hands of tech oligarchs and surveillance states."
+      "summary": "EFF went to war against an unprecedented tsunami of proposals to wall off the internet, surveil everything, and lock down digital freedom—and they're still swinging."
     },
     {
-      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
-      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
-      "source": "Dark Reading",
-      "publishedAt": "Tue, 29 Dec 2026 14:00:00 GMT",
-      "category": "ARCHIVE",
-      "summary": "Y2K teaches us that early action and panic-driven preparation actually prevent catastrophe—and now the post-quantum cryptography transition demands the same discipline before everything encrypted becomes retroactively readable."
+      "title": "How a Journalist Covering the Black Panthers Fought for Press Freedom",
+      "url": "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "category": "RIGHTS",
+      "summary": "Earl Caldwell took on Nixon's DOJ and FBI to protect his sources and journalistic integrity while covering the Black Panthers—the OG press freedom fighter reminding us what it actually costs."
+    },
+    {
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "source": "The Register",
+      "publishedAt": "Mon, 28 Dec 2026 21:40:38 +0100",
+      "category": "WHITE HAT",
+      "summary": "Researchers found an RCE vuln in Starlink's Dishy terminal that gave full remote control without touching the hardware, and Starlink actually patched it fast—a rare beautiful moment in the timeline."
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "publishedAt": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "category": "BREACH",
+      "summary": "Cryptomus, the cybercrime-friendly crypto exchange that got sanctioned by the U.K. for laundering billions for Russian banks, is now on its fifth rebranding scheme like a cockroach in a nuclear winter."
     }
   ]
 }
