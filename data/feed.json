@@ -1,85 +1,85 @@
 {
-  "last_updated": "2026-12-31T18:16:28.624Z",
+  "last_updated": "2027-01-01T06:16:16.357Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 01 Jan 2027 11:17:13 +0530",
+      "category": "ZERO DAY",
+      "summary": "CISA's screaming about CVE-2026-160777 (Halo2Shell, CVSS 9.3) because threat actors are already weaponizing it in the wild—this is the kind of \"patch NOW or get owned\" emergency that separates the living from the compromised."
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft just dropped 1,300+ patches like it's going out of style, but oops—there's still an unpatched critical zero-day in Outlook Web Access letting attackers read your emails. Classic move."
-    },
-    {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 31 Dec 2026 20:47:26 +0530",
+      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
       "category": "BREACH",
-      "summary": "ZeroTier got absolutely pwned between Christmas and New Year's via a suspected zero-day, and they're telling everyone to burn their networks down and start over. Merry holidays."
+      "summary": "ShinyHunters gang got indicted and one alleged leader is facing murder-for-hire charges—turns out extorting companies AND people catches the attention of actual law enforcement, whoops."
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 31 Dec 2026 17:24:01 +0530",
-      "category": "ZERO DAY",
-      "summary": "GitHub's CI/CD workflows were one vulnerability away from getting compromised in a supply chain nightmare—they patched it faster than you can say 'dependency hell,' but the damage could've been biblical."
-    },
-    {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "publishedAt": "Thu, 31 Dec 2026 14:18:35 +0530",
-      "category": "BREACH",
-      "summary": "CISA just added eight actively exploited vulnerabilities to their KEV catalog, hitting Trellix, VMware, and PaperCut—meaning your enterprise security stack is currently on fire in the wild."
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI-powered attack tools are now so braindead-easy to use that corporate America and Uncle Sam's digital infrastructure are getting absolutely shredded; the margin call on accumulated tech debt just came due."
-    },
-    {
-      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "source": "The Register",
-      "publishedAt": "Thu, 31 Dec 2026 18:17:01 +0100",
-      "category": "ZERO DAY",
-      "summary": "NSA just named the cryptographic algorithms that AI has already weakened into oblivion—hope you weren't relying on those for your secrets, because that party's over."
-    },
-    {
-      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+      "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
       "source": "EFF",
-      "publishedAt": "Tue, 29 Dec 2026 17:27:16 +0000",
+      "publishedAt": "Tue, 29 Dec 2026 17:26:53 +0000",
       "category": "RIGHTS",
-      "summary": "EFF went to war against an unprecedented tsunami of proposals to wall off the internet, surveil everything, and lock down digital freedom—and they're still swinging."
+      "summary": "EFF fought back against government censorship, immigration enforcement surveillance, and anonymous speech suppression—because the right to speak truth to power without a boot on your neck is kind of the whole point."
     },
     {
-      "title": "How a Journalist Covering the Black Panthers Fought for Press Freedom",
-      "url": "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/",
+      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+      "source": "EFF",
+      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
+      "category": "RIGHTS",
+      "summary": "EFF's breakdown of how corporations and government are turning surveillance into an omnipresent digital panopticon—the infrastructure of control is real and accelerating, and someone has to actually fight it."
+    },
+    {
+      "title": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
+      "url": "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
       "source": "The Intercept",
-      "publishedAt": "Thu, 31 Dec 2026 11:00:00 +0000",
-      "category": "RIGHTS",
-      "summary": "Earl Caldwell took on Nixon's DOJ and FBI to protect his sources and journalistic integrity while covering the Black Panthers—the OG press freedom fighter reminding us what it actually costs."
+      "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "category": "LEGENDS",
+      "summary": "Spokane 3 convictions overturned in 2027—a crack in the Red Scare machinery that imprisoned activists for political dissent, proving that repression eventually fails when enough people keep pushing back."
     },
     {
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "title": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
+      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/",
+      "source": "The Intercept",
+      "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "category": "FOIA",
+      "summary": "Atlanta police official quietly resigned after failing to disclose his stake in a surveillance tech firm—classic corruption where public servants profit from the systems they're supposed to regulate, now exposed."
+    },
+    {
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
       "source": "The Register",
-      "publishedAt": "Mon, 28 Dec 2026 21:40:38 +0100",
-      "category": "WHITE HAT",
-      "summary": "Researchers found an RCE vuln in Starlink's Dishy terminal that gave full remote control without touching the hardware, and Starlink actually patched it fast—a rare beautiful moment in the timeline."
+      "publishedAt": "Mon, 28 Dec 2026 15:01:00 +0100",
+      "category": "ZERO DAY",
+      "summary": "AI-powered cyberattacks have gone full Hollywood-blockbuster in 2026, turning overnight patching into survival mode because sophisticated attacks are now scalable and automated in ways that break traditional incident response."
     },
     {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source": "Krebs on Security",
-      "publishedAt": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "publishedAt": "Mon, 28 Dec 2026 23:03:09 +0100",
+      "category": "RIGHTS",
+      "summary": "Anthropic caught hoovering up metadata on Claude users without proper disclosure—because even the AI companies promising ethical alternatives are still datamining you, just with better PR."
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 01 Jan 2027 07:33:26 +0530",
       "category": "BREACH",
-      "summary": "Cryptomus, the cybercrime-friendly crypto exchange that got sanctioned by the U.K. for laundering billions for Russian banks, is now on its fifth rebranding scheme like a cockroach in a nuclear winter."
+      "summary": "FBI data breach, record OpenSSH patches, AI-run ransomware, and a wallet upgrade that cost users millions—this week's crime report reads like a masterclass in how normal software becomes attack infrastructure."
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "publishedAt": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "category": "BREACH",
+      "summary": "Anthropic got targeted by the same attack vector that nabbed Google's Gemini 4 code, but actually blocked it—at least one AI company remembered to patch before the hackers got paid, barely."
     }
   ]
 }
