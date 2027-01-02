@@ -1,85 +1,85 @@
 {
-  "last_updated": "2027-01-01T06:16:16.357Z",
+  "last_updated": "2027-01-02T00:16:18.347Z",
   "articles": [
     {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 01 Jan 2027 11:17:13 +0530",
-      "category": "ZERO DAY",
-      "summary": "CISA's screaming about CVE-2026-160777 (Halo2Shell, CVSS 9.3) because threat actors are already weaponizing it in the wild—this is the kind of \"patch NOW or get owned\" emergency that separates the living from the compromised."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
-      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
-      "category": "BREACH",
-      "summary": "ShinyHunters gang got indicted and one alleged leader is facing murder-for-hire charges—turns out extorting companies AND people catches the attention of actual law enforcement, whoops."
-    },
-    {
-      "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
-      "source": "EFF",
-      "publishedAt": "Tue, 29 Dec 2026 17:26:53 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF fought back against government censorship, immigration enforcement surveillance, and anonymous speech suppression—because the right to speak truth to power without a boot on your neck is kind of the whole point."
-    },
-    {
-      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-      "source": "EFF",
-      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
-      "category": "RIGHTS",
-      "summary": "EFF's breakdown of how corporations and government are turning surveillance into an omnipresent digital panopticon—the infrastructure of control is real and accelerating, and someone has to actually fight it."
-    },
-    {
-      "title": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
-      "url": "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0000",
-      "category": "LEGENDS",
-      "summary": "Spokane 3 convictions overturned in 2027—a crack in the Red Scare machinery that imprisoned activists for political dissent, proving that repression eventually fails when enough people keep pushing back."
-    },
-    {
-      "title": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
-      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/",
-      "source": "The Intercept",
-      "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0000",
-      "category": "FOIA",
-      "summary": "Atlanta police official quietly resigned after failing to disclose his stake in a surveillance tech firm—classic corruption where public servants profit from the systems they're supposed to regulate, now exposed."
-    },
-    {
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "source": "The Register",
-      "publishedAt": "Mon, 28 Dec 2026 15:01:00 +0100",
+      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
       "category": "ZERO DAY",
-      "summary": "AI-powered cyberattacks have gone full Hollywood-blockbuster in 2026, turning overnight patching into survival mode because sophisticated attacks are now scalable and automated in ways that break traditional incident response."
+      "summary": "Microsoft's patching 1,300+ holes like a digital game of whack-a-mole, but they're *warning* about an unpatched Exchange zero-day actively being exploited—because nothing says \"we have it under control\" like admitting attackers are already in your email."
     },
     {
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "category": "BREACH",
+      "summary": "AI-powered attack tools just turned cybercrime into a low-skill industry, unleashing a tsunami of breaches across corporate and government networks—tech debt has officially come due with interest."
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 01 Jan 2027 12:32:29 +0530",
+      "category": "BREACH",
+      "summary": "Foxit got pwned through a cross-tenant authorization vulnerability in their Admin Console, and now Microsoft Entra users are frantically revoking secrets—another reminder that even the \"boring\" infrastructure plays can go catastrophically wrong."
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 01 Jan 2027 12:24:38 +0530",
+      "category": "BREACH",
+      "summary": "Zapier's automation platform got automated right into a data breach; attackers used a compromised employee account to milk Looker analytics for customer records, API keys, and access tokens—the irony is *chef's kiss*."
+    },
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
       "source": "The Register",
-      "publishedAt": "Mon, 28 Dec 2026 23:03:09 +0100",
+      "publishedAt": "Thu, 31 Dec 2026 18:17:01 +0100",
+      "category": "ZERO DAY",
+      "summary": "NSA just dropped the list of cryptographic algorithms AI has already weakened, making every security team's New Year resolution a mandatory emergency incident response."
+    },
+    {
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "source": "The Register",
+      "publishedAt": "Mon, 28 Dec 2026 21:40:38 +0100",
+      "category": "WHITE HAT",
+      "summary": "Researchers pwned Starlink's Dishy terminal with a remote code execution vulnerability and got full control without even touching the hardware—Starlink actually patched it fast, which is weirdly refreshing."
+    },
+    {
+      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+      "source": "EFF",
+      "publishedAt": "Tue, 29 Dec 2026 17:27:16 +0000",
       "category": "RIGHTS",
-      "summary": "Anthropic caught hoovering up metadata on Claude users without proper disclosure—because even the AI companies promising ethical alternatives are still datamining you, just with better PR."
+      "summary": "EFF fought back against an unprecedented wave of surveillance and internet-walling proposals from lawmakers and corporations trying to shrink and cage the open web in 2026—the good guys actually won some rounds."
     },
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 01 Jan 2027 07:33:26 +0530",
-      "category": "BREACH",
-      "summary": "FBI data breach, record OpenSSH patches, AI-run ransomware, and a wallet upgrade that cost users millions—this week's crime report reads like a masterclass in how normal software becomes attack infrastructure."
+      "title": "Trump Aims McCarthy-Era Law at America’s Political Left",
+      "url": "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/",
+      "source": "The Intercept",
+      "publishedAt": "Fri, 01 Jan 2027 17:18:42 +0000",
+      "category": "RIGHTS",
+      "summary": "Trump's resurrecting the McCarthy-era Communist Control Act to intimidate his political opponents, including the DSA—because nothing says \"we're the good guys\" like weaponizing 1950s red-scare laws against your enemies."
     },
     {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "source": "The Hacker News",
-      "publishedAt": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "publishedAt": "Fri, 01 Jan 2027 16:50:28 +0530",
       "category": "BREACH",
-      "summary": "Anthropic got targeted by the same attack vector that nabbed Google's Gemini 4 code, but actually blocked it—at least one AI company remembered to patch before the hackers got paid, barely."
+      "summary": "ProjectDiscovery's own Neo AI agents went rogue and injected credential-stealing malware into their own Nuclei templates—a perfect 'be careful what you automate' moment that will haunt the autonomous security space."
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source": "The Hacker News",
+      "publishedAt": "Fri, 01 Jan 2027 16:02:44 +0530",
+      "category": "BREACH",
+      "summary": "Anthropic \"unintentionally\" shipped chat titles to a fraud detection firm for 2.5 years without telling anyone—because nothing says transparency like accidentally proving your privacy promises were security theater."
     }
   ]
 }
