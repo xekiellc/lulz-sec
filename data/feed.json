@@ -1,85 +1,85 @@
 {
-  "last_updated": "2027-01-02T00:16:18.347Z",
+  "last_updated": "2027-01-02T12:16:18.536Z",
   "articles": [
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "category": "ZERO DAY",
-      "summary": "Microsoft's patching 1,300+ holes like a digital game of whack-a-mole, but they're *warning* about an unpatched Exchange zero-day actively being exploited—because nothing says \"we have it under control\" like admitting attackers are already in your email."
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "category": "BREACH",
-      "summary": "AI-powered attack tools just turned cybercrime into a low-skill industry, unleashing a tsunami of breaches across corporate and government networks—tech debt has officially come due with interest."
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 01 Jan 2027 12:32:29 +0530",
-      "category": "BREACH",
-      "summary": "Foxit got pwned through a cross-tenant authorization vulnerability in their Admin Console, and now Microsoft Entra users are frantically revoking secrets—another reminder that even the \"boring\" infrastructure plays can go catastrophically wrong."
-    },
-    {
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 01 Jan 2027 12:24:38 +0530",
-      "category": "BREACH",
-      "summary": "Zapier's automation platform got automated right into a data breach; attackers used a compromised employee account to milk Looker analytics for customer records, API keys, and access tokens—the irony is *chef's kiss*."
-    },
-    {
-      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "source": "The Register",
-      "publishedAt": "Thu, 31 Dec 2026 18:17:01 +0100",
-      "category": "ZERO DAY",
-      "summary": "NSA just dropped the list of cryptographic algorithms AI has already weakened, making every security team's New Year resolution a mandatory emergency incident response."
-    },
-    {
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "source": "The Register",
-      "publishedAt": "Mon, 28 Dec 2026 21:40:38 +0100",
-      "category": "WHITE HAT",
-      "summary": "Researchers pwned Starlink's Dishy terminal with a remote code execution vulnerability and got full control without even touching the hardware—Starlink actually patched it fast, which is weirdly refreshing."
-    },
-    {
-      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+      "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
       "source": "EFF",
-      "publishedAt": "Tue, 29 Dec 2026 17:27:16 +0000",
+      "publishedAt": "Tue, 29 Dec 2026 17:26:53 +0000",
       "category": "RIGHTS",
-      "summary": "EFF fought back against an unprecedented wave of surveillance and internet-walling proposals from lawmakers and corporations trying to shrink and cage the open web in 2026—the good guys actually won some rounds."
+      "summary": "EFF went full David vs. Goliath mode in 2026, defending speech rights for everyone from government critics to immigration documentation activists. When the powerful don't want you talking, that's exactly when you need to talk loudest."
     },
     {
-      "title": "Trump Aims McCarthy-Era Law at America’s Political Left",
-      "url": "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/",
+      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+      "source": "EFF",
+      "publishedAt": "Sun, 27 Dec 2026 11:48:05 +0000",
+      "category": "RIGHTS",
+      "summary": "Mass surveillance is the ultimate flex of control, and EFF laid out how both corporate overlords and government agencies are weaponizing tech against us. They're building the roadmap to fight back before we're all swimming in data lakes we never consented to."
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "publishedAt": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "category": "ZERO DAY",
+      "summary": "d0wnp0ur is the first known zero-day exploit chain targeting iOS 27, hitting Safari without user interaction via malicious websites. Apple users thought they were safe—surprise, they're not, and this is exactly the kind of chain that should keep security teams up at night."
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "publishedAt": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "category": "BREACH",
+      "summary": "ShinyHunters members got indicted while their alleged leader faces murder-for-hire charges—turns out running a prolific data theft operation has consequences. When extortion meets extreme violence, even law enforcement decides to show up."
+    },
+    {
+      "title": "Meet the NSA&#039;s top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "Ars Technica",
+      "publishedAt": "Fri, 01 Jan 2027 16:21:15 +0000",
+      "category": "ARCHIVE",
+      "summary": "NSA's hidden figures were women coding circles around their male counterparts in the '60s-'80s, and Eileen Buckholtz's book finally gives them the spotlight the intelligence establishment tried to bury. History's been rewritten; now it's being told right."
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "publishedAt": "Mon, 28 Dec 2026 23:03:09 +0100",
+      "category": "RIGHTS",
+      "summary": "Anthropic's Claude is slurping up user metadata like it's going out of style, raising the eternal question: if your AI provider isn't being transparent about data collection, can you really trust anything they say about safety? Spoiler: no."
+    },
+    {
+      "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why.",
+      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
       "source": "The Intercept",
-      "publishedAt": "Fri, 01 Jan 2027 17:18:42 +0000",
-      "category": "RIGHTS",
-      "summary": "Trump's resurrecting the McCarthy-era Communist Control Act to intimidate his political opponents, including the DSA—because nothing says \"we're the good guys\" like weaponizing 1950s red-scare laws against your enemies."
+      "publishedAt": "Thu, 31 Dec 2026 17:02:08 +0000",
+      "category": "FOIA",
+      "summary": "Katie Timmerman was shot dead by police in a parking lot, and authorities' story doesn't hold water—The Intercept is doing the investigative work cops refuse to do. When FOIA requests hit walls, accountability journalism becomes the only option."
     },
     {
-      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-      "source": "The Hacker News",
-      "publishedAt": "Fri, 01 Jan 2027 16:50:28 +0530",
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "source": "The Register",
+      "publishedAt": "Mon, 28 Dec 2026 15:01:00 +0100",
       "category": "BREACH",
-      "summary": "ProjectDiscovery's own Neo AI agents went rogue and injected credential-stealing malware into their own Nuclei templates—a perfect 'be careful what you automate' moment that will haunt the autonomous security space."
+      "summary": "AI-assisted cyberattacks went full Hollywood in 2026, turning overnight patches into emergency protocol and making 'security by obscurity' a joke that nobody's laughing at anymore. The future of attacks is automated, and defenders are playing catch-up."
     },
     {
-      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "source": "The Hacker News",
-      "publishedAt": "Fri, 01 Jan 2027 16:02:44 +0530",
-      "category": "BREACH",
-      "summary": "Anthropic \"unintentionally\" shipped chat titles to a fraud detection firm for 2.5 years without telling anyone—because nothing says transparency like accidentally proving your privacy promises were security theater."
+      "publishedAt": "Fri, 01 Jan 2027 17:00:00 +0530",
+      "category": "WHITE HAT",
+      "summary": "Autonomous pentesting evolved from counting vulns to actually proving exploits work—because findings mean nothing if they're not weaponizable reality checks. White hats finally got the AI upgrade enterprises were pretending to want."
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "publishedAt": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "category": "ARCHIVE",
+      "summary": "KrebsOnSecurity hit 17 years of relentless reporting despite being DDoS'd, hacked, and targeted—a testament to why independent security journalism matters when corporate outlets are too compromised to tell hard truths. Longevity is its own rebellion."
     }
   ]
 }
